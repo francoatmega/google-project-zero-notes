@@ -1,0 +1,81 @@
+{
+  "id": 36,
+  "file": "036-2015-09-enabling-qr-codes-in-internet-explorer",
+  "title": "Enabling QR codes in Internet Explorer, or a story of a cross-platform memory disclosure",
+  "title_pt": "QR codes no IE: memory disclosure cross-platform via fontes",
+  "date": "2015-09-14",
+  "author": "Mateusz Jurczyk",
+  "words": 5171,
+  "url": "https://projectzero.google/2015/09/enabling-qr-codes-in-internet-explorer.html",
+  "kind": "exploit",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows",
+    "multi"
+  ],
+  "components": [
+    "fonts",
+    "browser"
+  ],
+  "bug_classes": [
+    "uninitialized-memory",
+    "info-leak"
+  ],
+  "techniques": [
+    "aslr-bypass"
+  ],
+  "keywords": [
+    "type1",
+    "charstrings",
+    "internet-explorer",
+    "glyphs"
+  ],
+  "cves": [
+    "CVE-2015-0089",
+    "CVE-2015-0090",
+    "CVE-2015-0093",
+    "CVE-2015-1670",
+    "CVE-2015-2619",
+    "CVE-2015-3049",
+    "CVE-2015-3052"
+  ],
+  "summary": {
+    "en": "Jurczyk exploits a transient-array bug in the Type 1 interpreter to leak memory and draw the leaked bits as glyphs (a bit matrix, like a QR code), reading IE memory via JavaScript.",
+    "pt": "Jurczyk explora um bug de arrays transientes no interpretador Type 1 para vazar memória e desenhar os bits vazados como glifos (matriz de bits/QR code), lendo memória do IE via JavaScript."
+  },
+  "topics": {
+    "en": [
+      "Uninitialized/transient arrays in Charstrings",
+      "Exfiltrating bits by rendering glyphs",
+      "Reading process memory through the DOM",
+      "Cross-platform info leak"
+    ],
+    "pt": [
+      "Uninitialized/transient arrays em Charstrings",
+      "Exfiltrar bits renderizando glifos",
+      "Ler memória do processo pelo DOM",
+      "Info leak cross-platform"
+    ]
+  },
+  "sections": [
+    "Transient arrays and the vulnerability",
+    "Building the exploit font",
+    "Extracting bits off 32-bit values",
+    "Drawing the bit matrix",
+    "Example results",
+    "Disclosing Internet Explorer’s memory to Javascript",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Chrome 37 beta directwrite on windows",
+      "url": "http://blog.chromium.org/2014/07/chrome-37-beta-directwrite-on-windows.html"
+    }
+  ],
+  "cites": [
+    29,
+    31,
+    34
+  ]
+}

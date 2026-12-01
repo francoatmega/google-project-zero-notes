@@ -1,45 +1,57 @@
-# Down the Rabbit-Hole...
+# 114 · Down the Rabbit-Hole...
 
-> **Down the Rabbit-Hole (CTF / ALPC do Windows)**
+🇧🇷 [Leia em português](114-2019-08-down-rabbit-hole.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 114 |
-| Data | 2019-08-13 |
-| Autor | Tavis Ormandy |
-| Tamanho | ~4685 palavras (~20 min de leitura) |
-| Tags | `Windows`, `CTF`, `MSCTF`, `ALPC`, `design` |
-| Link | https://projectzero.google/2019/08/down-rabbit-hole.html |
+| **Date** | 2019-08-13 |
+| **Author** | Tavis Ormandy |
+| **Reading time** | ~20 min (4685 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [IPC (COM, Mach, Binder, Mojo...)](../../TOPICS.md#components-ipc), [OS services & daemons](../../TOPICS.md#components-os-services) |
+| **Bug classes** | [Logic bug](../../TOPICS.md#bug_classes-logic-bug) |
+| **Techniques** | [Privilege escalation](../../TOPICS.md#techniques-privesc), [Reverse engineering](../../TOPICS.md#techniques-reverse-engineering), [Sandbox escape](../../TOPICS.md#techniques-sandbox-escape) |
+| **Keywords** | `ctf`, `msctf`, `text-services-framework`, `alpc`, `ctftool` |
+| **Original post** | https://projectzero.google/2019/08/down-rabbit-hole.html |
 
-## Resumo
+## Summary
 
-Tavis investiga o protocolo CTF (Text Services Framework) do Windows e descobre que é um protocolo sem autenticação que permite a qualquer processo atacar outros, incluindo sessões privilegiadas; lança ctftool.
+Tavis investigates the Windows CTF protocol (Text Services Framework) and finds it is an unauthenticated protocol that lets any process attack others, including privileged sessions; releases ctftool.
 
-## Tópicos para estudar
+## Study checklist
 
 - [ ] Text Services Framework / MSCTF
-- [ ] ALPC e mensagens de janela
-- [ ] Ausência de autenticação entre sessões
-- [ ] Ferramenta ctftool
+- [ ] ALPC and window messages
+- [ ] No authentication between sessions
+- [ ] The ctftool tool
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [sandbox-attacksurface-analysis-tools / NtObjectManager (Project Zero)](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools) — PowerShell module and tools to inspect tokens, objects, RPC/COM servers and what a sandboxed process can reach. <sub>tool · intermediate</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+
+<details><summary>Sections of the original post</summary>
 
 - It all seemed so clear..
 - Uh, string messages?
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [Vídeo no YouTube](https://www.youtube.com/watch?v=r3vrzzDpmhc)
 - [Vídeo no YouTube](https://www.youtube.com/watch?v=quenNNqoDBs)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [blogger.com/u/1/null](https://www.blogger.com/u/1/null)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2019/113-2019-08-the-fully-remote-attack-surface-of.md) · [Next post →](../../posts/2019/115-2019-08-the-many-possibilities-of-cve-2019-8646.md)

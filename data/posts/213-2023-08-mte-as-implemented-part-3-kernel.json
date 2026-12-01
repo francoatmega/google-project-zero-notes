@@ -1,0 +1,63 @@
+{
+  "id": 213,
+  "file": "213-2023-08-mte-as-implemented-part-3-kernel",
+  "title": "MTE As Implemented, Part 3: The Kernel",
+  "title_pt": "MTE na prática, parte 3: o kernel",
+  "date": "2023-08-02",
+  "author": "Mark Brand",
+  "words": 991,
+  "url": "https://projectzero.google/2023/08/mte-as-implemented-part-3-kernel.html",
+  "kind": "mitigation",
+  "difficulty": "advanced",
+  "platforms": [
+    "android",
+    "linux"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "mte"
+  ],
+  "keywords": [
+    "arm",
+    "kernel-mte",
+    "mte-as-implemented"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Implications and specific problems of using MTE in the kernel (untagged accesses, allocators, special contexts).",
+    "pt": "Implicações e problemas específicos de usar MTE no kernel (acessos sem tag, alocadores, contextos especiais)."
+  },
+  "topics": {
+    "en": [
+      "MTE in the Linux kernel",
+      "Kernel-specific limitations"
+    ],
+    "pt": [
+      "MTE no kernel Linux",
+      "Limitações específicas do kernel"
+    ]
+  },
+  "sections": [
+    "Background",
+    "Kernel-specific problems",
+    "[1] A hard mitigation that does not provide deterministic protection, but which can be universally bypassed by the attacker \"winning\" a probabilistic condition, in the case of MTE (with 4 tag bits available, likely with one value reserved) this would probably imply a 1/15 chance of success."
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Arm a profile architecture 2018 developments armv85a",
+      "url": "https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/arm-a-profile-architecture-2018-developments-armv85a"
+    }
+  ],
+  "cites": [
+    185,
+    199,
+    211,
+    212
+  ]
+}

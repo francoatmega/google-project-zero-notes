@@ -1,0 +1,52 @@
+{
+  "id": 130,
+  "file": "130-2020-01-policy-and-disclosure-2020-edition",
+  "title": "Policy and Disclosure: 2020 Edition",
+  "title_pt": "Política e Disclosure: edição 2020",
+  "date": "2020-01-07",
+  "author": "Tim Willis",
+  "words": 1562,
+  "url": "https://projectzero.google/2020/01/policy-and-disclosure-2020-edition.html",
+  "kind": "policy",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "disclosure",
+    "90-plus-30"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Changes for 2020: the full 90 days apply even if fixed earlier (plus 30 days for adoption), and a reflection on the policy's principles.",
+    "pt": "Mudanças de 2020: 90 dias completos mesmo se corrigido antes (com 30 dias para adoção), e reflexão sobre princípios da política."
+  },
+  "topics": {
+    "en": [
+      "90+30 days",
+      "Incentives for patching and adoption"
+    ],
+    "pt": [
+      "90+30 dias",
+      "Incentivos para patch e adoção"
+    ]
+  },
+  "sections": [
+    "Summary of changes for 2020",
+    "Rationale on changes for 2020",
+    "Revisiting our underlying policy principles and goals"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Disclosure timeline for vulnerabilities",
+      "url": "https://security.googleblog.com/2013/05/disclosure-timeline-for-vulnerabilities.html"
+    }
+  ],
+  "cites": [
+    16
+  ]
+}

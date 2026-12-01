@@ -1,28 +1,48 @@
-# MTE As Implemented, Part 1: Implementation Testing
+# 211 · MTE As Implemented, Part 1: Implementation Testing
 
-> **MTE na prática, parte 1: testes de implementação**
+🇧🇷 [Leia em português](211-2023-08-mte-as-implemented-part-1.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 211 |
-| Data | 2023-08-02 |
-| Autor | Mark Brand |
-| Tamanho | ~3628 palavras (~16 min de leitura) |
-| Tags | `ARM`, `MTE`, `mitigações`, `Spectre` |
-| Link | https://projectzero.google/2023/08/mte-as-implemented-part-1.html |
+| **Date** | 2023-08-02 |
+| **Author** | Mark Brand |
+| **Reading time** | ~15 min (3396 words) |
+| **Type** | Mitigation analysis |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [Android](../../TOPICS.md#platforms-android), [Hardware / CPU](../../TOPICS.md#platforms-hardware) |
+| **Components** | [CPU microarchitecture](../../TOPICS.md#components-cpu), [Kernel](../../TOPICS.md#components-kernel) |
+| **Bug classes** | [Side channel / hardware bug](../../TOPICS.md#bug_classes-side-channel), [Use-after-free](../../TOPICS.md#bug_classes-use-after-free) |
+| **Techniques** | [Memory tagging (MTE)](../../TOPICS.md#techniques-mte), [Speculative execution](../../TOPICS.md#techniques-speculative-execution), [Mitigation bypass](../../TOPICS.md#techniques-mitigation-bypass) |
+| **Keywords** | `arm`, `memory-tagging`, `sync-async`, `mte-as-implemented` |
+| **Series** | [MTE As Implemented](../../README.md#series-mte-as-implemented) — part 1 of 5 · [next part](../../posts/2023/212-2023-08-mte-as-implemented-part-2-mitigation.md) → |
+| **Original post** | https://projectzero.google/2023/08/mte-as-implemented-part-1.html |
 
-## Resumo
+## Summary
 
-Mark Brand testa em hardware pré-produção a Memory Tagging Extension do ARM: MTE não bloqueia Spectre, tag checks podem vazar por side-channel, e há problemas de software (syscalls, signal handlers, bypass genérico em multi-thread no modo ASYNC).
+Mark Brand tests ARM's Memory Tagging Extension on pre-production hardware: MTE does not block Spectre, tag checks can leak through a side channel, and there are software issues (syscalls, signal handlers, a generic bypass in multi-threaded ASYNC mode).
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Funcionamento do MTE (tags de 4 bits, SYNC vs ASYNC)
-- [ ] MTE e execução especulativa
-- [ ] Argumentos de syscall não checados
-- [ ] Signal handlers e bypass em ambientes multi-thread
+- [ ] How MTE works (4-bit tags, SYNC vs. ASYNC)
+- [ ] MTE and speculative execution
+- [ ] Unchecked syscall arguments
+- [ ] Signal handlers and bypasses in multi-threaded settings
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [SafeSide (Google)](https://github.com/google/safeside) — Small, runnable demonstrations of Spectre-style speculative execution leaks. <sub>lab · intermediate</sub>
+- [Meltdown and Spectre (papers & site)](https://meltdownattack.com/) — The original Meltdown and Spectre papers, FAQ and links to PoCs. <sub>reading · advanced</sub>
+- [Azeria Labs: ARM assembly & exploitation](https://azeria-labs.com/writing-arm-assembly-part-1/) — Beginner-friendly ARM/AArch64 assembly and exploitation basics — a prerequisite for iOS and Android posts. <sub>course · beginner</sub>
+
+## Read next (later posts that cite this one)
+
+- [🔴 212 MTE As Implemented, Part 2: Mitigation Case Studies](../../posts/2023/212-2023-08-mte-as-implemented-part-2-mitigation.md "MTE As Implemented, Part 2: Mitigation Case Studies")
+- [🔴 213 MTE As Implemented, Part 3: The Kernel](../../posts/2023/213-2023-08-mte-as-implemented-part-3-kernel.md "MTE As Implemented, Part 3: The Kernel")
+- [🟢 214 Summary: MTE As Implemented](../../posts/2023/214-2023-08-summary-mte-as-implemented.md "Summary: MTE As Implemented")
+
+<details><summary>Sections of the original post</summary>
 
 - Background
 - Terminology
@@ -42,16 +62,11 @@ Mark Brand testa em hardware pré-produção a Memory Tagging Extension do ARM: 
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Arm a profile architecture 2018 developments armv85a](https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/arm-a-profile-architecture-2018-developments-armv85a)
 
-
-## Posts do Project Zero citados neste post
-
-- [212 — MTE As Implemented, Part 2: Mitigation Case Studies](212-2023-08-mte-as-implemented-part-2-mitigation.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2023/210-2023-04-technical-report-into-intel-tdx.md) · [Next post →](../../posts/2023/212-2023-08-mte-as-implemented-part-2-mitigation.md)

@@ -1,0 +1,79 @@
+{
+  "id": 259,
+  "file": "259-2026-11-virtualbox-process-hardening",
+  "title": "VirtualBox Process Hardening on Windows 2026 Edition: What's a Single Bit Between Friends?",
+  "title_pt": "VirtualBox process hardening 2026: bypass com .NET e um único bit (WDAC/PPL)",
+  "date": "2026-11-23",
+  "author": "James Forshaw",
+  "words": 3073,
+  "url": "https://projectzero.google/2026/11/virtualbox-process-hardening.html",
+  "kind": "research",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "os-services",
+    "kernel"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "mitigation-bypass",
+    "com-abuse"
+  ],
+  "keywords": [
+    "virtualbox",
+    "process-hardening",
+    "dotnet",
+    "wdac",
+    "umci",
+    "ppl",
+    "wldp",
+    "anycpu"
+  ],
+  "cves": [
+    "CVE-2026-108398",
+    "CVE-2026-87268"
+  ],
+  "summary": {
+    "en": "Forshaw revisits VirtualBox's process hardening on Windows: an AnyCPU .NET assembly makes the NtCreateSection hook return STATUS_INVALID_IMAGE_FORMAT, so .NET falls back to loading the file without the image checks. Clearing a single PE header bit extends the trick to bypass WDAC/UMCI on Windows 11 S Mode and inject into PPL processes.",
+    "pt": "Forshaw revisita o process hardening do VirtualBox no Windows: um assembly .NET compilado como AnyCPU faz o hook de NtCreateSection retornar STATUS_INVALID_IMAGE_FORMAT, e o .NET passa a carregar o arquivo sem as checagens de imagem. Limpar um único bit do cabeçalho PE estende o truque para contornar WDAC/UMCI no Windows 11 S Mode e injetar código em processos PPL."
+  },
+  "topics": {
+    "en": [
+      ".NET assembly loading (FlatImageLayout, Assembly::Load)",
+      "VirtualBox DLL loader hooks (NtCreateSection)",
+      "COM hijacking to load a .NET assembly",
+      "WDAC, UMCI and the WLDP lockdown check",
+      "Protected Process Light vs. Protected Process",
+      "MSRC servicing criteria and disclosure"
+    ],
+    "pt": [
+      "Carregamento de assemblies .NET (FlatImageLayout, Assembly::Load)",
+      "Hooks de DLL loading do VirtualBox (NtCreateSection)",
+      "COM hijacking para carregar assembly .NET",
+      "WDAC, UMCI e a checagem WLDP",
+      "Protected Process Light vs. Protected Process",
+      "Critérios de servicing do MSRC e disclosure"
+    ]
+  },
+  "sections": [
+    ".NET Assembly Loading",
+    "VirtualBox DLL Loading Hooks",
+    "Attacking WDAC and Protected Processes",
+    "Reporting to Microsoft",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "DotNetToJScript",
+      "url": "https://github.com/tyranid/dotnettojscript"
+    }
+  ],
+  "cites": [
+    74
+  ]
+}

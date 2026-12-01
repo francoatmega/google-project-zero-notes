@@ -1,0 +1,76 @@
+{
+  "id": 218,
+  "file": "218-2024-04-the-windows-registry-adventure-1",
+  "title": "The Windows Registry Adventure #1: Introduction and research results",
+  "title_pt": "Windows Registry Adventure #1: introdução e resultados",
+  "date": "2024-04-18",
+  "author": "Mateusz Jurczyk",
+  "words": 2018,
+  "url": "https://projectzero.google/2024/04/the-windows-registry-adventure-1.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "fuzzing",
+    "code-review",
+    "privesc"
+  ],
+  "keywords": [
+    "registry",
+    "windows-registry-adventure"
+  ],
+  "cves": [
+    "CVE-2022-34707",
+    "CVE-2022-34708",
+    "CVE-2022-35768",
+    "CVE-2022-37956",
+    "CVE-2022-37988",
+    "CVE-2022-37990",
+    "CVE-2022-38037",
+    "CVE-2023-23420"
+  ],
+  "summary": {
+    "en": "Jurczyk audits the Windows Registry for 20 months: 39 bulletins / 50+ local EoP CVEs; introduction, motivation (a Bochs fuzzer) and exploitability.",
+    "pt": "Jurczyk audita o Registro do Windows por 20 meses: 39 boletins / 50+ CVEs de EoP local; introdução, motivação (fuzzer Bochs) e explorabilidade."
+  },
+  "topics": {
+    "en": [
+      "The Registry as kernel attack surface",
+      "Bug classes found",
+      "Exploitability"
+    ],
+    "pt": [
+      "Registry como superfície de kernel",
+      "Classes de bugs encontradas",
+      "Explorabilidade"
+    ]
+  },
+  "sections": [
+    "Research results",
+    "Exploitability"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Slides",
+      "url": "https://j00ru.vexillium.org/slides/2023/bluehat.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "video recording (YouTube)",
+      "url": "https://www.youtube.com/watch?v=8mJLe8sZki8"
+    }
+  ],
+  "cites": [
+    54
+  ]
+}

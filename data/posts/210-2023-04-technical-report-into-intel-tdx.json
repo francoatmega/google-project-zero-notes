@@ -1,0 +1,62 @@
+{
+  "id": 210,
+  "file": "210-2023-04-technical-report-into-intel-tdx",
+  "title": "Release of a Technical Report into Intel Trust Domain Extensions",
+  "title_pt": "Relatório técnico sobre Intel TDX",
+  "date": "2023-04-24",
+  "author": "Project Zero",
+  "words": 204,
+  "url": "https://projectzero.google/2023/04/technical-report-into-intel-tdx.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "hardware"
+  ],
+  "components": [
+    "cpu",
+    "firmware",
+    "hypervisor"
+  ],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "intel",
+    "tdx",
+    "confidential-computing",
+    "technical-report"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Announcement of a joint security review of Intel Trust Domain Extensions.",
+    "pt": "Anúncio de revisão de segurança conjunta do Intel Trust Domain Extensions."
+  },
+  "topics": {
+    "en": [
+      "Confidential computing",
+      "Firmware/hardware review"
+    ],
+    "pt": [
+      "Confidential computing",
+      "Revisão de firmware/hardware"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Intel tdx full report 041423",
+      "url": "https://services.google.com/fh/files/misc/intel_tdx_-_full_report_041423.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Trust Domain Extensions",
+      "url": "https://www.intel.com/content/www/us/en/developer/articles/technical/intel-trust-domain-extensions.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Google Cloud security blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/rsa-google-intel-confidential-computing-more-secure"
+    }
+  ],
+  "cites": []
+}

@@ -1,0 +1,103 @@
+{
+  "id": 224,
+  "file": "224-2024-10-the-windows-registry-adventure-4-hives",
+  "title": "The Windows Registry Adventure #4: Hives and the registry layout",
+  "title_pt": "Windows Registry Adventure #4: hives e layout",
+  "date": "2024-10-25",
+  "author": "Mateusz Jurczyk",
+  "words": 9193,
+  "url": "https://projectzero.google/2024/10/the-windows-registry-adventure-4-hives.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel",
+    "filesystem"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "registry",
+    "hives",
+    "app-hives",
+    "windows-registry-adventure"
+  ],
+  "cves": [
+    "CVE-2023-35356",
+    "CVE-2023-35633",
+    "CVE-2024-26181"
+  ],
+  "summary": {
+    "en": "High- and low-level view of the Registry layout: hives, the hive list, memory mappings, hive loading, privileges and mount points.",
+    "pt": "Visão alta e baixa do layout do Registro: hives, lista de hives, mapeamentos de memória, carga de hives, privilégios e mount points."
+  },
+  "topics": {
+    "en": [
+      "Hives and root keys",
+      "Hive loading",
+      "Mount points and app hives"
+    ],
+    "pt": [
+      "Hives e root keys",
+      "Carregamento de hives",
+      "Mount points e app hives"
+    ]
+  },
+  "sections": [
+    "The high-level view",
+    "The low-level view",
+    "Hive files",
+    "The hive list and memory mappings",
+    "Default system hives",
+    "Hive operations",
+    "Loading hives",
+    "Standard hive loading",
+    "Privileges",
+    "Mount Points",
+    "Flags",
+    "Unloading",
+    "Application hive loading",
+    "Privileges",
+    "Mount Points",
+    "Flags",
+    "Unloading",
+    "Differencing hive loading",
+    "Privileges",
+    "Mount Points",
+    "Flags",
+    "Unloading",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Why is a registry file called a hive?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20030808-00/?p=42943"
+    },
+    {
+      "kind": "blog",
+      "label": "Windows Internals",
+      "url": "https://www.microsoftpressstore.com/store/windows-internals-part-2-9780135462331"
+    },
+    {
+      "kind": "blog",
+      "label": "The .Default user is not the default user",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20070302-00/?p=27783"
+    },
+    {
+      "kind": "blog",
+      "label": "Silent Exploit Mitigations for the 1%",
+      "url": "https://www.tiraniddo.dev/2020/05/silent-exploit-mitigations-for-1.html"
+    }
+  ],
+  "cites": [
+    219,
+    222
+  ]
+}

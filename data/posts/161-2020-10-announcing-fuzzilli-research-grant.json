@@ -1,0 +1,56 @@
+{
+  "id": 161,
+  "file": "161-2020-10-announcing-fuzzilli-research-grant",
+  "title": "Announcing the Fuzzilli Research Grant Program",
+  "title_pt": "Programa de bolsas de pesquisa do Fuzzilli",
+  "date": "2020-10-01",
+  "author": "Samuel Groß",
+  "words": 974,
+  "url": "https://projectzero.google/2020/10/announcing-fuzzilli-research-grant.html",
+  "kind": "policy",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "js-engine"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "fuzzilli",
+    "research-grant"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Announcement of a pilot programme giving $50,000 in Google Compute credits to researchers who want to improve JavaScript engine fuzzing with Fuzzilli.",
+    "pt": "Anúncio de programa piloto de US$50.000 em créditos de Google Compute para pesquisadores que queiram melhorar fuzzing de engines JavaScript com o Fuzzilli."
+  },
+  "topics": {
+    "en": [
+      "Fuzzilli and JS engine fuzzing",
+      "Supporting external research"
+    ],
+    "pt": [
+      "Fuzzilli e fuzzing de JS engines",
+      "Apoio à pesquisa externa"
+    ]
+  },
+  "sections": [
+    "Overview",
+    "Timeline",
+    "Motivation",
+    "Scope of Pilot",
+    "Legal points"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Research grants",
+      "url": "https://edu.google.com/programs/credits/research/?modal_active=none"
+    }
+  ],
+  "cites": []
+}

@@ -1,0 +1,75 @@
+{
+  "id": 21,
+  "file": "021-2015-06-dude-wheres-my-heap",
+  "title": "Dude, where’s my heap?",
+  "title_pt": "Dude, where's my heap? (bypass de High Entropy ASLR)",
+  "date": "2015-06-15",
+  "author": "Ivan Fratric",
+  "words": 2380,
+  "url": "https://projectzero.google/2015/06/dude-wheres-my-heap.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "browser"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "aslr-bypass",
+    "heap-grooming"
+  ],
+  "keywords": [
+    "internet-explorer",
+    "heap-spray",
+    "high-entropy-aslr"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Ivan Fratric shows how to bypass Windows 8 High Entropy Bottom-Up Randomization in 64-bit Internet Explorer and get heap sprays at predictable addresses again.",
+    "pt": "Ivan Fratric mostra como contornar a High Entropy Bottom-Up Randomization do Windows 8 no Internet Explorer 64-bit e voltar a ter heap spray em endereço previsível."
+  },
+  "topics": {
+    "en": [
+      "Heap spraying in browsers",
+      "High Entropy ASLR on 64-bit Windows",
+      "Bypass to get predictable addresses",
+      "Vendor response and bug collision"
+    ],
+    "pt": [
+      "Heap spraying em browsers",
+      "High Entropy ASLR no Windows 64-bit",
+      "Bypass para obter endereços previsíveis",
+      "Resposta do vendor e colisão de bugs"
+    ]
+  },
+  "sections": [
+    "The Issue",
+    "Description of the Exploit",
+    "Reproducing the Issue",
+    "Vendor response",
+    "Potential collision with HP Security Research",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "High Entropy Bottom-Up Randomization",
+      "url": "https://media.blackhat.com/bh-us-12/Briefings/M_Miller/BH_US_12_Miller_Exploit_Mitigation_Slides.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "MemoryProtector",
+      "url": "http://blog.fortinet.com/post/is-use-after-free-exploitation-dead-the-new-ie-memory-protector-will-tell-you"
+    },
+    {
+      "kind": "blog",
+      "label": "Web performance when millisecond resolution just isn t enough",
+      "url": "http://blogs.msdn.com/b/ie/archive/2012/10/19/web-performance-when-millisecond-resolution-just-isn-t-enough.aspx"
+    }
+  ],
+  "cites": []
+}

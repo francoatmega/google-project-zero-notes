@@ -1,0 +1,97 @@
+{
+  "id": 192,
+  "file": "192-2022-03-racing-against-clock-hitting-tiny",
+  "title": "Racing against the clock -- hitting a tiny kernel race window",
+  "title_pt": "Corrida contra o relógio: janelas de race minúsculas no kernel",
+  "date": "2022-03-24",
+  "author": "Jann Horn",
+  "words": 6496,
+  "url": "https://projectzero.google/2022/03/racing-against-clock-hitting-tiny.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "linux"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "race-condition",
+    "use-after-free"
+  ],
+  "techniques": [
+    "race-winning"
+  ],
+  "keywords": [
+    "race-window",
+    "timers",
+    "cache-misses",
+    "scm-rights"
+  ],
+  "cves": [
+    "CVE-2021-0920"
+  ],
+  "summary": {
+    "en": "Jann Horn widens a kernel race window using cache misses, timer interrupts and large lists to reach reliability, measuring the results.",
+    "pt": "Jann Horn alarga janela de race no kernel usando misses de cache, interrupções de timer e listas grandes para atingir confiabilidade, medindo resultados."
+  },
+  "topics": {
+    "en": [
+      "Race window widening techniques",
+      "Timers and interrupts",
+      "Statistical measurement"
+    ],
+    "pt": [
+      "Técnicas para widening de race windows",
+      "Timers e interrupções",
+      "Medição estatística"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "The bug",
+    "The race",
+    "Missing some cache",
+    "An interruption",
+    "Setting an alarm",
+    "[Sidenote] Absolute timers: Not quite absolute",
+    "A really big list of things to do",
+    "Measuring race outcomes",
+    "Results: Debian kernel, on Tiger Lake",
+    "Results: Other kernel, on Skylake",
+    "How important is the cache miss?",
+    "But wait, those graphs make no sense!",
+    "(No) surprise: clock speed matters",
+    "Causing a UAF",
+    "Conclusion(s)",
+    "Appendix: How impatient are interrupts?"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "LSSEU2019 Exploiting race conditions on Linux",
+      "url": "https://static.sched.com/hosted_files/lsseu2019/04/LSSEU2019%20-%20Exploiting%20race%20conditions%20on%20Linux.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Eviction set",
+      "url": "https://www.cs.columbia.edu/~simha/spyjs.ccs15.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Intel SDM, Volume 3A",
+      "url": "https://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-software-developer-vol-3a-part-1-manual.pdf#page=378"
+    },
+    {
+      "kind": "blog",
+      "label": "Anders Fogh's blogpost",
+      "url": "https://dreamsofastone.blogspot.com/2016/02/row-hammer-java-script-and-mesi.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Gamozo Labs' Sushi Roll",
+      "url": "https://gamozolabs.github.io/metrology/2019/08/19/sushi_roll.html"
+    }
+  ],
+  "cites": []
+}

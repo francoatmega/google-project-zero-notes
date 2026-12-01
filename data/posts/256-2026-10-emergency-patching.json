@@ -1,0 +1,82 @@
+{
+  "id": 256,
+  "file": "256-2026-10-emergency-patching",
+  "title": "How to fix a bug in a fix",
+  "title_pt": "Como corrigir um bug num fix (patches emergenciais)",
+  "date": "2026-10-06",
+  "author": "Natalie Silvanovich",
+  "words": 2038,
+  "url": "https://projectzero.google/2026/10/emergency-patching.html",
+  "kind": "policy",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "patching",
+    "emergency-patches",
+    "feature-flags",
+    "hotpatching"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Methods for emergency patches during active exploitation: feature flags, filtering, alternate channels and hotpatching.",
+    "pt": "Métodos para patches emergenciais quando há exploração ativa: feature flags, filtragem, canais alternativos e hotpatching."
+  },
+  "topics": {
+    "en": [
+      "Why patching takes time",
+      "Feature flags and hotpatching"
+    ],
+    "pt": [
+      "Por que patches demoram",
+      "Feature flags e hotpatching"
+    ]
+  },
+  "sections": [
+    "Why patching takes time",
+    "The challenges of emergency patches",
+    "Emergency patching methods",
+    "Feature flags",
+    "Filtering",
+    "Alternate Channels",
+    "Hotpatching",
+    "The importance of emergency patching"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Chrome stronger with every update",
+      "url": "https://blog.google/security/chrome-stronger-with-every-update/"
+    },
+    {
+      "kind": "blog",
+      "label": "Securing devices faster with hotpatch updates on by default",
+      "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/securing-devices-faster-with-hotpatch-updates-on-by-default/4500066"
+    },
+    {
+      "kind": "blog",
+      "label": "Apple disables group facetime after security flaw let callers secretly eavesdrop",
+      "url": "https://www.npr.org/2019/01/29/689581417/apple-disables-group-facetime-after-security-flaw-let-callers-secretly-eavesdrop"
+    },
+    {
+      "kind": "blog",
+      "label": "Escaping the fork how meta modernized webrtc across 50 use cases",
+      "url": "https://engineering.fb.com/2026/04/09/developer-tools/escaping-the-fork-how-meta-modernized-webrtc-across-50-use-cases/"
+    },
+    {
+      "kind": "blog",
+      "label": "Intent Firewall",
+      "url": "https://carteryagemann.com/pages/android-intent-firewall.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Intent redirection vulnerability third party sdk android",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/04/09/intent-redirection-vulnerability-third-party-sdk-android/"
+    }
+  ],
+  "cites": []
+}

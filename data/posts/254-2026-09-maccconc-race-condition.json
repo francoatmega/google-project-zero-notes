@@ -1,0 +1,94 @@
+{
+  "id": 254,
+  "file": "254-2026-09-maccconc-race-condition",
+  "title": "Testing race conditions with memory access tracing and stack-based delay injection",
+  "title_pt": "Testando race conditions com tracing e injeção de atraso",
+  "date": "2026-09-08",
+  "author": "Jann Horn",
+  "words": 3626,
+  "url": "https://projectzero.google/2026/09/maccconc-race-condition.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "linux"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "race-condition"
+  ],
+  "techniques": [
+    "race-winning"
+  ],
+  "keywords": [
+    "delay-injection",
+    "asan",
+    "tsan",
+    "kcov",
+    "regression-tests"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Jann Horn proposes a technique to confirm/test races: tracing memory accesses (ASAN/TSAN/KCOV) and injecting stack-based delays to force execution orders.",
+    "pt": "Jann Horn propõe técnica para confirmar/testar races: rastrear acessos a memória (ASAN/TSAN/KCOV) e injetar atrasos baseados em stack para forçar ordens de execução."
+  },
+  "topics": {
+    "en": [
+      "Memory access instrumentation",
+      "Delay injection",
+      "Regression tests for races"
+    ],
+    "pt": [
+      "Instrumentação de acessos",
+      "Delay injection",
+      "Regression tests para races"
+    ]
+  },
+  "sections": [
+    "Summary",
+    "Prior work",
+    "Discovering memory accesses that could contribute to race conditions (communication points)",
+    "Implementation detail: ASAN and TSAN",
+    "Implementation detail: KCOV and background work",
+    "Stable identifiers for memory accesses across runs: count-augmented stack traces",
+    "Forcing execution orderings with delay injection",
+    "Constraint-style delay injection (A-happens-before-B)",
+    "Fully specified ordering (context-switch-style)",
+    "Demo: automatic testing",
+    "Demo: GUI",
+    "Implementation status",
+    "Future work",
+    "Use fully specified orderings instead of constraint-style for manual tooling",
+    "Type information for human-readable memory access traces",
+    "Higher-level memory access feedback",
+    "Detecting impossible orderings faster: Deadlock detection",
+    "Fuzzing: Building up test cases with potential communication points like Snowboard",
+    "KCOV output to host-shared memory"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Snowboard",
+      "url": "https://dl.acm.org/doi/10.1145/3477132.3483549"
+    },
+    {
+      "kind": "talk",
+      "label": "Catch me if you can",
+      "url": "https://github.com/googleprojectzero/SockFuzzer/blob/main/third_party/concurrence/presentations/catch_me_if_you_can.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "recording (YouTube)",
+      "url": "https://www.youtube.com/watch?v=OpQvXGJcH4s"
+    },
+    {
+      "kind": "talk",
+      "label": "SKI",
+      "url": "https://www.usenix.org/conference/osdi14/technical-sessions/presentation/fonseca"
+    }
+  ],
+  "cites": [
+    180
+  ]
+}

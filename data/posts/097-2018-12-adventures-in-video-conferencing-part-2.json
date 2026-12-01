@@ -1,0 +1,64 @@
+{
+  "id": 97,
+  "file": "097-2018-12-adventures-in-video-conferencing-part-2",
+  "title": "Adventures in Video Conferencing Part 2: Fun with FaceTime",
+  "title_pt": "Videoconferência Parte 2: FaceTime",
+  "date": "2018-12-05",
+  "author": "Natalie Silvanovich",
+  "words": 1967,
+  "url": "https://projectzero.google/2018/12/adventures-in-video-conferencing-part-2.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "ios",
+    "macos"
+  ],
+  "components": [
+    "messaging",
+    "media"
+  ],
+  "bug_classes": [
+    "heap-overflow"
+  ],
+  "techniques": [
+    "fuzzing",
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "facetime",
+    "call-replay",
+    "video-conferencing"
+  ],
+  "cves": [
+    "CVE-2018-4366",
+    "CVE-2018-4367",
+    "CVE-2018-4384"
+  ],
+  "summary": {
+    "en": "Fuzzing FaceTime (closed source) by replaying modified calls, finding remote bugs.",
+    "pt": "Fuzzing do FaceTime (closed source) com replay de chamadas modificadas, encontrando bugs remotos."
+  },
+  "topics": {
+    "en": [
+      "Fuzzing closed-source binaries via hooks",
+      "Call replay"
+    ],
+    "pt": [
+      "Fuzzing de binários fechados via hooks",
+      "Replay de chamadas"
+    ]
+  },
+  "sections": [
+    "Fuzzing Set-up",
+    "Call Replay",
+    "Results"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "D2 Decoding an iOS Vulnerability Adam Donenfeld",
+      "url": "https://gsec.hitb.org/materials/sg2018/D2%20-%20Decoding%20an%20iOS%20Vulnerability%20-%20Adam%20Donenfeld.pdf"
+    }
+  ],
+  "cites": []
+}

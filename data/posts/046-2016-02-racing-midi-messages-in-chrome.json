@@ -1,0 +1,73 @@
+{
+  "id": 46,
+  "file": "046-2016-02-racing-midi-messages-in-chrome",
+  "title": "Racing MIDI messages in Chrome",
+  "title_pt": "Corrida em mensagens MIDI no Chrome",
+  "date": "2016-02-04",
+  "author": "Oliver Chang",
+  "words": 2308,
+  "url": "https://projectzero.google/2016/02/racing-midi-messages-in-chrome.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "browser",
+    "ipc"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "race-condition"
+  ],
+  "techniques": [
+    "sandbox-escape",
+    "race-winning"
+  ],
+  "keywords": [
+    "chrome",
+    "web-midi",
+    "browser-process",
+    "vtable",
+    "guest-post"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Guest post by Oliver Chang on a use-after-free in the Chrome browser process (Linux, Chrome OS, OS X) triggerable directly from the web without compromising the renderer, found during an IPC bug bash. Shows how to overwrite the vtable pointer.",
+    "pt": "Guest post de Oliver Chang sobre um use-after-free no processo browser do Chrome (Linux, Chrome OS, OS X) disparável diretamente da web, sem comprometer o renderer, encontrado em um bug bash de IPC. Mostra como sobrescrever o ponteiro de vtable."
+  },
+  "topics": {
+    "en": [
+      "Web MIDI and its implementation in the browser process",
+      "Thread race conditions leading to UAF",
+      "Exploiting the browser process directly from the web",
+      "Overwriting a vtable pointer"
+    ],
+    "pt": [
+      "Web MIDI e sua implementação no browser process",
+      "Race conditions entre threads levando a UAF",
+      "Explorar o browser process direto da web",
+      "Sobrescrita de vtable pointer"
+    ]
+  },
+  "sections": [
+    "Background",
+    "What’s this MIDI thing in my browser?",
+    "The bugs",
+    "Bug #1",
+    "Bug #2",
+    "Patches",
+    "Overwriting the vtable pointer",
+    "start.html",
+    "haq.html",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Important abstractions and data structures",
+      "url": "https://www.chromium.org/developers/coding-style/important-abstractions-and-data-structures"
+    }
+  ],
+  "cites": []
+}

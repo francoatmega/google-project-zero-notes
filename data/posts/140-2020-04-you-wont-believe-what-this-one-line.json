@@ -1,0 +1,72 @@
+{
+  "id": 140,
+  "file": "140-2020-04-you-wont-believe-what-this-one-line",
+  "title": "You Won't Believe what this One Line Change Did to the Chrome Sandbox",
+  "title_pt": "Uma mudança de uma linha que quebrou o sandbox do Chrome",
+  "date": "2020-04-21",
+  "author": "James Forshaw",
+  "words": 4580,
+  "url": "https://projectzero.google/2020/04/you-wont-believe-what-this-one-line.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "sandbox",
+    "kernel",
+    "browser"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "sandbox-escape"
+  ],
+  "keywords": [
+    "restricted-tokens",
+    "chrome-gpu-sandbox"
+  ],
+  "cves": [
+    "CVE-2020-0981"
+  ],
+  "summary": {
+    "en": "A Windows kernel change about restricted tokens made it possible to escape Chrome's GPU sandbox.",
+    "pt": "Uma mudança no kernel do Windows sobre restricted tokens permitiu escapar do sandbox GPU do Chrome."
+  },
+  "topics": {
+    "en": [
+      "Restricted tokens",
+      "The Chromium sandbox on Windows",
+      "Dependence on the OS"
+    ],
+    "pt": [
+      "Restricted tokens",
+      "Sandbox do Chromium no Windows",
+      "Dependência do SO"
+    ]
+  },
+  "sections": [
+    "Posted by James Forshaw, Project Zero",
+    "Background to the Issue",
+    "Escaping the Sandbox",
+    "Wrapping Up"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Windows code injection bypassing cig",
+      "url": "https://www.tiraniddo.dev/2019/08/windows-code-injection-bypassing-cig.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Accessing access tokens for uiaccess",
+      "url": "https://www.tiraniddo.dev/2019/02/accessing-access-tokens-for-uiaccess.html"
+    }
+  ],
+  "cites": [
+    20,
+    48,
+    129
+  ]
+}

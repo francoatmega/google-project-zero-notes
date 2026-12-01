@@ -1,26 +1,32 @@
-# Project Zero Prize Conclusion
+# 064 · Project Zero Prize Conclusion
 
-> **Conclusão do Project Zero Prize**
+🇧🇷 [Leia em português](064-2017-03-project-zero-prize-conclusion.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 064 |
-| Data | 2017-03-29 |
-| Autor | Natalie Silvanovich |
-| Tamanho | ~474 palavras (~2 min de leitura) |
-| Tags | `institucional`, `concurso` |
-| Link | https://projectzero.google/2017/03/project-zero-prize-conclusion.html |
+| **Date** | 2017-03-29 |
+| **Author** | Natalie Silvanovich |
+| **Reading time** | ~2 min (474 words) |
+| **Type** | Policy & process |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Android](../../TOPICS.md#platforms-android) |
+| **Keywords** | `project-zero-prize`, `contest`, `0day-economics` |
+| **Original post** | https://projectzero.google/2017/03/project-zero-prize-conclusion.html |
 
-## Resumo
+## Summary
 
-O concurso terminou sem vencedores; o post discute por que (dificuldade do ponto de entrada, concursos concorrentes, valor do prêmio) e lições sobre design de concursos.
+The contest ended with no winners; the post discusses why (entry point difficulty, competing contests, prize value) and lessons about contest design.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Design de concursos de exploits
-- [ ] Economia de 0-days
+- [ ] Exploit contest design
+- [ ] 0-day economics
 
-<details><summary>Seções do post original</summary>
+## Read first
+
+- [🟢 057 Announcing the Project Zero Prize](../../posts/2016/057-2016-09-announcing-project-zero-prize.md "Announcing the Project Zero Prize")
+
+<details><summary>Sections of the original post</summary>
 
 - Entry Point Difficulty
 - Competing Contests
@@ -28,9 +34,5 @@ O concurso terminou sem vencedores; o post discute por que (dificuldade do ponto
 
 </details>
 
-## Posts do Project Zero citados neste post
-
-- [057 — Announcing the Project Zero Prize](../2016/057-2016-09-announcing-project-zero-prize.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2017/063-2017-02-attacking-windows-nvidia-driver.md) · [Next post →](../../posts/2017/065-2017-04-over-air-exploiting-broadcoms-wi-fi.md)

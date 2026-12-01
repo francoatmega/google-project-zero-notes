@@ -1,0 +1,71 @@
+{
+  "id": 209,
+  "file": "209-2023-03-multiple-internet-to-baseband-remote-rce",
+  "title": "Multiple Internet to Baseband Remote Code Execution Vulnerabilities in Exynos Modems",
+  "title_pt": "RCE Internet → baseband em modems Exynos",
+  "date": "2023-03-16",
+  "author": "Tim Willis",
+  "words": 762,
+  "url": "https://projectzero.google/2023/03/multiple-internet-to-baseband-remote-rce.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "firmware",
+    "messaging"
+  ],
+  "bug_classes": [
+    "heap-overflow"
+  ],
+  "techniques": [
+    "zero-click"
+  ],
+  "keywords": [
+    "exynos",
+    "baseband",
+    "modem",
+    "samsung",
+    "withheld-details"
+  ],
+  "cves": [
+    "CVE-2023-24033",
+    "CVE-2023-26072",
+    "CVE-2023-26073",
+    "CVE-2023-26074",
+    "CVE-2023-26075",
+    "CVE-2023-26496",
+    "CVE-2023-26497",
+    "CVE-2023-26498"
+  ],
+  "summary": {
+    "en": "18 vulnerabilities in Exynos modems, four of which allow remote code execution with just a phone number; details withheld.",
+    "pt": "18 vulnerabilidades em modems Exynos, quatro permitindo RCE remoto apenas com número de telefone; detalhes retidos."
+  },
+  "topics": {
+    "en": [
+      "Baseband as an attack surface",
+      "Disclosure with withheld details"
+    ],
+    "pt": [
+      "Baseband como superfície",
+      "Disclosure com retenção"
+    ]
+  },
+  "sections": [
+    "Affected devices",
+    "Patch timelines",
+    "Four vulnerabilities being withheld from disclosure",
+    "Related vulnerabilities not being withheld",
+    "Changelog"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Samsung Semiconductor's advisories",
+      "url": "https://semiconductor.samsung.com/support/quality-support/product-security-updates/"
+    }
+  ],
+  "cites": []
+}

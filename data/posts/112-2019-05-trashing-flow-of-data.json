@@ -1,0 +1,75 @@
+{
+  "id": 112,
+  "file": "112-2019-05-trashing-flow-of-data",
+  "title": "Trashing the Flow of Data",
+  "title_pt": "Trashing the Flow of Data (TurboFan)",
+  "date": "2019-05-10",
+  "author": "Stephen Röttger",
+  "words": 2319,
+  "url": "https://projectzero.google/2019/05/trashing-flow-of-data.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "js-engine",
+    "browser"
+  ],
+  "bug_classes": [
+    "jit-bug",
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "arbitrary-rw",
+    "fuzzing"
+  ],
+  "keywords": [
+    "v8",
+    "turbofan",
+    "fuzzilli",
+    "addrof",
+    "fakeobj"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "A bug in V8's TurboFan compiler (crbug 944062) found by fuzzing (Fuzzilli) and audit; explains the flow analysis error and how to get a leak and arbitrary write.",
+    "pt": "Bug no compilador TurboFan do V8 (crbug 944062) achado por fuzzing (fuzzilli) e auditoria; explica o erro de análise de fluxo e como obter leak e escrita arbitrária."
+  },
+  "topics": {
+    "en": [
+      "JIT compilers and optimisations",
+      "Typing/analysis bugs in TurboFan",
+      "addrof/fakeobj and arbitrary write"
+    ],
+    "pt": [
+      "Compiladores JIT e otimizações",
+      "Bugs de tipagem/análise no TurboFan",
+      "addrof/fakeobj e escrita arbitrária"
+    ]
+  },
+  "sections": [
+    "The Vulnerability",
+    "Information Leak",
+    "Arbitrary Write",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "v8.dev/blog/trash-talk",
+      "url": "https://v8.dev/blog/trash-talk"
+    },
+    {
+      "kind": "blog",
+      "label": "Elements kinds",
+      "url": "https://v8.dev/blog/elements-kinds"
+    },
+    {
+      "kind": "blog",
+      "label": "Exploiting math expm1 v8",
+      "url": "https://abiondo.me/2019/01/02/exploiting-math-expm1-v8/#javascript-exploitation-primitives"
+    }
+  ],
+  "cites": []
+}

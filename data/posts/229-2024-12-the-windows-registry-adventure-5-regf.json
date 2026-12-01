@@ -1,0 +1,116 @@
+{
+  "id": 229,
+  "file": "229-2024-12-the-windows-registry-adventure-5-regf",
+  "title": "The Windows Registry Adventure #5: The regf file format",
+  "title_pt": "Windows Registry Adventure #5: formato regf",
+  "date": "2024-12-19",
+  "author": "Mateusz Jurczyk",
+  "words": 20661,
+  "url": "https://projectzero.google/2024/12/the-windows-registry-adventure-5-regf.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel",
+    "filesystem"
+  ],
+  "bug_classes": [
+    "out-of-bounds",
+    "integer-overflow"
+  ],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "registry",
+    "regf",
+    "hive-format",
+    "windows-registry-adventure"
+  ],
+  "cves": [
+    "CVE-2022-35768",
+    "CVE-2022-37956",
+    "CVE-2022-37988",
+    "CVE-2022-38037",
+    "CVE-2023-21748",
+    "CVE-2023-38139",
+    "CVE-2024-26178",
+    "CVE-2024-43452"
+  ],
+  "summary": {
+    "en": "Detailed description of the regf format (base block, bins, cells, keys, values, security descriptors), which represents the tree both on disk and in memory.",
+    "pt": "Descrição detalhada do formato regf (base block, bins, cells, keys, values, security descriptors), que representa a árvore tanto em disco quanto em memória."
+  },
+  "topics": {
+    "en": [
+      "Base block and checksum",
+      "Bins and cells",
+      "Key/value structures"
+    ],
+    "pt": [
+      "Base block e checksum",
+      "Bins e cells",
+      "Estruturas de keys/values"
+    ]
+  },
+  "sections": [
+    "The hive structure: header, bins and cells",
+    "Base block",
+    "Sequence1, Sequence2",
+    "Major, Minor",
+    "RootCell",
+    "Length",
+    "Flags",
+    "LastReorganizeTime",
+    "CheckSum",
+    "Other fields",
+    "Bins",
+    "Cells",
+    "Cell indexes",
+    "Cell types",
+    "Overview of cell types",
+    "Deep dive into each cell type",
+    "Key nodes",
+    "Link nodes",
+    "Subkey indexes",
+    "Security descriptors",
+    "Key values and value lists",
+    "The hive loading and sanitization process",
+    "Self-healing properties",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Windows Registry Deja Vu: The Return of Confused Deputies",
+      "url": "https://j00ru.vexillium.org/talks/confidence-windows-registry-deja-vu-the-return-of-confused-deputies/"
+    },
+    {
+      "kind": "blog",
+      "label": "Containerized registry hives in Windows",
+      "url": "https://dfir.ru/2020/08/15/containerized-registry-hives-in-windows/"
+    },
+    {
+      "kind": "blog",
+      "label": "What is the terminology for describing the various parts of the registry?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20090204-00/?p=19263"
+    },
+    {
+      "kind": "blog",
+      "label": "Syskey and sam",
+      "url": "https://moyix.blogspot.com/2008/02/syskey-and-sam.html"
+    },
+    {
+      "kind": "blog",
+      "label": "The uppercased hell",
+      "url": "https://dfir.ru/2021/10/15/the-uppercased-hell/"
+    }
+  ],
+  "cites": [
+    219,
+    222,
+    224
+  ]
+}

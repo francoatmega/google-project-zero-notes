@@ -1,0 +1,57 @@
+{
+  "id": 242,
+  "file": "242-2025-12-thinking-outside-the-box",
+  "title": "Thinking Outside The Box [dusted off draft from 2017]",
+  "title_pt": "Thinking Outside The Box (rascunho de 2017)",
+  "date": "2025-12-16",
+  "author": "Jann Horn",
+  "words": 2341,
+  "url": "https://projectzero.google/2025/12/thinking-outside-the-box.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "hypervisor",
+    "network"
+  ],
+  "bug_classes": [
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "vm-escape"
+  ],
+  "keywords": [
+    "virtualbox",
+    "packet-heap",
+    "dusted-off-draft"
+  ],
+  "cves": [
+    "CVE-2017-3558"
+  ],
+  "summary": {
+    "en": "An old draft by Jann Horn: a VirtualBox VM escape (CVE-2017-3558) via the network packet heap up to the host process.",
+    "pt": "Rascunho antigo de Jann Horn: escape de VM no VirtualBox (CVE-2017-3558) via heap de pacotes de rede até o processo host."
+  },
+  "topics": {
+    "en": [
+      "VirtualBox packet heap",
+      "From VM to host userspace"
+    ],
+    "pt": [
+      "Heap de pacotes do VirtualBox",
+      "VM → userspace do host"
+    ]
+  },
+  "sections": [
+    "Preface",
+    "Introduction",
+    "The packet heap in VirtualBox",
+    "The Vulnerability",
+    "Exploitation: Going up to host userspace",
+    "Conclusion [from the future]"
+  ],
+  "references": [],
+  "cites": []
+}

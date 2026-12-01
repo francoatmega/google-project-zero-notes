@@ -1,27 +1,46 @@
-# Windows Sandbox Attack Surface Analysis
+# 042 · Windows Sandbox Attack Surface Analysis
 
-> **Análise de superfície de ataque de sandboxes Windows**
+🇧🇷 [Leia em português](042-2015-11-windows-sandbox-attack-surface-analysis.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 042 |
-| Data | 2015-11-18 |
-| Autor | James Forshaw |
-| Tamanho | ~1691 palavras (~7 min de leitura) |
-| Tags | `Windows`, `sandbox`, `tools` |
-| Link | https://projectzero.google/2015/11/windows-sandbox-attack-surface-analysis.html |
+| **Date** | 2015-11-18 |
+| **Author** | James Forshaw |
+| **Reading time** | ~7 min (1691 words) |
+| **Type** | Fuzzing & tooling |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [Sandbox](../../TOPICS.md#components-sandbox) |
+| **Techniques** | [Reverse engineering](../../TOPICS.md#techniques-reverse-engineering) |
+| **Keywords** | `sandbox-attacksurface-analysis-tools`, `tokenviewer`, `gethandles` |
+| **Original post** | https://projectzero.google/2015/11/windows-sandbox-attack-surface-analysis.html |
 
-## Resumo
+## Summary
 
-Forshaw lança suas ferramentas (sandbox-attacksurface-analysis-tools) para enumerar o que um processo sandboxed pode acessar: arquivos, registro, objetos, handles, tokens e mitigações.
+Forshaw releases his tools (sandbox-attacksurface-analysis-tools) to enumerate what a sandboxed process can access: files, registry, objects, handles, tokens and mitigations.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Enumeração de attack surface (Check* tools)
+- [ ] Attack surface enumeration (Check* tools)
 - [ ] TokenViewer, GetHandles, DumpProcessMitigations
-- [ ] Automatizar detecção de regressões
+- [ ] Automating regression detection
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+- [sandbox-attacksurface-analysis-tools / NtObjectManager (Project Zero)](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools) — PowerShell module and tools to inspect tokens, objects, RPC/COM servers and what a sandboxed process can reach. <sub>tool · intermediate</sub>
+
+**Project Zero tools used in this post:**
+
+- [googleprojectzero/sandbox-attacksurface-analysis-tools](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools) — NtObjectManager and tools to analyse Windows sandboxes, tokens, RPC and COM.
+
+## Read first
+
+- [🟡 008 Did the “Man With No Name” Feel Insecure?](../../posts/2014/008-2014-10-did-man-with-no-name-feel-insecure.md "Did the “Man With No Name” Feel Insecure?")
+
+<details><summary>Sections of the original post</summary>
 
 - Background
 - The Check* Tools
@@ -34,20 +53,15 @@ Forshaw lança suas ferramentas (sandbox-attacksurface-analysis-tools) para enum
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [presentation (YouTube)](https://www.youtube.com/watch?v=TN7429iGMU8)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Sandbox attacksurface analysis tools](https://github.com/google/sandbox-attacksurface-analysis-tools)
 
-
-## Posts do Project Zero citados neste post
-
-- [008 — Did the “Man With No Name” Feel Insecure?](../2014/008-2014-10-did-man-with-no-name-feel-insecure.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2015/041-2015-11-hack-galaxy-hunting-bugs-in-samsung.md) · [Next post →](../../posts/2015/043-2015-12-between-rock-and-hard-link.md)

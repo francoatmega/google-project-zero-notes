@@ -1,0 +1,113 @@
+{
+  "id": 235,
+  "file": "235-2025-05-the-windows-registry-adventure-7-attack-surface",
+  "title": "The Windows Registry Adventure #7: Attack surface analysis",
+  "title_pt": "Windows Registry Adventure #7: superfície de ataque",
+  "date": "2025-05-23",
+  "author": "Mateusz Jurczyk",
+  "words": 24035,
+  "url": "https://projectzero.google/2025/05/the-windows-registry-adventure-7-attack-surface.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "logic-bug",
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "code-review"
+  ],
+  "keywords": [
+    "registry",
+    "refcounting",
+    "self-healing",
+    "windows-registry-adventure"
+  ],
+  "cves": [
+    "CVE-2022-34707",
+    "CVE-2023-21772",
+    "CVE-2023-28248",
+    "CVE-2023-35356",
+    "CVE-2023-35382",
+    "CVE-2023-38139",
+    "CVE-2023-38154",
+    "CVE-2024-43641"
+  ],
+  "summary": {
+    "en": "Security properties and attack surface of the Registry: manual refcounting, self-healing, OOM, partial success, complexity and entry points.",
+    "pt": "Propriedades de segurança e superfície do Registro: refcount manual, self-healing, OOM, sucesso parcial, complexidade e pontos de entrada."
+  },
+  "topics": {
+    "en": [
+      "Recurring bug classes",
+      "Entry points (hive loading, syscalls)"
+    ],
+    "pt": [
+      "Classes de bugs recorrentes",
+      "Pontos de entrada (hive loading, syscalls)"
+    ]
+  },
+  "sections": [
+    "Security properties",
+    "Broad range of bug classes",
+    "Manual reference counting",
+    "Aggressive self-healing and recovery",
+    "Unclear boundaries between hard and conventional format requirements",
+    "Susceptibility to mishandling OOM conditions",
+    "Susceptibility to mishandling partial successes",
+    "Overall complexity introduced over time",
+    "Entry points",
+    "Hive loading",
+    "App hives",
+    "User hives and Mandatory User Profiles",
+    "Log file parsing: .LOG/.LOG1/.LOG2",
+    "Log file parsing: KTM logs",
+    "Direct registry operations through standard syscalls",
+    "Incorporating advanced features",
+    "Predefined keys and symbolic links",
+    "Registry virtualization",
+    "Transactions",
+    "Layered keys",
+    "Alternative registry attack targets",
+    "Drivers implementing registry callbacks",
+    "Privileged registry clients: programs and drivers",
+    "Vulnerability primitives",
+    "Pool memory corruption"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Practical Exploitation of Registry Vulnerabilities in the Windows Kernel",
+      "url": "https://j00ru.vexillium.org/talks/offensivecon-practical-exploitation-of-windows-registry-vulnerabilities/"
+    },
+    {
+      "kind": "talk",
+      "label": "Case study of recent Windows vulnerabilities",
+      "url": "https://j00ru.vexillium.org/slides/2010/confidence.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Windows Registry Deja Vu: The Return of Confused Deputies",
+      "url": "https://j00ru.vexillium.org/talks/confidence-windows-registry-deja-vu-the-return-of-confused-deputies/"
+    },
+    {
+      "kind": "blog",
+      "label": "Diagnosing why you cannot create a stable subkey under a volatile parent key",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20170525-00/?p=96225"
+    }
+  ],
+  "cites": [
+    84,
+    178,
+    219,
+    224,
+    229,
+    233
+  ]
+}

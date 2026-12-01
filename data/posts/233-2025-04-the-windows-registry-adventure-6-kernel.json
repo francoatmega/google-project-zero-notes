@@ -1,0 +1,104 @@
+{
+  "id": 233,
+  "file": "233-2025-04-the-windows-registry-adventure-6-kernel",
+  "title": "The Windows Registry Adventure #6: Kernel-mode objects",
+  "title_pt": "Windows Registry Adventure #6: objetos de kernel",
+  "date": "2025-04-16",
+  "author": "Mateusz Jurczyk",
+  "words": 17280,
+  "url": "https://projectzero.google/2025/04/the-windows-registry-adventure-6-kernel.html",
+  "kind": "research",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "registry",
+    "hhive",
+    "cmhive",
+    "kcb",
+    "windows-registry-adventure"
+  ],
+  "cves": [
+    "CVE-2023-21748",
+    "CVE-2023-23420",
+    "CVE-2023-28271",
+    "CVE-2023-36404",
+    "CVE-2024-43452",
+    "CVE-2024-49114"
+  ],
+  "summary": {
+    "en": "Kernel structures of the Registry (_HHIVE, _CMHIVE, KCB, etc.), locks, dirty blocks and logs.",
+    "pt": "Estruturas de kernel do Registro (_HHIVE, _CMHIVE, KCB etc.), locks, dirty blocks e logs."
+  },
+  "topics": {
+    "en": [
+      "_HHIVE/_CMHIVE",
+      "Key control blocks",
+      "Synchronisation"
+    ],
+    "pt": [
+      "_HHIVE/_CMHIVE",
+      "Key control blocks",
+      "Sincronização"
+    ]
+  },
+  "sections": [
+    "Hive structures",
+    "_HHIVE structure overview",
+    "Signature",
+    "Function pointers",
+    "Hive load failure information",
+    "Base block",
+    "Synchronization locks",
+    "Dirty blocks information",
+    "Hive flags",
+    "Log file information",
+    "Hive version",
+    "View map",
+    "Cell maps",
+    "_CMHIVE structure overview",
+    "Key structures",
+    "Key body",
+    "Key control block",
+    "Reference count",
+    "Basic key information",
+    "Cached data from the key node",
+    "Extended flags",
+    "Key body list",
+    "KCB lock",
+    "Transacted state",
+    "Layered key state"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Practical Exploitation of Registry Vulnerabilities in the Windows Kernel",
+      "url": "https://j00ru.vexillium.org/talks/offensivecon-practical-exploitation-of-windows-registry-vulnerabilities/"
+    },
+    {
+      "kind": "blog",
+      "label": "Why is a registry file called a hive?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20030808-00/?p=42943"
+    },
+    {
+      "kind": "blog",
+      "label": "Locking your registry keys for fun and",
+      "url": "https://www.tiraniddo.dev/2017/07/locking-your-registry-keys-for-fun-and.html"
+    }
+  ],
+  "cites": [
+    219,
+    224,
+    229
+  ]
+}

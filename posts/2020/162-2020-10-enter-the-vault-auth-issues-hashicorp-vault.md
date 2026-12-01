@@ -1,28 +1,34 @@
-# Enter the Vault: Authentication Issues in HashiCorp Vault
+# 162 · Enter the Vault: Authentication Issues in HashiCorp Vault
 
-> **Enter the Vault: autenticação no HashiCorp Vault**
+🇧🇷 [Leia em português](162-2020-10-enter-the-vault-auth-issues-hashicorp-vault.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 162 |
-| Data | 2020-10-06 |
-| Autor | Felix Wilhelm |
-| Tamanho | ~3947 palavras (~17 min de leitura) |
-| Tags | `cloud`, `AWS`, `GCP`, `auth bypass` |
-| Link | https://projectzero.google/2020/10/enter-the-vault-auth-issues-hashicorp-vault.html |
+| **Date** | 2020-10-06 |
+| **Author** | Felix Wilhelm |
+| **Reading time** | ~17 min (3947 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Components** | [Cloud](../../TOPICS.md#components-cloud) |
+| **Bug classes** | [Logic bug](../../TOPICS.md#bug_classes-logic-bug) |
+| **Techniques** | [Authentication bypass](../../TOPICS.md#techniques-auth-bypass) |
+| **Keywords** | `hashicorp-vault`, `aws`, `gcp`, `sts`, `go` |
+| **CVEs** | [CVE-2020-16250](https://www.cve.org/CVERecord?id=CVE-2020-16250) |
+| **Original post** | https://projectzero.google/2020/10/enter-the-vault-auth-issues-hashicorp-vault.html |
 
-## Resumo
+## Summary
 
-Felix Wilhelm mostra dois bypasses de autenticação no Vault (métodos aws e gcp): abuso de sts:GetCallerIdentity e confusão de identidade, ilustrando bugs em software "cloud-native".
+Felix Wilhelm shows two authentication bypasses in Vault (the aws and gcp methods): abusing sts:GetCallerIdentity and identity confusion, illustrating bugs in "cloud-native" software.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Métodos de autenticação do Vault
+- [ ] Vault authentication methods
 - [ ] AWS STS GetCallerIdentity
-- [ ] Server-side request forgery de identidade
-- [ ] Bugs lógicos em Go/cloud
+- [ ] Identity request forgery
+- [ ] Logic bugs in Go/cloud code
 
-<details><summary>Seções do post original</summary>
+<details><summary>Sections of the original post</summary>
 
 - Introduction
 - Authenticating to Vault
@@ -33,12 +39,11 @@ Felix Wilhelm mostra dois bypasses de autenticação no Vault (métodos aws e gc
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Jwt json web token security](https://research.securitum.com/jwt-json-web-token-security/)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2020/161-2020-10-announcing-fuzzilli-research-grant.md) · [Next post →](../../posts/2020/163-2020-11-oops-i-missed-it-again.md)

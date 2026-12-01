@@ -1,0 +1,76 @@
+{
+  "id": 182,
+  "file": "182-2021-06-an-epyc-escape-case-study-of-kvm",
+  "title": "An EPYC escape: Case-study of a KVM breakout",
+  "title_pt": "An EPYC escape: escape de KVM",
+  "date": "2021-06-29",
+  "author": "Felix Wilhelm",
+  "words": 6414,
+  "url": "https://projectzero.google/2021/06/an-epyc-escape-case-study-of-kvm.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "linux"
+  ],
+  "components": [
+    "hypervisor"
+  ],
+  "bug_classes": [
+    "race-condition",
+    "logic-bug"
+  ],
+  "techniques": [
+    "vm-escape",
+    "rop"
+  ],
+  "keywords": [
+    "kvm",
+    "amd-svm",
+    "vmcb",
+    "nested-virtualisation"
+  ],
+  "cves": [
+    "CVE-2021-29657"
+  ],
+  "summary": {
+    "en": "Felix Wilhelm exploits a bug in KVM's AMD (SVM) nested virtualisation to escape the guest and run code on the host.",
+    "pt": "Felix Wilhelm explora bug na virtualização aninhada de AMD (SVM) do KVM para escapar do guest e executar código no host."
+  },
+  "topics": {
+    "en": [
+      "KVM and nested virtualisation",
+      "AMD SVM / VMCB",
+      "TOCTOU in the hypervisor"
+    ],
+    "pt": [
+      "KVM e nested virtualization",
+      "AMD SVM / VMCB",
+      "TOCTOU no hypervisor"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "KVM",
+    "The Bug",
+    "The Exploit",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "AMD64 Architecture Programmer’s Manual, Volume 2: System Programming Chapter 15",
+      "url": "https://www.amd.com/system/files/TechDocs/24593.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "BIOS and Kernel Developer’s Guide",
+      "url": "https://www.amd.com/system/files/TechDocs/52740_16h_Models_30h-3Fh_BKDG.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "AMD IBS Toolkit",
+      "url": "https://github.com/jlgreathouse/AMD_IBS_Toolkit"
+    }
+  ],
+  "cites": []
+}

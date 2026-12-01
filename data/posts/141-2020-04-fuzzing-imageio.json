@@ -1,0 +1,97 @@
+{
+  "id": 141,
+  "file": "141-2020-04-fuzzing-imageio",
+  "title": "Fuzzing ImageIO",
+  "title_pt": "Fuzzing do ImageIO",
+  "date": "2020-04-28",
+  "author": "Samuel Groß",
+  "words": 2152,
+  "url": "https://projectzero.google/2020/04/fuzzing-imageio.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "ios",
+    "macos"
+  ],
+  "components": [
+    "media",
+    "messaging"
+  ],
+  "bug_classes": [
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "fuzzing",
+    "zero-click"
+  ],
+  "keywords": [
+    "imageio",
+    "openexr",
+    "image-parsers",
+    "closed-source-fuzzing"
+  ],
+  "cves": [
+    "CVE-2020-11760",
+    "CVE-2020-11762",
+    "CVE-2020-11763",
+    "CVE-2020-11764",
+    "CVE-2020-3826",
+    "CVE-2020-3827",
+    "CVE-2020-3878",
+    "CVE-2020-3880"
+  ],
+  "summary": {
+    "en": "Fuzzing the image parsers of Apple's ImageIO (reachable zero-click via messengers), with bugs found including in OpenEXR.",
+    "pt": "Fuzzing de parsers de imagem do ImageIO da Apple (alcançáveis zero-click via mensageiros), com bugs encontrados inclusive no OpenEXR."
+  },
+  "topics": {
+    "en": [
+      "ImageIO as a zero-click surface",
+      "Fuzzing closed-source code",
+      "OpenEXR"
+    ],
+    "pt": [
+      "ImageIO como superfície zero-click",
+      "Fuzzing de código fechado",
+      "OpenEXR"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "An Introduction to ImageIO.framework",
+    "Fuzzing Closed Source Image Parsers",
+    "OpenEXR",
+    "Recommendations",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Full-speed Fuzzing: Reducing Fuzzing Overhead through Coverage-guided Tracing",
+      "url": "https://arxiv.org/abs/1812.11875"
+    },
+    {
+      "kind": "paper",
+      "label": "19 Kyoto Fuzzing Binaries using Dynamic Instrumentation",
+      "url": "https://project.inria.fr/FranceJapanICST/files/2019/04/19-Kyoto-Fuzzing_Binaries_using_Dynamic_Instrumentation.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "instrumentation (YouTube)",
+      "url": "https://youtu.be/fTNzylTMYks"
+    },
+    {
+      "kind": "blog",
+      "label": "Hacking whatsapp gif rce",
+      "url": "https://awakened1712.github.io/hacking/hacking-whatsapp-gif-rce/"
+    },
+    {
+      "kind": "blog",
+      "label": "Cve 2019 11931",
+      "url": "https://www.facebook.com/security/advisories/cve-2019-11931"
+    }
+  ],
+  "cites": [
+    131
+  ]
+}

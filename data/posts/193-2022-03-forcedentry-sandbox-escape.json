@@ -1,0 +1,87 @@
+{
+  "id": 193,
+  "file": "193-2022-03-forcedentry-sandbox-escape",
+  "title": "FORCEDENTRY: Sandbox Escape",
+  "title_pt": "FORCEDENTRY: sandbox escape",
+  "date": "2022-03-31",
+  "author": "Ian Beer",
+  "words": 3215,
+  "url": "https://projectzero.google/2022/03/forcedentry-sandbox-escape.html",
+  "kind": "itw",
+  "difficulty": "advanced",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "ipc",
+    "sandbox"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "sandbox-escape"
+  ],
+  "keywords": [
+    "forcedentry",
+    "nso",
+    "nspredicate",
+    "nsexpression",
+    "nsxpc"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Second part: the sandbox escape via NSPredicate/NSExpression and NSXPC, allowing arbitrary code to be evaluated in a process outside IMTranscoderAgent.",
+    "pt": "Segunda parte: escape do sandbox via NSPredicate/NSExpression e NSXPC, permitindo avaliar código arbitrário em processo fora do IMTranscoderAgent."
+  },
+  "topics": {
+    "en": [
+      "NSPredicate/NSExpression as a language",
+      "NSXPC",
+      "Logic instead of memory corruption"
+    ],
+    "pt": [
+      "NSPredicate/NSExpression como linguagem",
+      "NSXPC",
+      "Lógica em vez de memory corruption"
+    ]
+  },
+  "sections": [
+    "An observation",
+    "NSExpression NSPredicate NSExpression",
+    "A tale of two parts",
+    "Covering tracks",
+    "NSXPC",
+    "Grep to the rescue",
+    "Parsing vs Evaluation",
+    "Old techniques, new tricks",
+    "Finding a voice",
+    "Predicated Sections",
+    "Payload 2",
+    "Expression 1",
+    "Expression 2",
+    "Expression 3",
+    "Expression 4",
+    "Expression 5",
+    "Expression 6",
+    "End of the line",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Login summer19 03 serebryany",
+      "url": "https://www.usenix.org/system/files/login/articles/login_summer19_03_serebryany.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "See no eval runtime code execution objc",
+      "url": "https://blog.chichou.me/2021/01/16/see-no-eval-runtime-code-execution-objc/"
+    }
+  ],
+  "cites": [
+    113,
+    133,
+    189
+  ]
+}

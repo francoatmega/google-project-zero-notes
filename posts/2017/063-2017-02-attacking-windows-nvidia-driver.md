@@ -1,27 +1,40 @@
-# Attacking the Windows NVIDIA Driver
+# 063 · Attacking the Windows NVIDIA Driver
 
-> **Atacando o driver NVIDIA no Windows**
+🇧🇷 [Leia em português](063-2017-02-attacking-windows-nvidia-driver.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 063 |
-| Data | 2017-02-14 |
-| Autor | Oliver Chang |
-| Tamanho | ~1796 palavras (~8 min de leitura) |
-| Tags | `Windows`, `driver`, `GPU`, `kernel` |
-| Link | https://projectzero.google/2017/02/attacking-windows-nvidia-driver.html |
+| **Date** | 2017-02-14 |
+| **Author** | Oliver Chang |
+| **Reading time** | ~8 min (1796 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel), [GPU & graphics](../../TOPICS.md#components-gpu) |
+| **Bug classes** | [Out-of-bounds access](../../TOPICS.md#bug_classes-out-of-bounds), [Logic bug](../../TOPICS.md#bug_classes-logic-bug) |
+| **Techniques** | [Code review / auditing](../../TOPICS.md#techniques-code-review), [Reverse engineering](../../TOPICS.md#techniques-reverse-engineering) |
+| **Keywords** | `nvidia`, `wddm`, `dxgkddiescape`, `chrome-gpu-process` |
+| **Original post** | https://projectzero.google/2017/02/attacking-windows-nvidia-driver.html |
 
-## Resumo
+## Summary
 
-Oliver Chang analisa a superfície do driver kernel NVIDIA (WDDM: DxgkDdiEscape etc.) e vários bugs encontrados, discutindo vetores a partir do processo GPU do Chrome.
+Oliver Chang analyses the attack surface of the NVIDIA kernel driver (WDDM: DxgkDdiEscape etc.) and several bugs found, discussing vectors from Chrome's GPU process.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Interfaces WDDM (Escape, SubmitBuffer)
-- [ ] Validação incorreta de entradas de usuário
-- [ ] Superfície de drivers de GPU
+- [ ] WDDM interfaces (Escape, SubmitBuffer)
+- [ ] Incorrect validation of user input
+- [ ] GPU driver attack surface
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+- [HackSys Extreme Vulnerable Driver (HEVD)](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver) — Intentionally vulnerable Windows driver with stack/pool overflows, UAF, type confusion, double fetch and more. <sub>lab · intermediate</sub>
+- [Connor McGarr's blog](https://connormcgarr.github.io/) — Deep posts on modern Windows kernel and browser exploitation (CFG, CET, HVCI, kCFG, VBS). <sub>reading · advanced</sub>
+
+<details><summary>Sections of the original post</summary>
 
 - Kernel WDDM interfaces
 - DxgkDdiEscape
@@ -39,12 +52,11 @@ Oliver Chang analisa a superfície do driver kernel NVIDIA (WDDM: DxgkDdiEscape 
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
 - [372.90 win10 win8 win7 desktop release notes](http://us.download.nvidia.com/Windows/372.90/372.90-win10-win8-win7-desktop-release-notes.pdf)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2017/062-2017-02-lifting-hyper-visor-bypassing-samsungs.md) · [Next post →](../../posts/2017/064-2017-03-project-zero-prize-conclusion.md)

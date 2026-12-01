@@ -1,0 +1,77 @@
+{
+  "id": 160,
+  "file": "160-2020-09-attacking-qualcomm-adreno-gpu",
+  "title": "Attacking the Qualcomm Adreno GPU",
+  "title_pt": "Atacando a GPU Qualcomm Adreno",
+  "date": "2020-09-08",
+  "author": "Ben Hawkes",
+  "words": 6504,
+  "url": "https://projectzero.google/2020/09/attacking-qualcomm-adreno-gpu.html",
+  "kind": "research",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "kernel",
+    "gpu"
+  ],
+  "bug_classes": [
+    "race-condition",
+    "logic-bug"
+  ],
+  "techniques": [
+    "sandbox-escape",
+    "privesc"
+  ],
+  "keywords": [
+    "adreno",
+    "kgsl",
+    "qualcomm",
+    "gpu-shared-memory"
+  ],
+  "cves": [
+    "CVE-2019-10567",
+    "CVE-2020-11179"
+  ],
+  "summary": {
+    "en": "The attack surface of the kgsl (Adreno) driver reachable from apps and a bug that allows escaping the sandbox, with an analysis of GPU mechanisms.",
+    "pt": "Superfície do driver kgsl (Adreno) acessível de apps e bug que permite escapar do sandbox, com análise de mecanismos de GPU."
+  },
+  "topics": {
+    "en": [
+      "GPU drivers on Android",
+      "GPU/CPU shared memory",
+      "App sandbox escape"
+    ],
+    "pt": [
+      "Drivers de GPU no Android",
+      "Memória compartilhada GPU/CPU",
+      "Escape do sandbox de app"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "TiYunZong: An Exploit Chain to Remotely Root Modern Android Devices",
+      "url": "https://github.com/secmob/TiYunZong-An-Exploit-Chain-to-Remotely-Root-Modern-Android-Devices/blob/master/us-20-Gong-TiYunZong-An-Exploit-Chain-to-Remotely-Root-Modern-Android-Devices-wp.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Armv8 a address translation 100940 0100 en",
+      "url": "https://static.docs.arm.com/100940/0100/armv8_a_address%20translation_100940_0100_en.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "SMMUv3 architecture specification IHI0070B",
+      "url": "https://static.docs.arm.com/ihi0070/b/SMMUv3_architecture_specification_IHI0070B.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "CVE-2019-10567",
+      "url": "https://www.qualcomm.com/company/product-security/bulletins/february-2020-bulletin#_cve-2019-10567"
+    }
+  ],
+  "cites": []
+}

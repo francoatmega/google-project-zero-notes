@@ -1,26 +1,36 @@
-# Announcing the Fuzzilli Research Grant Program
+# 161 · Announcing the Fuzzilli Research Grant Program
 
-> **Programa de bolsas de pesquisa do Fuzzilli**
+🇧🇷 [Leia em português](161-2020-10-announcing-fuzzilli-research-grant.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 161 |
-| Data | 2020-10-01 |
-| Autor | Samuel Groß |
-| Tamanho | ~974 palavras (~4 min de leitura) |
-| Tags | `institucional`, `fuzzing`, `JavaScript` |
-| Link | https://projectzero.google/2020/10/announcing-fuzzilli-research-grant.html |
+| **Date** | 2020-10-01 |
+| **Author** | Samuel Groß |
+| **Reading time** | ~4 min (974 words) |
+| **Type** | Policy & process |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Components** | [JavaScript engine / JIT](../../TOPICS.md#components-js-engine) |
+| **Techniques** | [Fuzzing](../../TOPICS.md#techniques-fuzzing) |
+| **Keywords** | `fuzzilli`, `research-grant` |
+| **Original post** | https://projectzero.google/2020/10/announcing-fuzzilli-research-grant.html |
 
-## Resumo
+## Summary
 
-Anúncio de programa piloto de US$50.000 em créditos de Google Compute para pesquisadores que queiram melhorar fuzzing de engines JavaScript com o Fuzzilli.
+Announcement of a pilot programme giving $50,000 in Google Compute credits to researchers who want to improve JavaScript engine fuzzing with Fuzzilli.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Fuzzilli e fuzzing de JS engines
-- [ ] Apoio à pesquisa externa
+- [ ] Fuzzilli and JS engine fuzzing
+- [ ] Supporting external research
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+**Project Zero tools used in this post:**
+
+- [googleprojectzero/fuzzilli](https://github.com/googleprojectzero/fuzzilli) — Coverage-guided JavaScript engine fuzzer based on an intermediate language (FuzzIL).
+
+<details><summary>Sections of the original post</summary>
 
 - Overview
 - Timeline
@@ -30,12 +40,11 @@ Anúncio de programa piloto de US$50.000 em créditos de Google Compute para pes
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Research grants](https://edu.google.com/programs/credits/research/?modal_active=none)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2020/160-2020-09-attacking-qualcomm-adreno-gpu.md) · [Next post →](../../posts/2020/162-2020-10-enter-the-vault-auth-issues-hashicorp-vault.md)

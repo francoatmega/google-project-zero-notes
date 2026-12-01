@@ -1,0 +1,68 @@
+{
+  "id": 136,
+  "file": "136-2020-02-several-months-in-life-of-part2",
+  "title": "A day^W^W Several months in the life of Project Zero - Part 2: The Chrome exploit of suffering",
+  "title_pt": "Vários meses na vida do PZ - parte 2: o exploit",
+  "date": "2020-02-11",
+  "author": "Sergei Glazunov and Mark Brand",
+  "words": 4241,
+  "url": "https://projectzero.google/2020/02/several-months-in-life-of-part2.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "browser",
+    "network"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "heap-grooming",
+    "arbitrary-rw"
+  ],
+  "keywords": [
+    "chrome",
+    "partitionalloc",
+    "websocketframe",
+    "stl-containers"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Exploiting the HttpCache bug: target objects (STL containers, WebSocketFrame), allocation patterns, infoleak and code execution in the network stack.",
+    "pt": "Exploração do bug do HttpCache: objetos alvo (STL containers, WebSocketFrame), padrões de alocação, infoleak e execução de código no network stack."
+  },
+  "topics": {
+    "en": [
+      "Exploiting bugs in the network stack",
+      "Heap shaping with PartitionAlloc",
+      "Infoleak and code execution"
+    ],
+    "pt": [
+      "Exploração de bugs no network stack",
+      "Heap shaping com PartitionAlloc",
+      "Infoleak e code execution"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Chapter 4. The Exploit.",
+    "NetToMojoPendingBuffer",
+    "Going after STL containers.",
+    "WatcherDispatcher.",
+    "WebSocketFrame",
+    "Allocation Patterns",
+    "Infoleak",
+    "Code Execution",
+    "Recap: Component breakdown",
+    "Chapter 5. More reliable exploit",
+    "Cookie-based heap grooming",
+    "Chapter 6. Conclusion"
+  ],
+  "references": [],
+  "cites": [
+    135
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": 173,
+  "file": "173-2021-01-the-state-of-state-machines",
+  "title": "The State of State Machines",
+  "title_pt": "The State of State Machines",
+  "date": "2021-01-19",
+  "author": "Natalie Silvanovich",
+  "words": 3789,
+  "url": "https://projectzero.google/2021/01/the-state-of-state-machines.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "messaging"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [],
+  "keywords": [
+    "webrtc",
+    "signalling",
+    "state-machines",
+    "signal",
+    "duo",
+    "messenger",
+    "privacy"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "State machine bugs in call signalling (Signal, Duo, Messenger, JioChat, Mocha) that allowed transmitting the callee's audio/video without them answering.",
+    "pt": "Bugs de máquina de estados em sinalização de chamadas (Signal, Duo, Messenger, JioChat, Mocha) que permitiam transmitir áudio/vídeo do chamado sem que ele atendesse."
+  },
+  "topics": {
+    "en": [
+      "Signalling and state machines",
+      "Logic bugs in WebRTC",
+      "Privacy impact"
+    ],
+    "pt": [
+      "Signalling e state machines",
+      "Bugs lógicos em WebRTC",
+      "Impacto de privacidade"
+    ]
+  },
+  "sections": [
+    "WebRTC and State Machines",
+    "Signal Messenger",
+    "JioChat and Mocha",
+    "Duo",
+    "Facebook Messenger",
+    "Other Applications",
+    "Discussion",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Video engineering",
+      "url": "https://engineering.fb.com/2020/12/21/video-engineering/rsys/"
+    },
+    {
+      "kind": "blog",
+      "label": "Under the hood building and open sourcing fbthrift",
+      "url": "https://engineering.fb.com/2014/02/20/open-source/under-the-hood-building-and-open-sourcing-fbthrift/"
+    }
+  ],
+  "cites": [
+    96,
+    152,
+    155
+  ]
+}

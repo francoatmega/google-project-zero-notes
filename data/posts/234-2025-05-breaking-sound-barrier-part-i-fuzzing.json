@@ -1,0 +1,130 @@
+{
+  "id": 234,
+  "file": "234-2025-05-breaking-sound-barrier-part-i-fuzzing",
+  "title": "Breaking the Sound Barrier Part I: Fuzzing CoreAudio with Mach Messages",
+  "title_pt": "Breaking the Sound Barrier I: fuzzing CoreAudio via Mach messages",
+  "date": "2025-05-09",
+  "author": "Dillon Franke",
+  "words": 6043,
+  "url": "https://projectzero.google/2025/05/breaking-sound-barrier-part-i-fuzzing.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "macos"
+  ],
+  "components": [
+    "ipc",
+    "media",
+    "os-services"
+  ],
+  "bug_classes": [
+    "type-confusion",
+    "double-free"
+  ],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "coreaudiod",
+    "mach-messages",
+    "mig",
+    "jackalope",
+    "tinyinst",
+    "knowledge-driven-fuzzing"
+  ],
+  "cves": [
+    "CVE-2024-54529"
+  ],
+  "summary": {
+    "en": "\"Knowledge-driven fuzzing\" of coreaudiod via Mach messages with a direct harness and Jackalope/TinyInst, finding a type confusion and a double free.",
+    "pt": "\"Knowledge-driven fuzzing\" do coreaudiod via Mach messages com harness direto e Jackalope/TinyInst, encontrando type confusion e double free."
+  },
+  "topics": {
+    "en": [
+      "Choosing a target and attack vector",
+      "Direct vs. interprocess harness",
+      "MIG handlers and the dyld shared cache",
+      "Instrumentation with Jackalope"
+    ],
+    "pt": [
+      "Escolher alvo e vetor de ataque",
+      "Harness direto vs. interprocess",
+      "MIG handlers e dyld shared cache",
+      "Instrumentação com Jackalope"
+    ]
+  },
+  "sections": [
+    "The Approach: Knowledge-Driven Fuzzing",
+    "Identify an Attack Vector",
+    "Previous Work and Background",
+    "Choose a Target",
+    "Create a Fuzzing Harness",
+    "Determining an Entry Point",
+    "Option 1: Interprocess Fuzzing",
+    "Option 2: Direct Harness",
+    "Finding the Mach Messager Handler",
+    "The Dyld Shared Cache",
+    "Creating a Basic Fuzzing Harness",
+    "Harvesting Legitimate Mach Messages",
+    "Fuzz and Produce Crashes",
+    "Iterate on the Fuzzing Harness",
+    "Iteration 1: Target Initialization",
+    "Iteration 2: API Call Chaining",
+    "Iteration 3: Mocking Out Buggy/Unneeded Functionality",
+    "Iteration 4: Improving Sample Structure",
+    "Message Handler Syntax Checks",
+    "Out-of-Line (OOL) Message Data",
+    "The Vulnerability",
+    "The Hardware Abstraction Layer (HAL)",
+    "An Intriguing Crash",
+    "What Went Wrong?",
+    "Affected Functions"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "D2T1%20 %20Summer%20of%20Fuzz%20 %20MacOS%20 %20Jeremy%20Brown",
+      "url": "https://conference.hitb.org/hitbsecconf2021sin/materials/D2T1%2520-%2520Summer%2520of%2520Fuzz%2520-%2520MacOS%2520-%2520Jeremy%2520Brown.pdf#page=11"
+    },
+    {
+      "kind": "talk",
+      "label": "OffensiveCon Talk from 2019",
+      "url": "https://youtu.be/xzG0pLM4Q64"
+    },
+    {
+      "kind": "blog",
+      "label": "Pwn2own 2018 exploit development",
+      "url": "https://blog.ret2.io/2018/06/05/pwn2own-2018-exploit-development/"
+    },
+    {
+      "kind": "blog",
+      "label": "Xnu ipc i mach messages",
+      "url": "https://dmcyk.xyz/post/xnu_ipc_i_mach_messages/"
+    },
+    {
+      "kind": "blog",
+      "label": "Dyld shared cache extractor",
+      "url": "https://github.com/keith/dyld-shared-cache-extractor"
+    },
+    {
+      "kind": "blog",
+      "label": "Out-of-line (OOL) data",
+      "url": "https://dmcyk.xyz/post/xnu_ipc_iii_ool_data/"
+    },
+    {
+      "kind": "blog",
+      "label": "Audit tokens explained",
+      "url": "https://knight.sc/reverse%20engineering/2020/03/20/audit-tokens-explained.html"
+    },
+    {
+      "kind": "blog",
+      "label": "M Newtonsoft Json JsonConvert DeserializeObject 1",
+      "url": "https://www.newtonsoft.com/json/help/html/M_Newtonsoft_Json_JsonConvert_DeserializeObject__1.htm"
+    }
+  ],
+  "cites": [
+    24,
+    58,
+    119
+  ]
+}

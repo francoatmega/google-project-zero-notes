@@ -1,0 +1,62 @@
+{
+  "id": 197,
+  "file": "197-2022-05-release-of-technical-report-into-amd",
+  "title": "Release of Technical Report into the AMD Security Processor",
+  "title_pt": "Relatório técnico sobre AMD Security Processor",
+  "date": "2022-05-10",
+  "author": "James Forshaw",
+  "words": 320,
+  "url": "https://projectzero.google/2022/05/release-of-technical-report-into-amd.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "hardware"
+  ],
+  "components": [
+    "firmware",
+    "cpu"
+  ],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "amd",
+    "psp",
+    "asp",
+    "sev",
+    "technical-report"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Announcement of a joint technical report with Google Cloud on the AMD Secure Processor and SEV.",
+    "pt": "Anúncio de relatório técnico conjunto com Google Cloud sobre o AMD Secure Processor e SEV."
+  },
+  "topics": {
+    "en": [
+      "AMD PSP / ASP",
+      "Firmware security"
+    ],
+    "pt": [
+      "AMD PSP / ASP",
+      "Segurança de firmware"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "AMD GPZ Technical Report FINAL 05 2022",
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/AMD_GPZ-Technical_Report_FINAL_05_2022.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Secure Encrypted Virtualization (SEV)",
+      "url": "https://www.amd.com/en/processors/amd-secure-encrypted-virtualization"
+    },
+    {
+      "kind": "blog",
+      "label": "Google Cloud security blog",
+      "url": "https://cloud.google.com/blog/products/identity-security/google-amd-partner-to-build-a-more-secure-future-with-confidential-computing"
+    }
+  ],
+  "cites": []
+}

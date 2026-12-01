@@ -1,0 +1,63 @@
+{
+  "id": 7,
+  "file": "007-2014-10-more-mac-os-x-and-iphone-sandbox",
+  "title": "More Mac OS X and iPhone sandbox escapes and kernel bugs",
+  "title_pt": "Mais sandbox escapes e bugs de kernel OS X/iOS",
+  "date": "2014-10-01",
+  "author": "Ian Beer",
+  "words": 637,
+  "url": "https://projectzero.google/2014/10/more-mac-os-x-and-iphone-sandbox.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "macos",
+    "ios"
+  ],
+  "components": [
+    "kernel",
+    "sandbox"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "kaslr-bypass",
+    "sandbox-escape",
+    "code-review",
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "iokit",
+    "xnu",
+    "kaslr"
+  ],
+  "cves": [
+    "CVE-2014-4394",
+    "CVE-2014-4395",
+    "CVE-2014-4396",
+    "CVE-2014-4397",
+    "CVE-2014-4399",
+    "CVE-2014-4400",
+    "CVE-2014-4401",
+    "CVE-2014-4403"
+  ],
+  "summary": {
+    "en": "Summary of bugs fixed in OS X 10.9.5/iOS 8 found through manual code audit and binary analysis: a KASLR bypass due to weak randomisation, IOKit bugs and sandbox escapes. Each item links the PoC on the tracker.",
+    "pt": "Resumo de bugs corrigidos no OS X 10.9.5/iOS 8 encontrados por auditoria manual de código e análise binária: bypass de KASLR por baixa randomização, bugs em IOKit e escapes de sandbox. Cada item linka o PoC no tracker."
+  },
+  "topics": {
+    "en": [
+      "KASLR bypass via insufficient early-heap randomisation",
+      "IOKit driver bugs reachable from the sandbox",
+      "Manual code audit vs. binary analysis",
+      "Using public PoCs for study"
+    ],
+    "pt": [
+      "KASLR bypass por randomização insuficiente do heap inicial",
+      "Bugs de drivers IOKit acessíveis do sandbox",
+      "Auditoria manual de código vs. análise binária",
+      "Uso de PoCs públicos para estudo"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": []
+}

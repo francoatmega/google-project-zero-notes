@@ -1,0 +1,74 @@
+{
+  "id": 43,
+  "file": "043-2015-12-between-rock-and-hard-link",
+  "title": "Between a Rock and a Hard Link",
+  "title_pt": "Between a Rock and a Hard Link",
+  "date": "2015-12-04",
+  "author": "James Forshaw",
+  "words": 1739,
+  "url": "https://projectzero.google/2015/12/between-rock-and-hard-link.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "filesystem"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "symlink-abuse",
+    "privesc"
+  ],
+  "keywords": [
+    "ntfs",
+    "hard-links",
+    "mozilla-maintenance-service"
+  ],
+  "cves": [
+    "CVE-2015-4446",
+    "CVE-2015-4481",
+    "CVE-2015-6113"
+  ],
+  "summary": {
+    "en": "Explains NTFS hard links as a primitive for exploiting privileged file overwrites (e.g. the Mozilla Maintenance Service), and Microsoft's changes to limit their use from sandboxes.",
+    "pt": "Explica hard links NTFS como primitiva para explorar sobrescritas privilegiadas de arquivo (ex.: Mozilla Maintenance Service), e as mudanças da Microsoft para limitar o uso a partir de sandboxes."
+  },
+  "topics": {
+    "en": [
+      "NTFS hard links: pros and cons",
+      "Privileged file overwrite",
+      "Exploit in the Mozilla Maintenance Service"
+    ],
+    "pt": [
+      "NTFS hard links: prós e contras",
+      "Privileged file overwrite",
+      "Exploit no Mozilla Maintenance Service"
+    ]
+  },
+  "sections": [
+    "NTFS Hard Links",
+    "Pros",
+    "Cons",
+    "Quick Exploit, Mozilla Maintenance Service",
+    "So What’s Changed?",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "44con",
+      "url": "http://44con.com/"
+    },
+    {
+      "kind": "blog",
+      "label": "Symboliclink testing tools",
+      "url": "https://github.com/google/symboliclink-testing-tools"
+    }
+  ],
+  "cites": [
+    35
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "id": 205,
+  "file": "205-2022-11-mind-the-gap",
+  "title": "Mind the Gap",
+  "title_pt": "Mind the Gap (patch gap)",
+  "date": "2022-11-22",
+  "author": "Ian Beer",
+  "words": 687,
+  "url": "https://projectzero.google/2022/11/mind-the-gap.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "kernel",
+    "gpu"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "patch-gap"
+  ],
+  "keywords": [
+    "arm-mali",
+    "supply-chain"
+  ],
+  "cves": [
+    "CVE-2021-39793",
+    "CVE-2022-22706",
+    "CVE-2022-33917",
+    "CVE-2022-36449"
+  ],
+  "summary": {
+    "en": "GPU bugs (ARM Mali) fixed upstream but not applied on devices, showing that the patch gap also affects vendors.",
+    "pt": "Bugs de GPU (ARM Mali) corrigidos upstream mas não aplicados em dispositivos, mostrando o patch gap também para vendors."
+  },
+  "topics": {
+    "en": [
+      "Patch gap",
+      "Android supply chain"
+    ],
+    "pt": [
+      "Patch gap",
+      "Cadeia de suprimentos Android"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Taking a closer look",
+    "The \"Patch gap\" is for vendors, too",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "FirstCon22",
+      "url": "https://www.first.org/conference/2022/"
+    }
+  ],
+  "cites": [
+    179,
+    185,
+    200
+  ]
+}

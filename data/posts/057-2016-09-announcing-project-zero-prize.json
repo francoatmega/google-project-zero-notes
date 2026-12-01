@@ -1,0 +1,54 @@
+{
+  "id": 57,
+  "file": "057-2016-09-announcing-project-zero-prize",
+  "title": "Announcing the Project Zero Prize",
+  "title_pt": "Anúncio do Project Zero Prize",
+  "date": "2016-09-13",
+  "author": "Natalie Silvanovich",
+  "words": 586,
+  "url": "https://projectzero.google/2016/09/announcing-project-zero-prize.html",
+  "kind": "policy",
+  "difficulty": "beginner",
+  "platforms": [
+    "android"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "project-zero-prize",
+    "contest"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Launch of a contest to find bug chains that remotely compromise Android via email/SMS, with rules and the motivation of encouraging high-quality research.",
+    "pt": "Lançamento de um concurso para encontrar cadeias de bugs que comprometam remotamente Android via email/SMS, com regras e motivação de incentivar pesquisa de alta qualidade."
+  },
+  "topics": {
+    "en": [
+      "How hacking contests are structured",
+      "Remote chains on Android"
+    ],
+    "pt": [
+      "Estrutura de concursos de hacking",
+      "Cadeias remotas em Android"
+    ]
+  },
+  "sections": [
+    "Contest Structure",
+    "Motivation"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Project zero security contest official",
+      "url": "https://googleprojectzero.blogspot.com/p/project-zero-security-contest-official.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Q what version of android software must",
+      "url": "https://googleprojectzero.blogspot.com/p/q-what-version-of-android-software-must.html"
+    }
+  ],
+  "cites": []
+}

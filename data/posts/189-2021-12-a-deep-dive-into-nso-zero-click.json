@@ -1,0 +1,110 @@
+{
+  "id": 189,
+  "file": "189-2021-12-a-deep-dive-into-nso-zero-click",
+  "title": "A deep dive into an NSO zero-click iMessage exploit: Remote Code Execution",
+  "title_pt": "NSO zero-click iMessage (FORCEDENTRY): RCE",
+  "date": "2021-12-15",
+  "author": "Ian Beer",
+  "words": 3141,
+  "url": "https://projectzero.google/2021/12/a-deep-dive-into-nso-zero-click.html",
+  "kind": "itw",
+  "difficulty": "advanced",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "messaging",
+    "media"
+  ],
+  "bug_classes": [
+    "integer-overflow",
+    "heap-overflow"
+  ],
+  "techniques": [
+    "zero-click",
+    "weird-machine"
+  ],
+  "keywords": [
+    "forcedentry",
+    "nso",
+    "jbig2",
+    "coregraphics",
+    "pdf"
+  ],
+  "cves": [
+    "CVE-2021-30860"
+  ],
+  "summary": {
+    "en": "Analysis of the FORCEDENTRY exploit: an integer overflow in JBIG2 (CoreGraphics) via a GIF/PDF file, building a virtual computer out of logic gates with JBIG2 operations to execute code.",
+    "pt": "Análise do exploit FORCEDENTRY: integer overflow em JBIG2 (CoreGraphics) via arquivo GIF/PDF, construindo um computador virtual de portas lógicas com operações JBIG2 para executar código."
+  },
+  "topics": {
+    "en": [
+      "Image parsing in iMessage",
+      "JBIG2 and integer overflow",
+      "Computing with bitmap operations (weird machine)"
+    ],
+    "pt": [
+      "Parsing de imagens em iMessage",
+      "JBIG2 e integer overflow",
+      "Computação com operações de bitmap (weird machine)"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Countering cyber proliferation zeroing in on access as a service",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/report/countering-cyber-proliferation-zeroing-in-on-access-as-a-service/"
+    },
+    {
+      "kind": "blog",
+      "label": "Surveillance technology at the fair",
+      "url": "https://www.atlanticcouncil.org/in-depth-research-reports/issue-brief/surveillance-technology-at-the-fair/"
+    },
+    {
+      "kind": "blog",
+      "label": "Human rights policy",
+      "url": "https://www.nsogroup.com/governance/human-rights-policy/"
+    },
+    {
+      "kind": "blog",
+      "label": "Stopping the press new york times journalist targeted by saudi linked pegasus spyware operator",
+      "url": "https://citizenlab.ca/2020/01/stopping-the-press-new-york-times-journalist-targeted-by-saudi-linked-pegasus-spyware-operator/"
+    },
+    {
+      "kind": "blog",
+      "label": "Morocco human rights defenders targeted with nso groups spyware",
+      "url": "https://www.amnesty.org/en/latest/research/2019/10/morocco-human-rights-defenders-targeted-with-nso-groups-spyware/"
+    },
+    {
+      "kind": "blog",
+      "label": "Bahrain hacks activists with nso group zero click iphone exploits",
+      "url": "https://citizenlab.ca/2021/08/bahrain-hacks-activists-with-nso-group-zero-click-iphone-exploits/"
+    },
+    {
+      "kind": "blog",
+      "label": "Amnesty international among targets of nso powered campaign",
+      "url": "https://www.amnesty.org/en/latest/research/2018/08/amnesty-international-among-targets-of-nso-powered-campaign/"
+    },
+    {
+      "kind": "blog",
+      "label": "Commerce adds nso group and other foreign companies entity list",
+      "url": "https://www.commerce.gov/news/press-releases/2021/11/commerce-adds-nso-group-and-other-foreign-companies-entity-list"
+    },
+    {
+      "kind": "blog",
+      "label": "Million Dollar Dissident from 2016",
+      "url": "https://citizenlab.ca/2016/08/million-dollar-dissident-iphone-zero-day-nso-group-uae/"
+    },
+    {
+      "kind": "blog",
+      "label": "D. Kriesel's blog has some motivating examples",
+      "url": "http://www.dkriesel.com/en/blog/2013/0802_xerox-workcentres_are_switching_written_numbers_when_scanning"
+    }
+  ],
+  "cites": [
+    141,
+    175
+  ]
+}

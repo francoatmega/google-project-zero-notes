@@ -1,0 +1,69 @@
+{
+  "id": 42,
+  "file": "042-2015-11-windows-sandbox-attack-surface-analysis",
+  "title": "Windows Sandbox Attack Surface Analysis",
+  "title_pt": "Análise de superfície de ataque de sandboxes Windows",
+  "date": "2015-11-18",
+  "author": "James Forshaw",
+  "words": 1691,
+  "url": "https://projectzero.google/2015/11/windows-sandbox-attack-surface-analysis.html",
+  "kind": "tooling",
+  "difficulty": "beginner",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "sandbox"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "sandbox-attacksurface-analysis-tools",
+    "tokenviewer",
+    "gethandles"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Forshaw releases his tools (sandbox-attacksurface-analysis-tools) to enumerate what a sandboxed process can access: files, registry, objects, handles, tokens and mitigations.",
+    "pt": "Forshaw lança suas ferramentas (sandbox-attacksurface-analysis-tools) para enumerar o que um processo sandboxed pode acessar: arquivos, registro, objetos, handles, tokens e mitigações."
+  },
+  "topics": {
+    "en": [
+      "Attack surface enumeration (Check* tools)",
+      "TokenViewer, GetHandles, DumpProcessMitigations",
+      "Automating regression detection"
+    ],
+    "pt": [
+      "Enumeração de attack surface (Check* tools)",
+      "TokenViewer, GetHandles, DumpProcessMitigations",
+      "Automatizar detecção de regressões"
+    ]
+  },
+  "sections": [
+    "Background",
+    "The Check* Tools",
+    "And the Best of the Rest",
+    "DumpProcessMitigations",
+    "EditSection",
+    "GetHandles",
+    "TokenViewer",
+    "Wrapup"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "presentation (YouTube)",
+      "url": "https://www.youtube.com/watch?v=TN7429iGMU8"
+    },
+    {
+      "kind": "blog",
+      "label": "Sandbox attacksurface analysis tools",
+      "url": "https://github.com/google/sandbox-attacksurface-analysis-tools"
+    }
+  ],
+  "cites": [
+    8
+  ]
+}

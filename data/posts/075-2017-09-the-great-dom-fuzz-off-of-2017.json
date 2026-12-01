@@ -1,0 +1,61 @@
+{
+  "id": 75,
+  "file": "075-2017-09-the-great-dom-fuzz-off-of-2017",
+  "title": "The Great DOM Fuzz-off of 2017",
+  "title_pt": "The Great DOM Fuzz-off of 2017",
+  "date": "2017-09-21",
+  "author": "Ivan Fratric",
+  "words": 2166,
+  "url": "https://projectzero.google/2017/09/the-great-dom-fuzz-off-of-2017.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "browser"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "domato",
+    "dom",
+    "grammar-fuzzing",
+    "coverage"
+  ],
+  "cves": [
+    "CVE-2016-9079"
+  ],
+  "summary": {
+    "en": "Ivan Fratric fuzzes the DOM engines of the major browsers with Domato (grammar-based) and compares results; also tests coverage-guided fuzzing.",
+    "pt": "Ivan Fratric fuzza os engines DOM dos principais browsers com o Domato (gramáticas) e compara resultados; também testa fuzzing guiado por cobertura."
+  },
+  "topics": {
+    "en": [
+      "Grammar-based fuzzing (Domato)",
+      "DOM bugs (UAF)",
+      "Comparing browsers",
+      "Coverage-guided vs. generative"
+    ],
+    "pt": [
+      "Fuzzing baseado em gramáticas (Domato)",
+      "Bugs de DOM (UAF)",
+      "Comparação entre browsers",
+      "Coverage-guided vs. generativo"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "The fuzzer",
+    "Setup",
+    "Results",
+    "Experimenting with coverage-guided DOM fuzzing",
+    "Conclusion"
+  ],
+  "references": [],
+  "cites": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": 240,
+  "file": "240-2025-11-defeating-kaslr-by-doing-nothing-at-all",
+  "title": "Defeating KASLR by Doing Nothing at All",
+  "title_pt": "Derrotando KASLR sem fazer nada",
+  "date": "2025-11-03",
+  "author": "Seth Jenkins",
+  "words": 1778,
+  "url": "https://projectzero.google/2025/11/defeating-kaslr-by-doing-nothing-at-all.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "android",
+    "linux"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "kaslr-bypass"
+  ],
+  "keywords": [
+    "linear-map",
+    "arm64",
+    "pixel",
+    "physical-kaslr"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "On Pixels, the kernel's physical address is not randomised and the linear map is predictable, allowing static virtual addresses to be computed without a leak.",
+    "pt": "Em Pixels, o endereço físico do kernel não é randomizado e o linear map é previsível, permitindo calcular endereços virtuais estáticos sem leak."
+  },
+  "topics": {
+    "en": [
+      "The Linux linear mapping",
+      "Physical vs. virtual randomisation",
+      "Impact on ARM64 devices"
+    ],
+    "pt": [
+      "Linear mapping do Linux",
+      "Randomização física vs. virtual",
+      "Impacto em dispositivos ARM64"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "The Linux Linear Mapping",
+    "Kernel physical address non-randomization",
+    "Calculating static kernel virtual addresses",
+    "Impact on devices with kernel physical address randomization",
+    "The Prognosis",
+    "Conclusion"
+  ],
+  "references": [],
+  "cites": [
+    206
+  ]
+}

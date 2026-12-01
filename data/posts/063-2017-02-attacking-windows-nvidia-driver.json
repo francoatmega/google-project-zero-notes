@@ -1,0 +1,73 @@
+{
+  "id": 63,
+  "file": "063-2017-02-attacking-windows-nvidia-driver",
+  "title": "Attacking the Windows NVIDIA Driver",
+  "title_pt": "Atacando o driver NVIDIA no Windows",
+  "date": "2017-02-14",
+  "author": "Oliver Chang",
+  "words": 1796,
+  "url": "https://projectzero.google/2017/02/attacking-windows-nvidia-driver.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel",
+    "gpu"
+  ],
+  "bug_classes": [
+    "out-of-bounds",
+    "logic-bug"
+  ],
+  "techniques": [
+    "code-review",
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "nvidia",
+    "wddm",
+    "dxgkddiescape",
+    "chrome-gpu-process"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Oliver Chang analyses the attack surface of the NVIDIA kernel driver (WDDM: DxgkDdiEscape etc.) and several bugs found, discussing vectors from Chrome's GPU process.",
+    "pt": "Oliver Chang analisa a superfície do driver kernel NVIDIA (WDDM: DxgkDdiEscape etc.) e vários bugs encontrados, discutindo vetores a partir do processo GPU do Chrome."
+  },
+  "topics": {
+    "en": [
+      "WDDM interfaces (Escape, SubmitBuffer)",
+      "Incorrect validation of user input",
+      "GPU driver attack surface"
+    ],
+    "pt": [
+      "Interfaces WDDM (Escape, SubmitBuffer)",
+      "Validação incorreta de entradas de usuário",
+      "Superfície de drivers de GPU"
+    ]
+  },
+  "sections": [
+    "Kernel WDDM interfaces",
+    "DxgkDdiEscape",
+    "DxgkDdiSubmitBufferVirtual",
+    "Others",
+    "Exposed devices",
+    "More interesting bugs",
+    "NvStreamKms",
+    "Incorrect validation in UVMLiteController",
+    "Remote attack vector?",
+    "NVIDIA’s response",
+    "Timeline",
+    "Patch gap",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "372.90 win10 win8 win7 desktop release notes",
+      "url": "http://us.download.nvidia.com/Windows/372.90/372.90-win10-win8-win7-desktop-release-notes.pdf"
+    }
+  ],
+  "cites": []
+}

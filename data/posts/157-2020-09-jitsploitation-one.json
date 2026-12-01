@@ -1,0 +1,89 @@
+{
+  "id": 157,
+  "file": "157-2020-09-jitsploitation-one",
+  "title": "JITSploitation I: A JIT Bug",
+  "title_pt": "JITSploitation I: um bug de JIT",
+  "date": "2020-09-01",
+  "author": "Samuel Groß",
+  "words": 3307,
+  "url": "https://projectzero.google/2020/09/jitsploitation-one.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "macos",
+    "ios"
+  ],
+  "components": [
+    "js-engine",
+    "browser"
+  ],
+  "bug_classes": [
+    "jit-bug",
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "arbitrary-rw"
+  ],
+  "keywords": [
+    "javascriptcore",
+    "cse",
+    "dfg",
+    "addrof",
+    "fakeobj",
+    "jitsploitation"
+  ],
+  "cves": [
+    "CVE-2020-9802",
+    "CVE-2020-9870",
+    "CVE-2020-9910"
+  ],
+  "summary": {
+    "en": "Samuel Groß's series: CVE-2020-9802, a CSE bug in JavaScriptCore's JIT leading to out-of-bounds access, addrof and fakeobj.",
+    "pt": "Série de Samuel Groß: bug CVE-2020-9802 em CSE no JIT do JavaScriptCore levando a out-of-bounds, addrof e fakeobj."
+  },
+  "topics": {
+    "en": [
+      "Common-Subexpression Elimination",
+      "JIT bugs",
+      "addrof/fakeobj"
+    ],
+    "pt": [
+      "Common-Subexpression Elimination",
+      "Bugs de JIT",
+      "addrof/fakeobj"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Common-Subexpression Elimination (CSE)",
+    "The Bug",
+    "Achieving Out-Of-Bounds",
+    "Addrof/Fakeobj",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Attacking javascript engines",
+      "url": "http://www.phrack.org/papers/attacking_javascript_engines.html"
+    },
+    {
+      "kind": "blog",
+      "label": "An introduction to speculative optimization in v8",
+      "url": "https://ponyfoo.com/articles/an-introduction-to-speculative-optimization-in-v8"
+    },
+    {
+      "kind": "blog",
+      "label": "Speculation in javascriptcore",
+      "url": "https://webkit.org/blog/10308/speculation-in-javascriptcore/"
+    },
+    {
+      "kind": "blog",
+      "label": "Revisiting javascriptcore internals boxed vs unboxed browser 0x06",
+      "url": "https://liveoverflow.com/revisiting-javascriptcore-internals-boxed-vs-unboxed-browser-0x06/"
+    }
+  ],
+  "cites": [
+    159
+  ]
+}

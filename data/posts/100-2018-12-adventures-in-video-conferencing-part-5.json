@@ -1,0 +1,55 @@
+{
+  "id": 100,
+  "file": "100-2018-12-adventures-in-video-conferencing-part-5",
+  "title": "Adventures in Video Conferencing Part 5: Where Do We Go from Here?",
+  "title_pt": "Videoconferência Parte 5: e agora?",
+  "date": "2018-12-13",
+  "author": "Natalie Silvanovich",
+  "words": 1064,
+  "url": "https://projectzero.google/2018/12/adventures-in-video-conferencing-part-5.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "messaging",
+    "media"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "video-conferencing",
+    "recommendations"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Conclusion: 11 bugs in WebRTC, FaceTime and WhatsApp, most found with under 15 minutes of RTP fuzzing; recommendations and tools for developers.",
+    "pt": "Conclusão: 11 bugs em WebRTC, FaceTime e WhatsApp, a maioria com <15 min de fuzzing de RTP; recomendações e ferramentas para desenvolvedores."
+  },
+  "topics": {
+    "en": [
+      "Why video conferencing bugs are shallow",
+      "Testing tools",
+      "Recommendations for developers"
+    ],
+    "pt": [
+      "Por que bugs de videoconferência são rasos",
+      "Ferramentas de teste",
+      "Recomendações para devs"
+    ]
+  },
+  "sections": [
+    "WebRTC Bug Reporting",
+    "Video Conferencing Test Tools",
+    "Video Conferencing Standards",
+    "The Scope of Video Conferencing",
+    "Recommendations for Developers",
+    "Tools",
+    "Conclusion"
+  ],
+  "references": [],
+  "cites": []
+}

@@ -1,0 +1,69 @@
+{
+  "id": 41,
+  "file": "041-2015-11-hack-galaxy-hunting-bugs-in-samsung",
+  "title": "Hack The Galaxy: Hunting Bugs in the Samsung Galaxy S6 Edge",
+  "title_pt": "Hack The Galaxy - bugs no Samsung Galaxy S6 Edge",
+  "date": "2015-11-02",
+  "author": "Natalie Silvanovich",
+  "words": 1315,
+  "url": "https://projectzero.google/2015/11/hack-galaxy-hunting-bugs-in-samsung.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "kernel",
+    "media",
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug",
+    "heap-overflow"
+  ],
+  "techniques": [
+    "fuzzing",
+    "code-review"
+  ],
+  "keywords": [
+    "samsung",
+    "galaxy-s6",
+    "oem",
+    "bug-bash"
+  ],
+  "cves": [
+    "CVE-2015-7888",
+    "CVE-2015-7889",
+    "CVE-2015-7890",
+    "CVE-2015-7891",
+    "CVE-2015-7892",
+    "CVE-2015-7893",
+    "CVE-2015-7895",
+    "CVE-2015-7898"
+  ],
+  "summary": {
+    "en": "Results of a one-week bug bash on an OEM device: 11 high-impact bugs in Samsung drivers, image parsers and apps, showing that OEM code is an important attack surface.",
+    "pt": "Resultado de uma semana de \"bug bash\" em um aparelho OEM: 11 bugs de alto impacto em drivers, parsers de imagem e apps da Samsung, mostrando que código OEM é uma superfície importante."
+  },
+  "topics": {
+    "en": [
+      "Attack surface of Android OEMs",
+      "Drivers, codecs and privileged apps",
+      "Team bug bash methodology"
+    ],
+    "pt": [
+      "Superfície de ataque de OEMs Android",
+      "Drivers, codecs e apps privilegiados",
+      "Metodologia de bug bash em equipe"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Remote code execution as system user on samsung phones",
+      "url": "https://www.nowsecure.com/blog/2015/06/16/remote-code-execution-as-system-user-on-samsung-phones/"
+    }
+  ],
+  "cites": []
+}

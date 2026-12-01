@@ -1,0 +1,83 @@
+{
+  "id": 35,
+  "file": "035-2015-08-windows-10hh-symbolic-link-mitigations",
+  "title": "Windows 10^H^H Symbolic Link Mitigations",
+  "title_pt": "Mitigações de symbolic links no Windows 10",
+  "date": "2015-08-25",
+  "author": "James Forshaw",
+  "words": 1643,
+  "url": "https://projectzero.google/2015/08/windows-10hh-symbolic-link-mitigations.html",
+  "kind": "mitigation",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "filesystem",
+    "sandbox",
+    "kernel"
+  ],
+  "bug_classes": [
+    "logic-bug",
+    "race-condition"
+  ],
+  "techniques": [
+    "symlink-abuse",
+    "privesc",
+    "sandbox-escape"
+  ],
+  "keywords": [
+    "symbolic-links",
+    "object-manager",
+    "registry",
+    "mount-points",
+    "junctions"
+  ],
+  "cves": [
+    "CVE-2014-0568",
+    "CVE-2014-6322",
+    "CVE-2015-0055",
+    "CVE-2015-2428",
+    "CVE-2015-2429",
+    "CVE-2015-2430"
+  ],
+  "summary": {
+    "en": "Forshaw describes Windows symbolic link types (Object Manager, registry, NTFS mount points), how they are used in EoP/sandbox escape attacks, and the mitigations Microsoft introduced.",
+    "pt": "Forshaw descreve os tipos de symbolic links do Windows (Object Manager, registry, NTFS mount points), como são usados em ataques de EoP/sandbox escape e as mitigações introduzidas pela Microsoft."
+  },
+  "topics": {
+    "en": [
+      "Object Manager symbolic links",
+      "Registry key symbolic links",
+      "NTFS mount points / junctions",
+      "TOCTOU and resource planting",
+      "Mitigations for sandboxed processes"
+    ],
+    "pt": [
+      "Object Manager symbolic links",
+      "Registry key symbolic links",
+      "NTFS mount points / junctions",
+      "TOCTOU e resource planting",
+      "Mitigações para processos sandboxed"
+    ]
+  },
+  "sections": [
+    "Quick Overview of Windows Symbolic Link Support",
+    "Object Manager Symbolic Links",
+    "Registry Key Symbolic Links",
+    "NTFS Mount Points",
+    "Technical Details of Mitigations",
+    "Registry Key Symbolic Link Mitigation (CVE-2015-2429)",
+    "Object Manager Symbolic Link Mitigation (CVE-2015-2428)",
+    "NTFS Mount Point Mitigation (CVE-2015-2430)",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "presentation (Vimeo)",
+      "url": "https://vimeo.com/album/3416096/video/133002251"
+    }
+  ],
+  "cites": []
+}

@@ -1,28 +1,42 @@
-# Searching statically-linked vulnerable library functions in executable code
+# 101 · Searching statically-linked vulnerable library functions in executable code
 
-> **Buscando funções de bibliotecas estaticamente linkadas em binários**
+🇧🇷 [Leia em português](101-2018-12-searching-statically-linked-vulnerable.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 101 |
-| Data | 2018-12-18 |
-| Autor | Thomas Dullien |
-| Tamanho | ~16438 palavras (~71 min de leitura) |
-| Tags | `binary similarity`, `SimHash`, `ML`, `ferramenta` |
-| Link | https://projectzero.google/2018/12/searching-statically-linked-vulnerable.html |
+| **Date** | 2018-12-18 |
+| **Author** | Thomas Dullien |
+| **Reading time** | ~31 min (7220 words) |
+| **Type** | Fuzzing & tooling |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Components** | [Libraries, compilers & AI tooling](../../TOPICS.md#components-toolchain) |
+| **Techniques** | [Reverse engineering](../../TOPICS.md#techniques-reverse-engineering) |
+| **Keywords** | `functionsimsearch`, `simhash`, `binary-similarity`, `machine-learning` |
+| **Original post** | https://projectzero.google/2018/12/searching-statically-linked-vulnerable.html |
 
-## Resumo
+## Summary
 
-Thomas Dullien apresenta FunctionSimSearch, biblioteca para achar cópias de funções vulneráveis de libs open-source em executáveis, usando SimHash aprendido e busca aproximada de vizinhos.
+Thomas Dullien presents FunctionSimSearch, a library to find copies of vulnerable open-source library functions in executables, using a learned SimHash and approximate nearest-neighbour search.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Fuzzy matching de funções binárias
-- [ ] SimHash e locality-sensitive hashing
-- [ ] Aprender hashes a partir de exemplos (ML)
-- [ ] Supply chain e "0ld days"
+- [ ] Fuzzy matching of binary functions
+- [ ] SimHash and locality-sensitive hashing
+- [ ] Learning hashes from examples (ML)
+- [ ] Supply chain and "0ld days"
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+
+**Project Zero tools used in this post:**
+
+- [googleprojectzero/functionsimsearch](https://github.com/googleprojectzero/functionsimsearch) — SimHash-based binary function similarity search (archived).
+
+<details><summary>Sections of the original post</summary>
 
 - Executive summary
 - Technical blog post
@@ -52,7 +66,7 @@ Thomas Dullien apresenta FunctionSimSearch, biblioteca para achar cópias de fun
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
@@ -60,10 +74,9 @@ Thomas Dullien apresenta FunctionSimSearch, biblioteca para achar cópias de fun
 - [CCS ‘17](https://arxiv.org/pdf/1708.06525.pdf)
 - [Triplet](https://arxiv.org/abs/1704.01719)
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [SSTIC ‘18](https://www.sstic.org/2018/presentation/yadiff/)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2018/100-2018-12-adventures-in-video-conferencing-part-5.md) · [Next post →](../../posts/2018/102-2018-12-on-vbscript.md)

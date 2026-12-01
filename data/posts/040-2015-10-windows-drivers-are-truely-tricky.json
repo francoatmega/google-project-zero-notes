@@ -1,0 +1,63 @@
+{
+  "id": 40,
+  "file": "040-2015-10-windows-drivers-are-truely-tricky",
+  "title": "Windows Drivers are True’ly Tricky",
+  "title_pt": "Drivers Windows são complicados (TrueCrypt)",
+  "date": "2015-10-15",
+  "author": "James Forshaw",
+  "words": 2588,
+  "url": "https://projectzero.google/2015/10/windows-drivers-are-truely-tricky.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel",
+    "filesystem"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "symlink-abuse",
+    "privesc"
+  ],
+  "keywords": [
+    "truecrypt",
+    "dosdevices",
+    "drivers"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "A TrueCrypt driver bug lets a normal user (or a low-integrity sandbox) remap the system drive and escalate to SYSTEM/kernel; explains DosDevices history and why a previous audit missed the bug.",
+    "pt": "Bug no driver do TrueCrypt que permite a um usuário comum (ou sandbox de baixa integridade) remapear o drive do sistema e escalar para SYSTEM/kernel, explicando a história do DosDevices e por que a auditoria anterior perdeu o bug."
+  },
+  "topics": {
+    "en": [
+      "DosDevices and drive letter mapping",
+      "User context in drivers",
+      "Auditing third-party drivers"
+    ],
+    "pt": [
+      "DosDevices e mapeamento de letras de drive",
+      "Contexto de usuário em drivers",
+      "Auditoria de drivers de terceiros"
+    ]
+  },
+  "sections": [
+    "The History of DosDevices",
+    "Details of the Vulnerability",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "ISec Final Open Crypto Audit Project TrueCrypt Security Assessment",
+      "url": "https://opencryptoaudit.org/reports/iSec_Final_Open_Crypto_Audit_Project_TrueCrypt_Security_Assessment.pdf"
+    }
+  ],
+  "cites": [
+    35
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": 45,
+  "file": "045-2016-01-raising-dead",
+  "title": "Raising the Dead",
+  "title_pt": "Raising the Dead - ressuscitando processos (Terminal Services)",
+  "date": "2016-01-12",
+  "author": "James Forshaw",
+  "words": 3989,
+  "url": "https://projectzero.google/2016/01/raising-dead.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "privesc"
+  ],
+  "keywords": [
+    "terminal-services",
+    "sessions"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "A Terminal Services bug that lets you \"resurrect\" other users' processes; it looks like DoS but Forshaw shows it is an exploitable EoP on multi-user systems.",
+    "pt": "Bug em Terminal Services que permite \"ressuscitar\" processos de outros usuários; parece DoS mas Forshaw mostra que é EoP explorável em sistemas multiusuário."
+  },
+  "topics": {
+    "en": [
+      "Sessions and Terminal Services",
+      "Reuse of process/session identifiers",
+      "From apparent DoS to EoP"
+    ],
+    "pt": [
+      "Sessões e Terminal Services",
+      "Reuso de identificadores de processo/sessão",
+      "De DoS aparente a EoP"
+    ]
+  },
+  "sections": [
+    "Terminal Services Background",
+    "The Vulnerability",
+    "Voodoo Magic",
+    "Exploiting for Elevation of Privilege"
+  ],
+  "references": [],
+  "cites": []
+}

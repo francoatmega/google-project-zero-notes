@@ -1,28 +1,48 @@
-# From Chrome renderer code exec to kernel with MSG_OOB
+# 238 · From Chrome renderer code exec to kernel with MSG_OOB
 
-> **Do renderer do Chrome ao kernel com MSG_OOB**
+🇧🇷 [Leia em português](238-2025-08-from-chrome-renderer-code-exec-to-kernel.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 238 |
-| Data | 2025-08-08 |
-| Autor | Jann Horn |
-| Tamanho | ~8208 palavras (~36 min de leitura) |
-| Tags | `Linux kernel`, `Chrome`, `sandbox`, `UNIX sockets` |
-| Link | https://projectzero.google/2025/08/from-chrome-renderer-code-exec-to-kernel.html |
+| **Date** | 2025-08-08 |
+| **Author** | Jann Horn |
+| **Reading time** | ~36 min (8208 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [Linux](../../TOPICS.md#platforms-linux) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel), [Sandbox](../../TOPICS.md#components-sandbox), [Browser](../../TOPICS.md#components-browser) |
+| **Bug classes** | [Use-after-free](../../TOPICS.md#bug_classes-use-after-free) |
+| **Techniques** | [Sandbox escape](../../TOPICS.md#techniques-sandbox-escape), [Arbitrary read/write primitive](../../TOPICS.md#techniques-arbitrary-rw), [Privilege escalation](../../TOPICS.md#techniques-privesc) |
+| **Keywords** | `msg-oob`, `unix-sockets`, `chrome-renderer`, `per-cpu` |
+| **CVEs** | [CVE-2025-38236](https://www.cve.org/CVERecord?id=CVE-2025-38236) |
+| **Original post** | https://projectzero.google/2025/08/from-chrome-renderer-code-exec-to-kernel.html |
 
-## Resumo
+## Summary
 
-Jann Horn acha CVE-2025-38236 em MSG_OOB de sockets UNIX (Linux ≥6.9), alcançável do sandbox do Chrome, e escreve exploit do renderer até o kernel.
+Jann Horn finds CVE-2025-38236 in MSG_OOB on UNIX sockets (Linux 6.9+), reachable from the Chrome sandbox, and writes an exploit from the renderer to the kernel.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] MSG_OOB em UNIX stream sockets
-- [ ] Primitivas de leitura/escrita
-- [ ] Estado per-cpu
-- [ ] Redução de superfície do sandbox
+- [ ] MSG_OOB on UNIX stream sockets
+- [ ] Read/write primitives
+- [ ] Per-cpu state
+- [ ] Sandbox attack surface reduction
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Google kernelCTF](https://google.github.io/security-research/kernelctf/rules.html) — Google's live Linux kernel exploitation program; the submitted exploits in google/security-research are excellent study material. <sub>CTF / wargame · advanced</sub>
+- [PAWNYABLE: Linux kernel exploitation](https://pawnyable.cafe/linux-kernel/) — Step-by-step Linux kernel exploitation course with QEMU images: stack/heap overflows, UAF, races, SMEP/SMAP/KPTI bypass. <sub>course · intermediate</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+
+## Read first
+
+- [🔴 051 Exploiting Recursion in the Linux Kernel](../../posts/2016/051-2016-06-exploiting-recursion-in-linux-kernel.md "Exploiting Recursion in the Linux Kernel")
+- [🔴 185 How a simple Linux kernel memory corruption bug can lead to complete system compromise](../../posts/2021/185-2021-10-how-simple-linux-kernel-memory.md "How a simple Linux kernel memory corruption bug can lead to complete system compromise")
+- [🔴 206 Exploiting CVE-2022-42703 - Bringing back the stack attack](../../posts/2022/206-2022-12-exploiting-CVE-2022-42703-bringing-back-the-stack-attack.md "Exploiting CVE-2022-42703 - Bringing back the stack attack")
+
+<details><summary>Sections of the original post</summary>
 
 - Introduction
 - Backstory: The feature
@@ -52,18 +72,11 @@ Jann Horn acha CVE-2025-38236 em MSG_OOB de sockets UNIX (Linux ≥6.9), alcanç
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
 - [LSSEU2019 Exploiting race conditions on Linux](https://static.sched.com/hosted_files/lsseu2019/04/LSSEU2019%20-%20Exploiting%20race%20conditions%20on%20Linux.pdf)
 
-
-## Posts do Project Zero citados neste post
-
-- [051 — Exploiting Recursion in the Linux Kernel](../2016/051-2016-06-exploiting-recursion-in-linux-kernel.md)
-- [185 — How a simple Linux kernel memory corruption bug can lead to complete system compromise](../2021/185-2021-10-how-simple-linux-kernel-memory.md)
-- [206 — Exploiting CVE-2022-42703 - Bringing back the stack attack](../2022/206-2022-12-exploiting-CVE-2022-42703-bringing-back-the-stack-attack.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2025/237-2025-07-reporting-transparency.md) · [Next post →](../../posts/2025/239-2025-09-pointer-leaks-through-pointer-keyed.md)

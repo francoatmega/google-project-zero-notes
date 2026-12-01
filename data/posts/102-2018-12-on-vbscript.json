@@ -1,0 +1,77 @@
+{
+  "id": 102,
+  "file": "102-2018-12-on-vbscript",
+  "title": "On VBScript",
+  "title_pt": "Sobre o VBScript",
+  "date": "2018-12-19",
+  "author": "Ivan Fratric",
+  "words": 2711,
+  "url": "https://projectzero.google/2018/12/on-vbscript.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "js-engine",
+    "browser"
+  ],
+  "bug_classes": [
+    "out-of-bounds",
+    "use-after-free"
+  ],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "vbscript",
+    "internet-explorer",
+    "domato"
+  ],
+  "cves": [
+    "CVE-2018-8174",
+    "CVE-2018-8373"
+  ],
+  "summary": {
+    "en": "Although disabled by default in IE, VBScript kept being used in ITW 0-days. Ivan Fratric fuzzes the VBScript engine with Domato and discusses the bugs found and why this surface remains relevant.",
+    "pt": "Mesmo desabilitado por padrão no IE, o VBScript seguiu sendo usado em 0-days ITW. Ivan Fratric fuzza o engine VBScript com o Domato e discute bugs encontrados e por que essa superfície continua relevante."
+  },
+  "topics": {
+    "en": [
+      "VBScript attack surface on Windows",
+      "Grammar-based fuzzing of scripting languages",
+      "ITW 0-days in legacy engines"
+    ],
+    "pt": [
+      "Superfície do VBScript no Windows",
+      "Fuzzing baseado em gramática de linguagens de script",
+      "0-days ITW em engines legados"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Update disabling vbscript internet explorer 11",
+      "url": "https://blogs.windows.com/msedgedev/2017/07/07/update-disabling-vbscript-internet-explorer-11/#rwFwvJ9JSX18pj2h.97"
+    },
+    {
+      "kind": "blog",
+      "label": "Use after free uaf vulnerability cve 2018 8373 in vbscript engine affects internet explorer to run shellcode",
+      "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/use-after-free-uaf-vulnerability-cve-2018-8373-in-vbscript-engine-affects-internet-explorer-to-run-shellcode/"
+    },
+    {
+      "kind": "blog",
+      "label": "Its time to terminate the terminator",
+      "url": "https://www.thezdi.com/blog/2018/5/15/its-time-to-terminate-the-terminator"
+    },
+    {
+      "kind": "blog",
+      "label": "From a patched itw 0day to remote code execution part i from patch to new 0day",
+      "url": "http://blogs.360.cn/post/from-a-patched-itw-0day-to-remote-code-execution-part-i-from-patch-to-new-0day.html"
+    }
+  ],
+  "cites": [
+    80
+  ]
+}

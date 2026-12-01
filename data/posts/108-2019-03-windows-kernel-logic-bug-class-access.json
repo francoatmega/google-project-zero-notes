@@ -1,0 +1,75 @@
+{
+  "id": 108,
+  "file": "108-2019-03-windows-kernel-logic-bug-class-access",
+  "title": "Windows Kernel Logic Bug Class: Access Mode Mismatch in IO Manager",
+  "title_pt": "Classe de bugs lógicos: Access Mode Mismatch no IO Manager",
+  "date": "2019-03-14",
+  "author": "James Forshaw",
+  "words": 5041,
+  "url": "https://projectzero.google/2019/03/windows-kernel-logic-bug-class-access.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "privesc",
+    "variant-analysis"
+  ],
+  "keywords": [
+    "previousmode",
+    "requestormode",
+    "io-manager",
+    "irp",
+    "drivers",
+    "bug-class"
+  ],
+  "cves": [
+    "CVE-2016-3219",
+    "CVE-2018-0749"
+  ],
+  "summary": {
+    "en": "Forshaw describes a bug class in Windows drivers: trusting PreviousMode/RequestorMode when IO requests are started by the kernel on behalf of a user, leading to EoP; examples in WS2IFSL and NPFS.",
+    "pt": "Forshaw descreve uma classe de bugs em drivers Windows: confiar em PreviousMode/RequestorMode quando requisições de IO são iniciadas pelo kernel em nome de usuário, levando a EoP; exemplos em WS2IFSL, NPFS."
+  },
+  "topics": {
+    "en": [
+      "PreviousMode and access checks",
+      "IRPs and the IO Manager",
+      "Receivers vs. initiators",
+      "Joint work with Microsoft"
+    ],
+    "pt": [
+      "PreviousMode e checagem de acesso",
+      "IRP e IO Manager",
+      "Receivers vs. initiators",
+      "Trabalho conjunto com a Microsoft"
+    ]
+  },
+  "sections": [
+    "Technical Background",
+    "Previous Access Mode",
+    "IO Manager Access Checking",
+    "IO Device Parsing",
+    "Defining the Bug Class",
+    "Examples",
+    "Receivers",
+    "WS2IFSL",
+    "NPFS",
+    "Initiators",
+    "NTOSKRNL NtSetInformationFile FileRenameInformation Class",
+    "SMBv2 Server Driver",
+    "Next Steps",
+    "Conclusions"
+  ],
+  "references": [],
+  "cites": [
+    35
+  ]
+}

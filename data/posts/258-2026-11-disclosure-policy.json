@@ -1,0 +1,52 @@
+{
+  "id": 258,
+  "file": "258-2026-11-disclosure-policy",
+  "title": "Policy and Disclosure: 2026 Edition",
+  "title_pt": "Política e Disclosure: edição 2026 (\"Full X\")",
+  "date": "2026-11-13",
+  "author": "Natalie Silvanovich",
+  "words": 1125,
+  "url": "https://projectzero.google/2026/11/disclosure-policy.html",
+  "kind": "policy",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "disclosure",
+    "full-x",
+    "ai",
+    "llm"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "With LLMs speeding up discovery and exploitation, PZ adopts \"Full X\": disclosure X days after the report (90, then 60, then less), with no soak time.",
+    "pt": "Com LLMs acelerando descoberta e exploração, o PZ adota \"Full X\": divulgação X dias após o report (90, depois 60, depois menos), sem soak time."
+  },
+  "topics": {
+    "en": [
+      "Impact of AI on the threat model",
+      "End of patch soak time",
+      "Automating the policy"
+    ],
+    "pt": [
+      "Impacto de IA no threat model",
+      "Fim do patch soak time",
+      "Automação da política"
+    ]
+  },
+  "sections": [
+    "Our new policy: “Full X”",
+    "Why reduce remediation time gradually?",
+    "What about severity?",
+    "What about hardware?",
+    "Are you really not going to check whether bugs are fixed?"
+  ],
+  "references": [],
+  "cites": [
+    256
+  ]
+}

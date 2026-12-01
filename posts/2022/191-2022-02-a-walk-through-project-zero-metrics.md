@@ -1,26 +1,28 @@
-# A walk through Project Zero metrics
+# 191 · A walk through Project Zero metrics
 
-> **Métricas do Project Zero**
+🇧🇷 [Leia em português](191-2022-02-a-walk-through-project-zero-metrics.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 191 |
-| Data | 2022-02-10 |
-| Autor | Ryan Schoen |
-| Tamanho | ~2713 palavras (~12 min de leitura) |
-| Tags | `disclosure`, `métricas` |
-| Link | https://projectzero.google/2022/02/a-walk-through-project-zero-metrics.html |
+| **Date** | 2022-02-10 |
+| **Author** | Ryan Schoen |
+| **Reading time** | ~11 min (2557 words) |
+| **Type** | Policy & process |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Keywords** | `disclosure`, `metrics`, `fix-time` |
+| **Original post** | https://projectzero.google/2022/02/a-walk-through-project-zero-metrics.html |
 
-## Resumo
+## Summary
 
-Dados 2019–2021: cumprimento de prazos, tempo de correção por vendor, celulares e browsers.
+Data for 2019 to 2021: deadline adherence, fix time by vendor, phones and browsers.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Tempo médio de fix
-- [ ] Comparações entre vendors
+- [ ] Average fix time
+- [ ] Vendor comparisons
 
-<details><summary>Seções do post original</summary>
+<details><summary>Sections of the original post</summary>
 
 - tl;dr
 - Overview
@@ -35,12 +37,11 @@ Dados 2019–2021: cumprimento de prazos, tempo de correção por vendor, celula
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [4-week release cycle](https://blog.chromium.org/2021/03/speeding-up-release-cycle.html)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2022/190-2022-01-zooming-in-on-zero-click-exploits.md) · [Next post →](../../posts/2022/192-2022-03-racing-against-clock-hitting-tiny.md)

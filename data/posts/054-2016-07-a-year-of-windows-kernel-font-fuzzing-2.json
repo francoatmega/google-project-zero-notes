@@ -1,0 +1,68 @@
+{
+  "id": 54,
+  "file": "054-2016-07-a-year-of-windows-kernel-font-fuzzing-2",
+  "title": "A year of Windows kernel font fuzzing #2: the techniques",
+  "title_pt": "Um ano de fuzzing de fontes #2 - técnicas",
+  "date": "2016-07-01",
+  "author": "Mateusz Jurczyk",
+  "words": 6561,
+  "url": "https://projectzero.google/2016/07/a-year-of-windows-kernel-font-fuzzing-2.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel",
+    "fonts"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "bochs",
+    "truetype",
+    "opentype",
+    "corpus-minimisation",
+    "bugcheck"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Details the techniques: corpus preparation, TTF/OTF mutation, generating TrueType programs, fuzzing the kernel inside Bochs, the client harness, bugcheck detection, reproduction and minimisation.",
+    "pt": "Detalha as técnicas: preparação de corpus, mutação de TTF/OTF, geração de programas TrueType, fuzzing do kernel dentro do Bochs, harness cliente, detecção de bugcheck, reprodução e minimização."
+  },
+  "topics": {
+    "en": [
+      "Building and minimising a corpus",
+      "Mutating structured binary formats",
+      "Generating TrueType hinting programs",
+      "Kernel fuzzing in an emulator (Bochs)",
+      "Crash minimisation"
+    ],
+    "pt": [
+      "Construção e minimização de corpus",
+      "Mutação de formatos binários estruturados",
+      "Gerar programas de hinting TrueType",
+      "Fuzzing de kernel em emulador (Bochs)",
+      "Minimização de crashes"
+    ]
+  },
+  "sections": [
+    "Technical details",
+    "Preparing the input corpus",
+    "Mutating TTF & OTF",
+    "Generating TTF programs",
+    "Kernel fuzzing in Bochs",
+    "The client harness",
+    "Optimizing the system and detecting bugchecks",
+    "Reproducing crashes",
+    "Minimizing samples",
+    "Future work",
+    "Summary"
+  ],
+  "references": [],
+  "cites": [
+    52
+  ]
+}

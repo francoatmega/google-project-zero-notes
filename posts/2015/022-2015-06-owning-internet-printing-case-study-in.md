@@ -1,28 +1,42 @@
-# Owning Internet Printing - A Case Study in Modern Software Exploitation
+# 022 · Owning Internet Printing - A Case Study in Modern Software Exploitation
 
-> **Owning Internet Printing - CUPS**
+🇧🇷 [Leia em português](022-2015-06-owning-internet-printing-case-study-in.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 022 |
-| Data | 2015-06-19 |
-| Autor | Neel Mehta |
-| Tamanho | ~4494 palavras (~20 min de leitura) |
-| Tags | `Linux`, `CUPS`, `refcount`, `exploit` |
-| Link | https://projectzero.google/2015/06/owning-internet-printing-case-study-in.html |
+| **Date** | 2015-06-19 |
+| **Author** | Neel Mehta |
+| **Reading time** | ~20 min (4494 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [Linux](../../TOPICS.md#platforms-linux) |
+| **Components** | [OS services & daemons](../../TOPICS.md#components-os-services), [Network stack & protocols](../../TOPICS.md#components-network) |
+| **Bug classes** | [Use-after-free](../../TOPICS.md#bug_classes-use-after-free), [Double free](../../TOPICS.md#bug_classes-double-free) |
+| **Techniques** | [Heap grooming / feng shui](../../TOPICS.md#techniques-heap-grooming), [Full exploit chain](../../TOPICS.md#techniques-exploit-chain) |
+| **Keywords** | `cups`, `ipp`, `refcount`, `cupsd-conf` |
+| **CVEs** | [CVE-2015-1158](https://www.cve.org/CVERecord?id=CVE-2015-1158), [CVE-2015-1159](https://www.cve.org/CVERecord?id=CVE-2015-1159) |
+| **Original post** | https://projectzero.google/2015/06/owning-internet-printing-case-study-in.html |
 
-## Resumo
+## Summary
 
-Neel Mehta explora um over-decrement de reference count no CUPS, construindo primitivas e escapando de restrições até obter execução de código via cupsd.conf, como estudo de caso de exploração moderna contra mitigações.
+Neel Mehta exploits a reference count over-decrement in CUPS, building primitives and escaping restrictions until code execution via cupsd.conf, as a case study of modern exploitation against mitigations.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Internals de alocação de strings do CUPS
-- [ ] Bugs de reference count (over-decrement)
-- [ ] Exploração lógica: reescrever configuração (SetEnv)
-- [ ] Por que mitigações não bastam
+- [ ] CUPS string allocation internals
+- [ ] Reference count bugs (over-decrement)
+- [ ] Logical exploitation: rewriting configuration (SetEnv)
+- [ ] Why mitigations are not enough
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [pwnable.tw](https://pwnable.tw/) — Harder always-on wargame focused on heap exploitation and modern glibc. <sub>CTF / wargame · advanced</sub>
+- [how2heap (shellphish)](https://github.com/shellphish/how2heap) — Small, runnable programs demonstrating every classic glibc heap exploitation technique. <sub>lab · intermediate</sub>
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+
+<details><summary>Sections of the original post</summary>
 
 - Abstract
 - Summary
@@ -52,12 +66,11 @@ Neel Mehta explora um over-decrement de reference count no CUPS, construindo pri
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [cups.org/blog.php](http://www.cups.org/blog.php?L1082+I0+Q)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2015/021-2015-06-dude-wheres-my-heap.md) · [Next post →](../../posts/2015/023-2015-06-analysis-and-exploitation-of-eset.md)

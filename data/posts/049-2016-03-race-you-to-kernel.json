@@ -1,0 +1,65 @@
+{
+  "id": 49,
+  "file": "049-2016-03-race-you-to-kernel",
+  "title": "Race you to the kernel!",
+  "title_pt": "Race you to the kernel! (setuid + task ports XNU)",
+  "date": "2016-03-22",
+  "author": "Ian Beer",
+  "words": 1384,
+  "url": "https://projectzero.google/2016/03/race-you-to-kernel.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "macos",
+    "ios"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "race-condition"
+  ],
+  "techniques": [
+    "privesc",
+    "race-winning"
+  ],
+  "keywords": [
+    "xnu",
+    "task-port",
+    "setuid",
+    "execve",
+    "entitlements",
+    "kextload"
+  ],
+  "cves": [
+    "CVE-2016-1757"
+  ],
+  "summary": {
+    "en": "A race in XNU when executing a setuid binary: the old task port is invalidated too late, allowing memory manipulation of a euid 0 process; extended to obtain any entitlement and load an unsigned kext.",
+    "pt": "Corrida no XNU ao executar binário setuid: o task port antigo é invalidado tarde, permitindo manipular a memória de um processo euid 0; estende para obter qualquer entitlement e carregar kext não assinada."
+  },
+  "topics": {
+    "en": [
+      "Task ports and process control in XNU",
+      "Race window in setuid execve",
+      "Entitlements and code signing",
+      "Patching kextload"
+    ],
+    "pt": [
+      "Task ports e controle de processos no XNU",
+      "Race window no execve de setuid",
+      "Entitlements e code signing",
+      "Patch de kextload"
+    ]
+  },
+  "sections": [
+    "Task Ports",
+    "execve",
+    "Somethings not right there…",
+    "Building a reliable exploit",
+    "Going further: codesigning and entitlements",
+    "Patching kextload"
+  ],
+  "references": [],
+  "cites": []
+}

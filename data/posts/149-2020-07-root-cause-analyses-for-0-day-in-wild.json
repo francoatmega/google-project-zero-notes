@@ -1,0 +1,99 @@
+{
+  "id": 149,
+  "file": "149-2020-07-root-cause-analyses-for-0-day-in-wild",
+  "title": "Root Cause Analyses for 0-day In-the-Wild Exploits",
+  "title_pt": "RCAs de 0-days ITW",
+  "date": "2020-07-29",
+  "author": "Maddie Stone",
+  "words": 777,
+  "url": "https://projectzero.google/2020/07/root-cause-analyses-for-0-day-in-wild.html",
+  "kind": "itw",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [
+    "patch-analysis"
+  ],
+  "keywords": [
+    "root-cause-analysis",
+    "rca-template"
+  ],
+  "cves": [
+    "CVE-2019-1107",
+    "CVE-2019-1367",
+    "CVE-2019-13720",
+    "CVE-2019-1429",
+    "CVE-2019-1458",
+    "CVE-2019-2215",
+    "CVE-2019-7286",
+    "CVE-2019-7287"
+  ],
+  "summary": {
+    "en": "Start of publishing root cause analyses of ITW 0-days, with the template and goals.",
+    "pt": "Início da publicação de root cause analyses dos 0-days ITW, com template e objetivos."
+  },
+  "topics": {
+    "en": [
+      "RCA template",
+      "Learning from ITW 0-days"
+    ],
+    "pt": [
+      "Template de RCA",
+      "Aprender com 0-days ITW"
+    ]
+  },
+  "sections": [
+    "Posted by Maddie Stone, Project Zero"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Google's Threat Analysis Group",
+      "url": "https://blog.google/threat-analysis-group"
+    },
+    {
+      "kind": "pz",
+      "label": "0-Day Exploit Root Cause Analyses",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/rca.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2019-7286",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2019/CVE-2019-7286.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2019-7287",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2019/CVE-2019-7287.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2019-1107",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2019/CVE-2019-11707.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE 2019 1367",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2019/CVE-2019-1367.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2019-2215",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2019/CVE-2019-2215.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2019-13720",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2019/CVE-2019-13720.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2019-1458",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2019/CVE-2019-1458.html"
+    }
+  ],
+  "cites": []
+}

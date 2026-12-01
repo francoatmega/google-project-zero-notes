@@ -1,0 +1,79 @@
+{
+  "id": 74,
+  "file": "074-2017-08-bypassing-virtualbox-process-hardening",
+  "title": "Bypassing VirtualBox Process Hardening on Windows",
+  "title_pt": "Bypass do hardening de processos do VirtualBox no Windows",
+  "date": "2017-08-23",
+  "author": "James Forshaw",
+  "words": 5926,
+  "url": "https://projectzero.google/2017/08/bypassing-virtualbox-process-hardening.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel",
+    "ipc",
+    "sandbox"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "com-abuse",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "virtualbox",
+    "process-hardening",
+    "dll-loading",
+    "code-integrity"
+  ],
+  "cves": [
+    "CVE-2017-10129",
+    "CVE-2017-10204",
+    "CVE-2017-3563"
+  ],
+  "summary": {
+    "en": "Forshaw breaks VirtualBox's \"process hardening\" by exploiting the chain of trust in COM registration, user-mode DLL loading and kernel image loading.",
+    "pt": "Forshaw quebra o \"process hardening\" do VirtualBox explorando cadeia de confiança no registro COM, carregamento de DLLs em user-mode e carregamento de imagens no kernel."
+  },
+  "topics": {
+    "en": [
+      "Protecting a process from admin/user",
+      "COM registration hijacking",
+      "DLL loading behaviour",
+      "Code integrity and image loading"
+    ],
+    "pt": [
+      "Proteção de processo contra admin/usuário",
+      "COM registration hijacking",
+      "DLL loading behavior",
+      "Code integrity e image loading"
+    ]
+  },
+  "sections": [
+    "Oracle VirtualBox Process Hardening",
+    "Exploiting the Chain-of-Trust in COM Registration",
+    "Exploiting User-Mode DLL Loading Behavior",
+    "Exploiting Kernel-Mode Image Loading Behavior",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Larimer VB2011",
+      "url": "https://www.virusbulletin.com/uploads/pdf/conference_slides/2011/Larimer-VB2011.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "AppLocker bypass",
+      "url": "http://subt0x10.blogspot.co.uk/2017/04/bypass-application-whitelisting-script.html"
+    }
+  ],
+  "cites": [
+    43,
+    70
+  ]
+}

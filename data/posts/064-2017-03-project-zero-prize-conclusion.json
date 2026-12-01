@@ -1,0 +1,47 @@
+{
+  "id": 64,
+  "file": "064-2017-03-project-zero-prize-conclusion",
+  "title": "Project Zero Prize Conclusion",
+  "title_pt": "Conclusão do Project Zero Prize",
+  "date": "2017-03-29",
+  "author": "Natalie Silvanovich",
+  "words": 474,
+  "url": "https://projectzero.google/2017/03/project-zero-prize-conclusion.html",
+  "kind": "policy",
+  "difficulty": "beginner",
+  "platforms": [
+    "android"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "project-zero-prize",
+    "contest",
+    "0day-economics"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "The contest ended with no winners; the post discusses why (entry point difficulty, competing contests, prize value) and lessons about contest design.",
+    "pt": "O concurso terminou sem vencedores; o post discute por que (dificuldade do ponto de entrada, concursos concorrentes, valor do prêmio) e lições sobre design de concursos."
+  },
+  "topics": {
+    "en": [
+      "Exploit contest design",
+      "0-day economics"
+    ],
+    "pt": [
+      "Design de concursos de exploits",
+      "Economia de 0-days"
+    ]
+  },
+  "sections": [
+    "Entry Point Difficulty",
+    "Competing Contests",
+    "Prize Amount"
+  ],
+  "references": [],
+  "cites": [
+    57
+  ]
+}

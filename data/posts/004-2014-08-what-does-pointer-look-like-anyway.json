@@ -1,0 +1,59 @@
+{
+  "id": 4,
+  "file": "004-2014-08-what-does-pointer-look-like-anyway",
+  "title": "What does a pointer look like, anyway?",
+  "title_pt": "Como um ponteiro \"se parece\" (leak via imagem no Flash)",
+  "date": "2014-08-21",
+  "author": "Chris Evans",
+  "words": 731,
+  "url": "https://projectzero.google/2014/08/what-does-pointer-look-like-anyway.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "plugin",
+    "media"
+  ],
+  "bug_classes": [
+    "uninitialized-memory",
+    "info-leak"
+  ],
+  "techniques": [
+    "aslr-bypass"
+  ],
+  "keywords": [
+    "flash",
+    "actionscript",
+    "image-decoding"
+  ],
+  "cves": [
+    "CVE-2014-0540",
+    "CVE-2014-0542",
+    "CVE-2014-0543",
+    "CVE-2014-0544",
+    "CVE-2014-0545"
+  ],
+  "summary": {
+    "en": "Shows uninitialized-pixel bugs in Flash image decoders that leak memory, and how to visualise the leaked memory as an image to recognise pointers and defeat ASLR.",
+    "pt": "Mostra bugs de pixels não inicializados em decodificadores de imagem do Flash que vazam memória, e como visualizar a memória vazada como imagem para reconhecer ponteiros e defeitar ASLR."
+  },
+  "topics": {
+    "en": [
+      "Uninitialized memory in image decoding",
+      "Memory disclosure to bypass ASLR",
+      "Visually recognising pointer patterns",
+      "ActionScript APIs to read canvas pixels"
+    ],
+    "pt": [
+      "Uninitialized memory em decodificação de imagem",
+      "Memory disclosure para bypass de ASLR",
+      "Reconhecimento visual de padrões de ponteiros",
+      "APIs ActionScript para ler pixels de canvas"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": []
+}

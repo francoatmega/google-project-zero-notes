@@ -1,0 +1,94 @@
+{
+  "id": 138,
+  "file": "138-2020-02-escaping-chrome-sandbox-with-ridl",
+  "title": "Escaping the Chrome Sandbox with RIDL",
+  "title_pt": "Escapando do sandbox do Chrome com RIDL",
+  "date": "2020-02-15",
+  "author": "Stephen Röttger",
+  "words": 2657,
+  "url": "https://projectzero.google/2020/02/escaping-chrome-sandbox-with-ridl.html",
+  "kind": "research",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "cpu",
+    "browser",
+    "sandbox"
+  ],
+  "bug_classes": [
+    "side-channel"
+  ],
+  "techniques": [
+    "sandbox-escape",
+    "speculative-execution"
+  ],
+  "keywords": [
+    "ridl",
+    "mds",
+    "mfbds",
+    "taa",
+    "chrome"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Microarchitectural leaks (RIDL/MFBDS, TAA) can read other processes' memory and be used to escape the Chrome sandbox.",
+    "pt": "Vazamentos microarquiteturais (RIDL/MFBDS, TAA) podem ler memória de outros processos e serem usados para escapar do sandbox do Chrome."
+  },
+  "topics": {
+    "en": [
+      "MDS / RIDL / TAA",
+      "Cross-process leaks",
+      "Hyper-threading and microcode"
+    ],
+    "pt": [
+      "MDS / RIDL / TAA",
+      "Leak cross-process",
+      "Hyper-threading e microcode"
+    ]
+  },
+  "sections": [
+    "Background",
+    "RIDL",
+    "Microarchitectural Fill Buffer Data Sampling (MFBDS)",
+    "TSX Asynchronous Abort (TAA)",
+    "Summary"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Paper",
+      "url": "https://mdsattacks.com/files/ridl.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Slides",
+      "url": "https://mdsattacks.com/slides/slides.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Intel’s deep dive",
+      "url": "https://software.intel.com/security-software-guidance/insights/deep-dive-intel-analysis-microarchitectural-data-sampling"
+    },
+    {
+      "kind": "blog",
+      "label": "RIDL and ZombieLoad",
+      "url": "https://github.com/pietroborrello/RIDL-and-ZombieLoad"
+    },
+    {
+      "kind": "blog",
+      "label": "MLPDS exploit",
+      "url": "https://gamozolabs.github.io/metrology/2019/12/30/load-port-monitor.html#multi-architectural-load-port-data-sampling-mlpds"
+    },
+    {
+      "kind": "blog",
+      "label": "Navigation preload",
+      "url": "https://developers.google.com/web/updates/2017/02/navigation-preload"
+    }
+  ],
+  "cites": [
+    59,
+    112
+  ]
+}

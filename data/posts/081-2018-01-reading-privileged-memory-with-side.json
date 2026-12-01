@@ -1,0 +1,164 @@
+{
+  "id": 81,
+  "file": "081-2018-01-reading-privileged-memory-with-side",
+  "title": "Reading privileged memory with a side-channel",
+  "title_pt": "Lendo memória privilegiada com side-channel (Spectre/Meltdown)",
+  "date": "2018-01-03",
+  "author": "Jann Horn",
+  "words": 8448,
+  "url": "https://projectzero.google/2018/01/reading-privileged-memory-with-side.html",
+  "kind": "research",
+  "difficulty": "advanced",
+  "platforms": [
+    "multi",
+    "hardware"
+  ],
+  "components": [
+    "cpu",
+    "kernel",
+    "hypervisor"
+  ],
+  "bug_classes": [
+    "side-channel"
+  ],
+  "techniques": [
+    "speculative-execution"
+  ],
+  "keywords": [
+    "spectre",
+    "meltdown",
+    "cache-timing",
+    "branch-predictor",
+    "kvm"
+  ],
+  "cves": [
+    "CVE-2017-5715",
+    "CVE-2017-5753",
+    "CVE-2017-5754"
+  ],
+  "summary": {
+    "en": "Jann Horn's disclosure post for Spectre (v1 bounds check bypass, v2 branch target injection) and Meltdown (v3, rogue data cache load), with microarchitectural details and exploits against the kernel/KVM.",
+    "pt": "Post de divulgação de Spectre (v1 bounds check bypass, v2 branch target injection) e Meltdown (v3, rogue data cache load) por Jann Horn, com detalhes de microarquitetura e exploits contra kernel/KVM."
+  },
+  "topics": {
+    "en": [
+      "Speculative execution and cache timing",
+      "Variant 1: bounds check bypass",
+      "Variant 2: branch target injection / BTB",
+      "Variant 3: reading the kernel (Meltdown)",
+      "Haswell branch predictor internals"
+    ],
+    "pt": [
+      "Execução especulativa e cache timing",
+      "Variante 1: bounds check bypass",
+      "Variante 2: branch target injection / BTB",
+      "Variante 3: leitura de kernel (Meltdown)",
+      "Internals do branch predictor Haswell"
+    ]
+  },
+  "sections": [
+    "Tested Processors",
+    "Glossary",
+    "Variant 1: Bounds check bypass",
+    "Theoretical explanation",
+    "Attacking the kernel",
+    "Variant 2: Branch target injection",
+    "Basics",
+    "Haswell branch prediction internals",
+    "Generic predictor",
+    "Indirect call predictor",
+    "Reverse-Engineering Branch Predictor Internals",
+    "Reading host memory from a KVM guest",
+    "Locating the host kernel",
+    "Identifying cache sets",
+    "Locating the host-virtual address of a guest page",
+    "Cache set selection",
+    "Leaking data",
+    "Variant 3: Rogue data cache load",
+    "Ideas for further research",
+    "Leaking without data cache timing",
+    "Other microarchitectures",
+    "Other JIT engines",
+    "More efficient scanning for host-virtual addresses and cache sets",
+    "Dumping the complete BTB state",
+    "Variant 2: Leaking with more efficient gadgets"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Spectre",
+      "url": "https://spectreattack.com/spectre.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Meltdown",
+      "url": "https://meltdownattack.com/meltdown.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Intel Optimization Reference Manual",
+      "url": "https://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-optimization-manual.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Intel Analysis of Speculative Execution Side Channels",
+      "url": "http://newsroom.intel.com/wp-content/uploads/sites/11/2018/01/Intel-Analysis-of-Speculative-Execution-Side-Channels.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "agner.org/optimize/microarchitecture.pdf",
+      "url": "http://www.agner.org/optimize/microarchitecture.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "cs.binghamton.edu/~dima/micro16.pdf",
+      "url": "http://www.cs.binghamton.edu/~dima/micro16.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "arxiv.org/pdf/1507.06955.pdf",
+      "url": "https://arxiv.org/pdf/1507.06955.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "sophia.re/thesis.pdf",
+      "url": "https://www.sophia.re/thesis.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "gruss.cc/files/kaiser.pdf",
+      "url": "https://gruss.cc/files/kaiser.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "palms.ee.princeton.edu/system/files/SP_vfinal.pdf",
+      "url": "http://palms.ee.princeton.edu/system/files/SP_vfinal.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Negative result reading kernel memory from user mode",
+      "url": "https://cyber.wtf/2017/07/28/negative-result-reading-kernel-memory-from-user-mode/"
+    },
+    {
+      "kind": "blog",
+      "label": "Bpu part one",
+      "url": "https://xania.org/201602/bpu-part-one"
+    },
+    {
+      "kind": "blog",
+      "label": "Ivb cache replacement",
+      "url": "http://blog.stuffedcow.net/2013/01/ivb-cache-replacement/"
+    },
+    {
+      "kind": "blog",
+      "label": "Linux image 4.9.0 3 amd64 4.9.30 2 deb9u2 amd64.deb",
+      "url": "http://snapshot.debian.org/archive/debian/20170701T224614Z/pool/main/l/linux/linux-image-4.9.0-3-amd64_4.9.30-2%2Bdeb9u2_amd64.deb"
+    },
+    {
+      "kind": "blog",
+      "label": "Avoiding and identifying false sharing among threads",
+      "url": "https://software.intel.com/en-us/articles/avoiding-and-identifying-false-sharing-among-threads"
+    }
+  ],
+  "cites": []
+}

@@ -1,0 +1,81 @@
+{
+  "id": 211,
+  "file": "211-2023-08-mte-as-implemented-part-1",
+  "title": "MTE As Implemented, Part 1: Implementation Testing",
+  "title_pt": "MTE na prática, parte 1: testes de implementação",
+  "date": "2023-08-02",
+  "author": "Mark Brand",
+  "words": 3396,
+  "url": "https://projectzero.google/2023/08/mte-as-implemented-part-1.html",
+  "kind": "mitigation",
+  "difficulty": "advanced",
+  "platforms": [
+    "android",
+    "hardware"
+  ],
+  "components": [
+    "cpu",
+    "kernel"
+  ],
+  "bug_classes": [
+    "side-channel",
+    "use-after-free"
+  ],
+  "techniques": [
+    "mte",
+    "speculative-execution",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "arm",
+    "memory-tagging",
+    "sync-async",
+    "mte-as-implemented"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Mark Brand tests ARM's Memory Tagging Extension on pre-production hardware: MTE does not block Spectre, tag checks can leak through a side channel, and there are software issues (syscalls, signal handlers, a generic bypass in multi-threaded ASYNC mode).",
+    "pt": "Mark Brand testa em hardware pré-produção a Memory Tagging Extension do ARM: MTE não bloqueia Spectre, tag checks podem vazar por side-channel, e há problemas de software (syscalls, signal handlers, bypass genérico em multi-thread no modo ASYNC)."
+  },
+  "topics": {
+    "en": [
+      "How MTE works (4-bit tags, SYNC vs. ASYNC)",
+      "MTE and speculative execution",
+      "Unchecked syscall arguments",
+      "Signal handlers and bypasses in multi-threaded settings"
+    ],
+    "pt": [
+      "Funcionamento do MTE (tags de 4 bits, SYNC vs ASYNC)",
+      "MTE e execução especulativa",
+      "Argumentos de syscall não checados",
+      "Signal handlers e bypass em ambientes multi-thread"
+    ]
+  },
+  "sections": [
+    "Background",
+    "Terminology",
+    "Hardware Implementation",
+    "1. Does MTE block Spectre? (NO)",
+    "2. Does tag-check success/failure have a measurable impact on the speculation window length? (Probably NOT)",
+    "Software Implementation",
+    "1. Handling of system call arguments [ASYNC]",
+    "2. Handling of system call arguments [SYNC]",
+    "3. New dangers in signal handlers [ASYNC].",
+    "4. Generic bypass in multi-threaded environments [ASYNC].",
+    "How wide are these windows?",
+    "[1] It is known/expected that Spectre-type attacks are possible to leak pointer values from memory.",
+    "[2] ARM indicated that this should not be the case (this potential weakness was raised with them early in the MTE design process).",
+    "[3] This assumes that the attacker can't construct a side-channel allowing them to determine when a timer interrupt has happened in the target process, which seems like a reasonable assumption in a remote media-parsing scenario, but less so in the context of a local privilege elevation.",
+    "[4] 95% is a rough estimate - part 2 discusses the reasoning here in more detail; but note that we would consider this a rough reference point for what attackers will likely work towards, and not a hard limit."
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Arm a profile architecture 2018 developments armv85a",
+      "url": "https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/arm-a-profile-architecture-2018-developments-armv85a"
+    }
+  ],
+  "cites": [
+    212
+  ]
+}

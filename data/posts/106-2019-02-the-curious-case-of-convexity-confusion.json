@@ -1,0 +1,53 @@
+{
+  "id": 106,
+  "file": "106-2019-02-the-curious-case-of-convexity-confusion",
+  "title": "The Curious Case of Convexity Confusion",
+  "title_pt": "O curioso caso da Convexity Confusion (Skia)",
+  "date": "2019-02-05",
+  "author": "Ivan Fratric",
+  "words": 4835,
+  "url": "https://projectzero.google/2019/02/the-curious-case-of-convexity-confusion.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "browser",
+    "gpu"
+  ],
+  "bug_classes": [
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "variant-analysis",
+    "code-review"
+  ],
+  "keywords": [
+    "skia",
+    "convexity",
+    "path-rasterisation"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Analysis of an external Skia bug related to classifying convex paths, exploring how precision/convexity issues lead to out-of-bounds writes, plus variants.",
+    "pt": "Análise de bug externo no Skia relacionado à classificação de caminhos convexos, explorando como precision issues/convexidade levam a escrita fora dos limites, e variantes."
+  },
+  "topics": {
+    "en": [
+      "Path rasterisation in Skia",
+      "Convexity and security assumptions",
+      "Variant analysis"
+    ],
+    "pt": [
+      "Rasterização de paths no Skia",
+      "Convexidade e suposições de segurança",
+      "Variant analysis"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": [
+    85
+  ]
+}

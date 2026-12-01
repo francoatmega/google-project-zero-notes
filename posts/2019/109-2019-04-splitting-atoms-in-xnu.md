@@ -1,28 +1,51 @@
-# Splitting atoms in XNU
+# 109 · Splitting atoms in XNU
 
-> **Splitting atoms in XNU**
+🇧🇷 [Leia em português](109-2019-04-splitting-atoms-in-xnu.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 109 |
-| Data | 2019-04-01 |
-| Autor | Ian Beer |
-| Tamanho | ~7084 palavras (~31 min de leitura) |
-| Tags | `XNU`, `VM`, `TOCTOU`, `PAC`, `sandbox escape` |
-| Link | https://projectzero.google/2019/04/splitting-atoms-in-xnu.html |
+| **Date** | 2019-04-01 |
+| **Author** | Ian Beer |
+| **Reading time** | ~31 min (7084 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [macOS](../../TOPICS.md#platforms-macos), [iOS](../../TOPICS.md#platforms-ios) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel), [IPC (COM, Mach, Binder, Mojo...)](../../TOPICS.md#components-ipc), [Sandbox](../../TOPICS.md#components-sandbox) |
+| **Bug classes** | [Race condition / TOCTOU](../../TOPICS.md#bug_classes-race-condition), [Heap overflow](../../TOPICS.md#bug_classes-heap-overflow) |
+| **Techniques** | [Sandbox escape](../../TOPICS.md#techniques-sandbox-escape), [PAC bypass](../../TOPICS.md#techniques-pac-bypass) |
+| **Keywords** | `xnu`, `vm-map-copy`, `double-fetch`, `xpc`, `toctou` |
+| **CVEs** | [CVE-2017-2456](https://www.cve.org/CVERecord?id=CVE-2017-2456), [CVE-2019-6213](https://www.cve.org/CVERecord?id=CVE-2019-6213) |
+| **Original post** | https://projectzero.google/2019/04/splitting-atoms-in-xnu.html |
 
-## Resumo
+## Summary
 
-Bug de locking no subsistema de memória virtual do XNU cria memória compartilhada inesperada, gerando um TOCTOU que vira heap overflow no XPC, usado para escapar do sandbox; inclui discussão de PAC.
+A locking bug in XNU's virtual memory subsystem creates unexpected shared memory, yielding a TOCTOU that turns into a heap overflow in XPC, used to escape the sandbox; includes a discussion of PAC.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Memória virtual do XNU e vm_map_copy
+- [ ] XNU virtual memory and vm_map_copy
 - [ ] Double fetch / TOCTOU
 - [ ] XPC parsing
-- [ ] PAC primitives em userspace
+- [ ] Userspace PAC primitives
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+- [*OS Internals (Jonathan Levin)](https://newosxbook.com/) — The reference books and tools (jtool) on macOS/iOS internals and security. <sub>reading · intermediate</sub>
+- [XNU source code (apple-oss-distributions)](https://github.com/apple-oss-distributions/xnu) — Apple's open-source kernel: read the Mach, IOKit and VM code discussed in the posts. <sub>reading · advanced</sub>
+
+## Read first
+
+- [🔴 105 Examining Pointer Authentication on the iPhone XS](../../posts/2019/105-2019-02-examining-pointer-authentication-on.md "Examining Pointer Authentication on the iPhone XS")
+
+## Read next (later posts that cite this one)
+
+- [🔴 118 In-the-wild iOS Exploit Chain 1](../../posts/2019/118-2019-08-in-wild-ios-exploit-chain-1.md "In-the-wild iOS Exploit Chain 1")
+- [🔴 150 One Byte to rule them all](../../posts/2020/150-2020-07-one-byte-to-rule-them-all.md "One Byte to rule them all")
+
+<details><summary>Sections of the original post</summary>
 
 - TL;DR
 - Part I: A virtual memory bug
@@ -44,16 +67,11 @@ Bug de locking no subsistema de memória virtual do XNU cria memória compartilh
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [BeVX 2018 Crashing to root](https://bazad.github.io/presentations/beVX-2018-Crashing-to-root.pdf)
 
-
-## Posts do Project Zero citados neste post
-
-- [105 — Examining Pointer Authentication on the iPhone XS](105-2019-02-examining-pointer-authentication-on.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2019/108-2019-03-windows-kernel-logic-bug-class-access.md) · [Next post →](../../posts/2019/110-2019-04-virtually-unlimited-memory-escaping.md)

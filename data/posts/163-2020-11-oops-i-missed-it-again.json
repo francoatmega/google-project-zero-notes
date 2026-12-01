@@ -1,0 +1,59 @@
+{
+  "id": 163,
+  "file": "163-2020-11-oops-i-missed-it-again",
+  "title": "Oops, I missed it again!",
+  "title_pt": "Oops, I missed it again!",
+  "date": "2020-11-13",
+  "author": "Brandon Azad",
+  "words": 1960,
+  "url": "https://projectzero.google/2020/11/oops-i-missed-it-again.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "code-review",
+    "variant-analysis",
+    "patch-analysis"
+  ],
+  "keywords": [
+    "xnu",
+    "copy-paste-bugs",
+    "methodology"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Short account by Brandon Azad of missing a bug that was in plain sight until he saw the patch, discussing copypasta and XNU code analysis.",
+    "pt": "Relato curto de Brandon Azad sobre não perceber um bug que estava à vista até ver o patch, discutindo copypasta e análise de código XNU."
+  },
+  "topics": {
+    "en": [
+      "Bias in code auditing",
+      "Copy-paste bugs",
+      "Learning from patches"
+    ],
+    "pt": [
+      "Viés na auditoria de código",
+      "Copy-paste bugs",
+      "Aprender com patches"
+    ]
+  },
+  "sections": [
+    "Some suspicious code",
+    "Once more, with symbols",
+    "Another recipe for copypasta",
+    "Conclusion"
+  ],
+  "references": [],
+  "cites": [
+    69,
+    150
+  ]
+}

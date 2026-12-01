@@ -1,0 +1,124 @@
+{
+  "id": 139,
+  "file": "139-2020-04-tfw-you-get-really-excited-you-patch",
+  "title": "TFW you-get-really-excited-you-patch-diffed-a-0day-used-in-the-wild-but-then-find-out-it-is-the-wrong-vuln",
+  "title_pt": "Patch diff de 0-day ITW... do bug errado",
+  "date": "2020-04-02",
+  "author": "Maddie Stone",
+  "words": 5360,
+  "url": "https://projectzero.google/2020/04/tfw-you-get-really-excited-you-patch.html",
+  "kind": "itw",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "patch-analysis",
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "win32k",
+    "windows-7",
+    "xxxnextwindow",
+    "root-cause-analysis"
+  ],
+  "cves": [
+    "CVE-2016-7255",
+    "CVE-2019-1362",
+    "CVE-2019-13720",
+    "CVE-2019-1433",
+    "CVE-2019-1458",
+    "CVE-2019-1468"
+  ],
+  "summary": {
+    "en": "Maddie Stone patch-diffs win32k for CVE-2019-1458 and discovers she found a different vulnerability; documents the process and root cause.",
+    "pt": "Maddie Stone faz patch diff do win32k para CVE-2019-1458 e descobre que achou outra vulnerabilidade; documenta o processo e a causa raiz."
+  },
+  "topics": {
+    "en": [
+      "Patch diffing on Windows 7",
+      "win32k xxxNextWindow",
+      "Root cause analysis"
+    ],
+    "pt": [
+      "Patch diffing no Windows 7",
+      "win32k xxxNextWindow",
+      "Root cause analysis"
+    ]
+  },
+  "sections": [
+    "INTRODUCTION",
+    "MY PROCESS",
+    "PATCH DIFFING WINDOWS 7 WIN32K.SYS",
+    "EXPLORING THE WRONG CHANGES",
+    "NARROWING IT DOWN TO xxxNextWindow and xxxKeyEvent",
+    "REVERSING THE VULNERABILITY",
+    "RESOURCES",
+    "TIMELINE",
+    "CVE-2019-1458 CVE-2019-1433 ROOT CAUSE ANALYSIS",
+    "OVERVIEW",
+    "DETAILED WALK THROUGH",
+    "ANALYZED SAMPLES",
+    "OVERVIEW",
+    "TRIGGERING xxxNextWindow",
+    "FREEING THE QUEUE in xxxNextWindow",
+    "USER-MODE CALLBACK in xxxMoveSwitchWndHilite",
+    "USING THE FREED QUEUE",
+    "WINDOWS 10",
+    "FIXING THE VULNERABILITY",
+    "zzzDestroyQueue Patch",
+    "xxxKeyEvent (Windows 7)/EditionHandleAndPostKeyEvent (Windows 10) Patch",
+    "CONCLUSION"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Maddie Stone Whatsup with WhatsApp A Detailed Walk Through of Reverse Engineering CVE 2019 3568",
+      "url": "https://thecyberwire.com/stories/Maddie-Stone-Whatsup-with-WhatsApp-A-Detailed-Walk-Through-of-Reverse-Engineering-CVE-2019-3568.html"
+    },
+    {
+      "kind": "talk",
+      "label": "Slides",
+      "url": "https://github.com/maddiestone/ConPresentations/raw/master/Jailbreak2019.WhatsUpWithWhatsApp.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Mandt win32k slides",
+      "url": "http://mista.nu/research/mandt-win32k-slides.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Slides",
+      "url": "https://j00ru.vexillium.org/slides/2012/zeronights.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Kernel Attacks through User-Mode Callbacks",
+      "url": "https://media.blackhat.com/bh-us-11/Mandt/BH_US_11_Mandt_win32k_WP.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Cve 2019 1458 POC",
+      "url": "https://github.com/piotrflorczyk/cve-2019-1458_POC"
+    },
+    {
+      "kind": "blog",
+      "label": "One bit rule system analyzing cve 2016 7255 exploit wild",
+      "url": "https://blog.trendmicro.com/trendlabs-security-intelligence/one-bit-rule-system-analyzing-cve-2016-7255-exploit-wild/"
+    },
+    {
+      "kind": "blog",
+      "label": "Kernel exploitation r0 to r3 transitions via keusermodecallback",
+      "url": "https://j00ru.vexillium.org/2010/09/kernel-exploitation-r0-to-r3-transitions-via-keusermodecallback/"
+    }
+  ],
+  "cites": [
+    127
+  ]
+}

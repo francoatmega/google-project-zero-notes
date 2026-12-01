@@ -1,0 +1,90 @@
+{
+  "id": 148,
+  "file": "148-2020-07-detection-deficit-year-in-review-of-0",
+  "title": "Detection Deficit: A Year in Review of 0-days Used In-The-Wild in 2019",
+  "title_pt": "Detection Deficit: 0-days ITW em 2019",
+  "date": "2020-07-29",
+  "author": "Maddie Stone",
+  "words": 3020,
+  "url": "https://projectzero.google/2020/07/detection-deficit-year-in-review-of-0.html",
+  "kind": "itw",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [
+    "variant-analysis"
+  ],
+  "keywords": [
+    "0day-itw",
+    "year-in-review",
+    "detection"
+  ],
+  "cves": [
+    "CVE-2019-0676",
+    "CVE-2019-0703",
+    "CVE-2019-0797",
+    "CVE-2019-0808",
+    "CVE-2019-1132",
+    "CVE-2019-1367",
+    "CVE-2019-1429",
+    "CVE-2019-2215"
+  ],
+  "summary": {
+    "en": "Review of 2019 ITW 0-days: by vendor, a Microsoft deep dive (JScript), who detects them and the detection deficit on mobile.",
+    "pt": "Revisão dos 0-days ITW de 2019: por vendor, deep-dive da Microsoft (JScript), quem detecta e o déficit de detecção em mobile."
+  },
+  "topics": {
+    "en": [
+      "Tracking ITW 0-days",
+      "Variants and incomplete patches",
+      "Detection on mobile"
+    ],
+    "pt": [
+      "Tracking de 0-days ITW",
+      "Variantes e patches incompletos",
+      "Detecção em mobile"
+    ]
+  },
+  "sections": [
+    "The Basics",
+    "0-days by Vendor",
+    "Microsoft Deep-Dive",
+    "Internet Explorer JScript 0-days CVE-2019-1367 and CVE-2019-1429",
+    "Memory Corruption",
+    "More Thoughts on Detection",
+    "Who is doing the detecting?",
+    "“Clandestine” 0-day reporting",
+    "0-day Detection on Mobile Platforms",
+    "Detection on Other Platforms",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Smashing the Stack for Fun and Profit",
+      "url": "http://phrack.org/issues/49/14.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Identifying vulnerabilities and protecting you phishing",
+      "url": "https://www.blog.google/threat-analysis-group/identifying-vulnerabilities-and-protecting-you-phishing/"
+    },
+    {
+      "kind": "pz",
+      "label": "0-Day Exploit Root Cause Analyses",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/rca.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE 2019 1367",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2019/CVE-2019-1367.html"
+    }
+  ],
+  "cites": [
+    123,
+    149
+  ]
+}

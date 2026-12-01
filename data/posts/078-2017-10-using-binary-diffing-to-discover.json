@@ -1,0 +1,82 @@
+{
+  "id": 78,
+  "file": "078-2017-10-using-binary-diffing-to-discover",
+  "title": "Using Binary Diffing to Discover Windows Kernel Memory Disclosure Bugs",
+  "title_pt": "Binary diffing para descobrir memory disclosure no kernel Windows",
+  "date": "2017-10-05",
+  "author": "Mateusz Jurczyk",
+  "words": 2371,
+  "url": "https://projectzero.google/2017/10/using-binary-diffing-to-discover.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "uninitialized-memory",
+    "info-leak"
+  ],
+  "techniques": [
+    "patch-analysis",
+    "variant-analysis"
+  ],
+  "keywords": [
+    "win32k",
+    "binary-diffing",
+    "memset"
+  ],
+  "cves": [
+    "CVE-2017-8680",
+    "CVE-2017-8684",
+    "CVE-2017-8685"
+  ],
+  "summary": {
+    "en": "Uses build diffing (e.g. memsets added in patches) to find uninitialized memory disclosure bugs in win32k, including unpatched variants.",
+    "pt": "Usa diff de builds (ex.: memsets adicionados em patches) para encontrar bugs de disclosure de memória não inicializada no win32k, inclusive variantes não corrigidas."
+  },
+  "topics": {
+    "en": [
+      "Patch diffing",
+      "Uninitialized kernel memory",
+      "Variant analysis from patches"
+    ],
+    "pt": [
+      "Patch diffing",
+      "Memória de kernel não inicializada",
+      "Variant analysis a partir de patches"
+    ]
+  },
+  "sections": [
+    "Chasing memset calls",
+    "win32k!NtGdiGetFontResourceInfoInternalW (CVE-2017-8684)",
+    "win32k!NtGdiEngCreatePalette (CVE-2017-8685)",
+    "Conclusions",
+    "References"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Isec 2012 beist slides",
+      "url": "https://beistlab.files.wordpress.com/2012/10/isec_2012_beist_slides.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "BHUSA09 Oh DiffingBinaries SLIDES",
+      "url": "http://www.blackhat.com/presentations/bh-usa-09/OH/BHUSA09-Oh-DiffingBinaries-SLIDES.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Ht t10 bruh do you even diff diffing microsoft patches to find vulnerabilities",
+      "url": "https://www.rsaconference.com/writable/presentations/file_upload/ht-t10-bruh_-do-you-even-diff-diffing-microsoft-patches-to-find-vulnerabilities.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "REcon Montreal",
+      "url": "http://j00ru.vexillium.org/slides/2017/recon.pdf"
+    }
+  ],
+  "cites": []
+}

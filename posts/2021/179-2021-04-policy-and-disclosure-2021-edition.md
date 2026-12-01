@@ -1,26 +1,37 @@
-# Policy and Disclosure: 2021 Edition
+# 179 · Policy and Disclosure: 2021 Edition
 
-> **Política e Disclosure: edição 2021**
+🇧🇷 [Leia em português](179-2021-04-policy-and-disclosure-2021-edition.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 179 |
-| Data | 2021-04-15 |
-| Autor | Tim Willis |
-| Tamanho | ~1793 palavras (~8 min de leitura) |
-| Tags | `disclosure`, `política` |
-| Link | https://projectzero.google/2021/04/policy-and-disclosure-2021-edition.html |
+| **Date** | 2021-04-15 |
+| **Author** | Tim Willis |
+| **Reading time** | ~6 min (1409 words) |
+| **Type** | Policy & process |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Keywords** | `disclosure`, `90-plus-30`, `itw-7-plus-30` |
+| **Series** | [Policy and Disclosure](../../README.md#series-policy) — part 3 of 5 · ← [previous part](../../posts/2020/130-2020-01-policy-and-disclosure-2020-edition.md) · [next part](../../posts/2025/237-2025-07-reporting-transparency.md) → |
+| **Original post** | https://projectzero.google/2021/04/policy-and-disclosure-2021-edition.html |
 
-## Resumo
+## Summary
 
-Política 90+30 dias e mudanças para 0-days ITW (7+30), com justificativas e riscos.
+The 90+30 day policy and changes for ITW 0-days (7+30), with rationale and risks.
 
-## Tópicos para estudar
+## Study checklist
 
 - [ ] 90+30
-- [ ] 0-days ITW: 7+30
+- [ ] ITW 0-days: 7+30
 
-<details><summary>Seções do post original</summary>
+## Read first
+
+- [🟢 130 Policy and Disclosure: 2020 Edition](../../posts/2020/130-2020-01-policy-and-disclosure-2020-edition.md "Policy and Disclosure: 2020 Edition")
+
+## Read next (later posts that cite this one)
+
+- [🟢 205 Mind the Gap](../../posts/2022/205-2022-11-mind-the-gap.md "Mind the Gap")
+
+<details><summary>Sections of the original post</summary>
 
 - Summary of changes for 2021
 - Rationale on changes for 2021
@@ -29,16 +40,11 @@ Política 90+30 dias e mudanças para 0-days ITW (7+30), com justificativas e ri
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Disclosure timeline for vulnerabilities](https://security.googleblog.com/2013/05/disclosure-timeline-for-vulnerabilities.html)
 
-
-## Posts do Project Zero citados neste post
-
-- [130 — Policy and Disclosure: 2020 Edition](../2020/130-2020-01-policy-and-disclosure-2020-edition.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2021/178-2021-04-who-contains-containers.md) · [Next post →](../../posts/2021/180-2021-04-designing-sockfuzzer-network-syscall.md)

@@ -1,0 +1,168 @@
+{
+  "id": 232,
+  "file": "232-2025-03-blasting-past-webp",
+  "title": "Blasting Past Webp",
+  "title_pt": "Blasting Past WebP (BLASTPASS)",
+  "date": "2025-03-26",
+  "author": "Ian Beer",
+  "words": 9835,
+  "url": "https://projectzero.google/2025/03/blasting-past-webp.html",
+  "kind": "itw",
+  "difficulty": "advanced",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "messaging",
+    "media",
+    "sandbox"
+  ],
+  "bug_classes": [
+    "heap-overflow",
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "zero-click",
+    "sandbox-escape"
+  ],
+  "keywords": [
+    "blastpass",
+    "nso",
+    "webp",
+    "huffman",
+    "passkit",
+    "blastdoor"
+  ],
+  "cves": [
+    "CVE-2023-41061",
+    "CVE-2023-41064",
+    "CVE-2023-4863"
+  ],
+  "summary": {
+    "en": "Analysis of NSO's BLASTPASS zero-click exploit: a bug in the WebP decoder (Huffman) delivered via PassKit/iMessage and how it bypassed BlastDoor.",
+    "pt": "Análise do exploit zero-click BLASTPASS da NSO: bug no decodificador WebP (Huffman) entregue via PassKit/iMessage e como contornava o BlastDoor."
+  },
+  "topics": {
+    "en": [
+      "WebP lossless and Huffman tables",
+      "PassKit as a vector",
+      "BlastDoor bypass"
+    ],
+    "pt": [
+      "WebP lossless e tabelas de Huffman",
+      "PassKit como vetor",
+      "BlastDoor bypass"
+    ]
+  },
+  "sections": [
+    "Setting the scene",
+    "WebP",
+    "Déjà vu?",
+    "Transformation",
+    "What's in a pass?",
+    "Blastdoor",
+    "What's in a WebP?",
+    "unbplisting",
+    "Switching Views",
+    "Instrumentation",
+    "Thinking dynamically",
+    "libmalloc",
+    "The groom",
+    "Puzzling pieces",
+    "1) Alpha blending:",
+    "2) This is an object:",
+    "Cores and Foundations",
+    "X steps forwards, Y steps back",
+    "Special Delivery",
+    "Caveat I: Mysterious Pointers",
+    "Stepping back",
+    "Caveat II: ASLR",
+    "Caveat III: Pointer Authentication",
+    "Callback-Oriented Programming",
+    "Similarities"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Exploit techniques that abuse tagged pointers",
+      "url": "http://www.phrack.org/issues/69/9.html"
+    },
+    {
+      "kind": "talk",
+      "label": "Asia 24 Frielingsdorf YouShallNotPassAnalysing",
+      "url": "https://i.blackhat.com/Asia-24/Asia-24-Frielingsdorf-YouShallNotPassAnalysing.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Heapple Pie presentation",
+      "url": "https://www.synacktiv.com/ressources/Sthack_2018_Heapple_Pie.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Macos memory allocator libmalloc exploitation#52",
+      "url": "https://www.slideshare.net/AngelBoy1/macos-memory-allocator-libmalloc-exploitation%2352"
+    },
+    {
+      "kind": "talk",
+      "label": "2024 Offensivecon talk",
+      "url": "https://www.youtube.com/watch?v=ZawX9I9MM6Y"
+    },
+    {
+      "kind": "blog",
+      "label": "Citizen Lab published a blog post",
+      "url": "https://citizenlab.ca/2023/09/blastpass-nso-group-iphone-zero-click-zero-day-exploit-captured-in-the-wild/"
+    },
+    {
+      "kind": "blog",
+      "label": "The webp 0day",
+      "url": "https://blog.isosceles.com/the-webp-0day/"
+    },
+    {
+      "kind": "blog",
+      "label": "Exploiting the libwebp vulnerability part 1",
+      "url": "https://www.darknavy.org/blog/exploiting_the_libwebp_vulnerability_part_1/"
+    },
+    {
+      "kind": "blog",
+      "label": "Exploiting the libwebp vulnerability part 2",
+      "url": "https://www.darknavy.org/blog/exploiting_the_libwebp_vulnerability_part_2/"
+    },
+    {
+      "kind": "blog",
+      "label": "As DarkNavy point out",
+      "url": "https://www.darknavy.org/blog/exploiting_the_libwebp_vulnerability_part_1/%23how-to-control-the-data-to-write"
+    },
+    {
+      "kind": "blog",
+      "label": "Webp lossless bitstream specification",
+      "url": "https://developers.google.com/speed/webp/docs/webp_lossless_bitstream_specification"
+    },
+    {
+      "kind": "blog",
+      "label": "Toll-free bridged",
+      "url": "https://ridiculousfish.com/blog/posts/bridge.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Objc class isa",
+      "url": "https://alwaysprocessing.blog/2023/01/19/objc-class-isa"
+    },
+    {
+      "kind": "blog",
+      "label": "Clipping wings our analysis of a pegasus spyware sample",
+      "url": "https://iverify.io/post/clipping-wings-our-analysis-of-a-pegasus-spyware-sample"
+    },
+    {
+      "kind": "blog",
+      "label": "Nso groups pegasus spyware returns in 2022",
+      "url": "https://citizenlab.ca/2023/04/nso-groups-pegasus-spyware-returns-in-2022/"
+    }
+  ],
+  "cites": [
+    105,
+    175,
+    189,
+    193,
+    216
+  ]
+}

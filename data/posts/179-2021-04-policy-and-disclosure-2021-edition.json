@@ -1,0 +1,54 @@
+{
+  "id": 179,
+  "file": "179-2021-04-policy-and-disclosure-2021-edition",
+  "title": "Policy and Disclosure: 2021 Edition",
+  "title_pt": "Política e Disclosure: edição 2021",
+  "date": "2021-04-15",
+  "author": "Tim Willis",
+  "words": 1409,
+  "url": "https://projectzero.google/2021/04/policy-and-disclosure-2021-edition.html",
+  "kind": "policy",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "disclosure",
+    "90-plus-30",
+    "itw-7-plus-30"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "The 90+30 day policy and changes for ITW 0-days (7+30), with rationale and risks.",
+    "pt": "Política 90+30 dias e mudanças para 0-days ITW (7+30), com justificativas e riscos."
+  },
+  "topics": {
+    "en": [
+      "90+30",
+      "ITW 0-days: 7+30"
+    ],
+    "pt": [
+      "90+30",
+      "0-days ITW: 7+30"
+    ]
+  },
+  "sections": [
+    "Summary of changes for 2021",
+    "Rationale on changes for 2021",
+    "Risk and benefits",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Disclosure timeline for vulnerabilities",
+      "url": "https://security.googleblog.com/2013/05/disclosure-timeline-for-vulnerabilities.html"
+    }
+  ],
+  "cites": [
+    130
+  ]
+}

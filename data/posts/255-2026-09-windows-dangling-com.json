@@ -1,0 +1,58 @@
+{
+  "id": 255,
+  "file": "255-2026-09-windows-dangling-com",
+  "title": "Windows Exploitation Techniques: Dangling COM Object Registrations",
+  "title_pt": "Windows Exploitation Techniques: registros COM pendentes",
+  "date": "2026-09-21",
+  "author": "James Forshaw",
+  "words": 1654,
+  "url": "https://projectzero.google/2026/09/windows-dangling-com.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "ipc",
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "com-abuse",
+    "privesc"
+  ],
+  "keywords": [
+    "dangling-com-registration",
+    "crossdevice",
+    "custom-marshaling",
+    "incomplete-fix"
+  ],
+  "cves": [
+    "CVE-2026-50343",
+    "CVE-2026-66804"
+  ],
+  "summary": {
+    "en": "Abusing dangling COM registrations (CrossDevice, \"Dark Elevator\") and an incomplete fix (CVE-2026-66804) with custom marshaling.",
+    "pt": "Abuso de registro COM pendente (CrossDevice, \"Dark Elevator\") e fix incompleto (CVE-2026-66804) com marshaling customizado."
+  },
+  "topics": {
+    "en": [
+      "COM registration and servers",
+      "Custom marshaling",
+      "Incomplete fixes"
+    ],
+    "pt": [
+      "Registro COM e servidores",
+      "Custom marshaling",
+      "Fixes incompletos"
+    ]
+  },
+  "sections": [
+    "Abuse Custom COM Marshaling, Again",
+    "Finding the Original Dangling COM Object Registration"
+  ],
+  "references": [],
+  "cites": []
+}

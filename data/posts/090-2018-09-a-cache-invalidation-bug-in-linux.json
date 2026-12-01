@@ -1,0 +1,73 @@
+{
+  "id": 90,
+  "file": "090-2018-09-a-cache-invalidation-bug-in-linux",
+  "title": "A cache invalidation bug in Linux memory management",
+  "title_pt": "Bug de invalidação de cache na gerência de memória do Linux",
+  "date": "2018-09-26",
+  "author": "Jann Horn",
+  "words": 4028,
+  "url": "https://projectzero.google/2018/09/a-cache-invalidation-bug-in-linux.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "linux"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "integer-overflow"
+  ],
+  "techniques": [
+    "privesc",
+    "kaslr-bypass"
+  ],
+  "keywords": [
+    "vmacache",
+    "vma",
+    "mm",
+    "dmesg",
+    "jop"
+  ],
+  "cves": [
+    "CVE-2018-17182"
+  ],
+  "summary": {
+    "en": "Exploitation of CVE-2018-17182 (vmacache sequence number overflow) causing a UAF on VMAs, with a leak via dmesg and JOP.",
+    "pt": "Exploração do CVE-2018-17182 (vmacache sequence number overflow) causando UAF em VMAs, com leak via dmesg e JOP."
+  },
+  "topics": {
+    "en": [
+      "vmacache and sequence numbers",
+      "VMA use-after-free",
+      "Leaks via dmesg/WARN",
+      "Kernel JOP"
+    ],
+    "pt": [
+      "vmacache e sequence numbers",
+      "UAF de VMA",
+      "Leaks via dmesg/WARN",
+      "JOP no kernel"
+    ]
+  },
+  "sections": [
+    "The bug",
+    "Reachability and Impact",
+    "BUG_ON(), WARN_ON_ONCE(), and dmesg",
+    "The exploit: Incrementing the sequence number",
+    "The exploit: Replacing the VMA",
+    "The exploit: Leaking pointers from dmesg",
+    "The exploit: JOP (the boring part)",
+    "Fix timeline",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "CVE 2018 17182",
+      "url": "https://people.canonical.com/~ubuntu-security/cve/2018/CVE-2018-17182.html"
+    }
+  ],
+  "cites": []
+}

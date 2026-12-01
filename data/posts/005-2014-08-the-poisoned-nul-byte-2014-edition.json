@@ -1,0 +1,58 @@
+{
+  "id": 5,
+  "file": "005-2014-08-the-poisoned-nul-byte-2014-edition",
+  "title": "The poisoned NUL byte, 2014 edition",
+  "title_pt": "The poisoned NUL byte, edição 2014",
+  "date": "2014-08-25",
+  "author": "Chris Evans",
+  "words": 3467,
+  "url": "https://projectzero.google/2014/08/the-poisoned-nul-byte-2014-edition.html",
+  "kind": "exploit",
+  "difficulty": "intermediate",
+  "platforms": [
+    "linux"
+  ],
+  "components": [
+    "os-services"
+  ],
+  "bug_classes": [
+    "heap-overflow"
+  ],
+  "techniques": [
+    "heap-grooming",
+    "privesc",
+    "exploit-reliability"
+  ],
+  "keywords": [
+    "glibc",
+    "ptmalloc",
+    "off-by-one",
+    "poisoned-nul-byte",
+    "setuid",
+    "pkexec"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Chris Evans revisits the classic \"poisoned NUL byte\" attack (an off-by-one that writes a single 0x00) on a real glibc bug found by Tavis Ormandy, showing it is exploitable for local root on 32-bit Linux despite being considered unexploitable.",
+    "pt": "Chris Evans revisita o clássico ataque \"poisoned NUL byte\" (off-by-one que escreve um único 0x00) aplicando-o a um bug real no glibc (descoberto por Tavis Ormandy) e mostrando que ele é explorável para root local em Linux 32-bit, contrariando a ideia de que era inexplorável."
+  },
+  "topics": {
+    "en": [
+      "Off-by-one NUL byte on the heap (malloc chunks)",
+      "glibc ptmalloc metadata and chunk consolidation",
+      "Local exploit against a setuid binary (pkexec)",
+      "Deterministic heap grooming and ASLR on 32-bit",
+      "Lesson: \"unexploitable\" is rarely true"
+    ],
+    "pt": [
+      "Off-by-one de NUL byte em heap (malloc chunks)",
+      "Heap metadata do glibc ptmalloc e consolidação de chunks",
+      "Exploit local contra binário setuid (pkexec)",
+      "Heap grooming determinístico e ASLR em 32-bit",
+      "Lição: \"inexplorável\" raramente é verdade"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": []
+}

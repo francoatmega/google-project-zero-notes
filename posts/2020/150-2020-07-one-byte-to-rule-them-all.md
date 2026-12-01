@@ -1,27 +1,54 @@
-# One Byte to rule them all
+# 150 · One Byte to rule them all
 
-> **One Byte to rule them all (iOS)**
+🇧🇷 [Leia em português](150-2020-07-one-byte-to-rule-them-all.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 150 |
-| Data | 2020-07-30 |
-| Autor | Brandon Azad |
-| Tamanho | ~8708 palavras (~38 min de leitura) |
-| Tags | `iOS`, `kernel`, `vm_map_copy`, `PPL` |
-| Link | https://projectzero.google/2020/07/one-byte-to-rule-them-all.html |
+| **Date** | 2020-07-30 |
+| **Author** | Brandon Azad |
+| **Reading time** | ~38 min (8708 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [iOS](../../TOPICS.md#platforms-ios) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel) |
+| **Bug classes** | [Heap overflow](../../TOPICS.md#bug_classes-heap-overflow) |
+| **Techniques** | [Arbitrary read/write primitive](../../TOPICS.md#techniques-arbitrary-rw), [PAC bypass](../../TOPICS.md#techniques-pac-bypass), [Mitigation bypass](../../TOPICS.md#techniques-mitigation-bypass) |
+| **Keywords** | `vm-map-copy`, `physical-mapping`, `pan`, `ppl` |
+| **CVEs** | [CVE-2020-3837](https://www.cve.org/CVERecord?id=CVE-2020-3837) |
+| **Original post** | https://projectzero.google/2020/07/one-byte-to-rule-them-all.html |
 
-## Resumo
+## Summary
 
-Técnica de exploração do kernel iOS que contorna as mitigações recentes: corromper um byte em vm_map_copy para obter mapeamento físico e R/W, discutindo PAN, PPL.
+An iOS kernel exploitation technique that bypasses recent mitigations: corrupting one byte in vm_map_copy to get a physical mapping and R/W, discussing PAN and PPL.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] vm_map_copy como estrutura alvo
+- [ ] vm_map_copy as a target structure
 - [ ] Physical mapping primitive
-- [ ] PAN e PPL
+- [ ] PAN and PPL
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Azeria Labs: ARM assembly & exploitation](https://azeria-labs.com/writing-arm-assembly-part-1/) — Beginner-friendly ARM/AArch64 assembly and exploitation basics — a prerequisite for iOS and Android posts. <sub>course · beginner</sub>
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+
+## Read first
+
+- [🔴 093 Deja-XNU](../../posts/2018/093-2018-10-deja-xnu.md "Deja-XNU")
+- [🔴 105 Examining Pointer Authentication on the iPhone XS](../../posts/2019/105-2019-02-examining-pointer-authentication-on.md "Examining Pointer Authentication on the iPhone XS")
+- [🔴 109 Splitting atoms in XNU](../../posts/2019/109-2019-04-splitting-atoms-in-xnu.md "Splitting atoms in XNU")
+- [🔴 126 KTRW: The journey to build a debuggable iPhone](../../posts/2019/126-2019-10-ktrw-journey-to-build-debuggable-iphone.md "KTRW: The journey to build a debuggable iPhone")
+- [🟡 142 A survey of recent iOS kernel exploits](../../posts/2020/142-2020-06-a-survey-of-recent-ios-kernel-exploits.md "A survey of recent iOS kernel exploits")
+
+## Read next (later posts that cite this one)
+
+- [🔴 151 The core of Apple is PPL: Breaking the XNU kernel's kernel](../../posts/2020/151-2020-07-the-core-of-apple-is-ppl-breaking-xnu.md "The core of Apple is PPL: Breaking the XNU kernel's kernel")
+- [🟢 163 Oops, I missed it again!](../../posts/2020/163-2020-11-oops-i-missed-it-again.md "Oops, I missed it again!")
+
+<details><summary>Sections of the original post</summary>
 
 - I - The Fellowship of the Wiring
 - A struct of power
@@ -45,14 +72,14 @@ Técnica de exploração do kernel iOS que contorna as mitigações recentes: co
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
 - [IOS kernel exploitation archaeology](https://census-labs.com/media/iOS-kernel-exploitation-archaeology.pdf)
 - [Pointer Authentication Codes](https://www.qualcomm.com/media/documents/files/whitepaper-pointer-authentication-on-armv8-3.pdf)
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [D1T2 Mark Dowd & Tarjei Mandt iOS6 Security](https://conference.hitb.org/hitbsecconf2012kul/materials/D1T2%20-%20Mark%20Dowd%20&%20Tarjei%20Mandt%20-%20iOS6%20Security.pdf)
 - [Tales from iOS 6 Exploitation](https://conference.hitb.org/hitbsecconf2013kul/materials/D2T2%20-%20Stefan%20Esser%20-%20Tales%20from%20iOS%206%20Exploitation%20and%20iOS%207%20Security%20Changes.pdf)
@@ -61,18 +88,9 @@ Técnica de exploração do kernel iOS que contorna as mitigações recentes: co
 - [D2 Stefan Esser iOS 10 Kernel Heap Revisited](http://gsec.hitb.org/materials/sg2016/D2%20-%20Stefan%20Esser%20-%20iOS%2010%20Kernel%20Heap%20Revisited.pdf)
 - [Us 19 Krstic Behind The Scenes Of IOS And Mas Security](https://i.blackhat.com/USA-19/Thursday/us-19-Krstic-Behind-The-Scenes-Of-IOS-And-Mas-Security.pdf)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [From USR to SVC: Dissecting the 'evasi0n' Kernel Exploit](http://blog.azimuthsecurity.com/2013/02/from-usr-to-svc-dissecting-evasi0n.html)
 
-
-## Posts do Project Zero citados neste post
-
-- [093 — Deja-XNU](../2018/093-2018-10-deja-xnu.md)
-- [105 — Examining Pointer Authentication on the iPhone XS](../2019/105-2019-02-examining-pointer-authentication-on.md)
-- [109 — Splitting atoms in XNU](../2019/109-2019-04-splitting-atoms-in-xnu.md)
-- [126 — KTRW: The journey to build a debuggable iPhone](../2019/126-2019-10-ktrw-journey-to-build-debuggable-iphone.md)
-- [142 — A survey of recent iOS kernel exploits](142-2020-06-a-survey-of-recent-ios-kernel-exploits.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2020/149-2020-07-root-cause-analyses-for-0-day-in-wild.md) · [Next post →](../../posts/2020/151-2020-07-the-core-of-apple-is-ppl-breaking-xnu.md)

@@ -1,29 +1,34 @@
-# From inter to intra: gaining reliability
+# 026 · From inter to intra: gaining reliability
 
-> **From inter to intra: ganhando confiabilidade (parte 2/4)**
+🇧🇷 [Leia em português](026-2015-07-from-inter-to-intra-gaining-reliability.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 026 |
-| Data | 2015-07-10 |
-| Autor | Chris Evans |
-| Tamanho | ~850 palavras (~4 min de leitura) |
-| Tags | `teoria`, `exploit reliability`, `Flash` |
-| Link | https://projectzero.google/2015/07/from-inter-to-intra-gaining-reliability_10.html |
+| **Date** | 2015-07-10 |
+| **Author** | Chris Evans |
+| **Reading time** | ~4 min (850 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Components** | [Plugins (Flash, Reader)](../../TOPICS.md#components-plugin) |
+| **Bug classes** | [Out-of-bounds access](../../TOPICS.md#bug_classes-out-of-bounds) |
+| **Techniques** | [Exploit reliability](../../TOPICS.md#techniques-exploit-reliability) |
+| **Keywords** | `flash`, `shaders`, `intra-chunk` |
+| **Original post** | https://projectzero.google/2015/07/from-inter-to-intra-gaining-reliability_10.html |
 
-## Resumo
+## Summary
 
-Continuação: reexamina a primitiva do bug 324 do Flash e mostra como transformar a corrupção inter-chunk em intra-chunk, obtendo um exploit determinístico.
+Follow-up: re-examines the Flash bug 324 primitive and shows how to turn an inter-chunk corruption into an intra-chunk one, producing a deterministic exploit.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Corrupção intra-objeto vs. inter-objeto
-- [ ] Eliminando dependência do layout do heap
-- [ ] Shaders do Flash como superfície
+- [ ] Intra-object vs. inter-object corruption
+- [ ] Removing dependence on heap layout
+- [ ] Flash shaders as an attack surface
 
-## Posts do Project Zero citados neste post
+## Read first
 
-- [024 — What is a "good" memory corruption vulnerability?](024-2015-06-what-is-good-memory-corruption.md)
+- [🟡 024 What is a "good" memory corruption vulnerability?](../../posts/2015/024-2015-06-what-is-good-memory-corruption.md "What is a 'good' memory corruption vulnerability?")
 
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2015/025-2015-07-when-int-is-new-short.md) · [Next post →](../../posts/2015/027-2015-07-significant-flash-exploit-mitigations.md)

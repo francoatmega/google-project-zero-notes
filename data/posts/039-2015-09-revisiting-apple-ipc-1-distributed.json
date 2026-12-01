@@ -1,0 +1,68 @@
+{
+  "id": 39,
+  "file": "039-2015-09-revisiting-apple-ipc-1-distributed",
+  "title": "Revisiting Apple IPC: (1) Distributed Objects",
+  "title_pt": "Revisitando Apple IPC (1): Distributed Objects",
+  "date": "2015-09-28",
+  "author": "Ian Beer",
+  "words": 2094,
+  "url": "https://projectzero.google/2015/09/revisiting-apple-ipc-1-distributed_28.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "macos"
+  ],
+  "components": [
+    "ipc",
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "sandbox-escape",
+    "privesc"
+  ],
+  "keywords": [
+    "distributed-objects",
+    "objective-c",
+    "xpc",
+    "mig"
+  ],
+  "cves": [
+    "CVE-2015-5754",
+    "CVE-2015-5784"
+  ],
+  "summary": {
+    "en": "Ian Beer revisits OS X/iOS IPC mechanisms, starting with Distributed Objects (Objective-C), showing how remote objects can be abused for code execution in privileged processes.",
+    "pt": "Ian Beer revisita mecanismos de IPC do OS X/iOS, começando por Distributed Objects (Objective-C), mostrando como objetos remotos podem ser abusados para execução de código em processos privilegiados."
+  },
+  "topics": {
+    "en": [
+      "Apple IPC mechanisms (XPC, MIG, Mach, DO)",
+      "Distributed Objects and Objective-C proxies",
+      "Unsafe deserialisation / remote calls"
+    ],
+    "pt": [
+      "Mecanismos de IPC da Apple (XPC, MIG, Mach, DO)",
+      "Distributed Objects e proxies Objective-C",
+      "Desserialização / chamadas remotas inseguras"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "IanBeer JSS Slides",
+      "url": "http://thecyberwire.com/events/docs/IanBeer_JSS_Slides.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Jailbreak security summit 2015 ian beer",
+      "url": "http://www.thecyberwire.com/events/jailbreak-security-summit-2015-ian-beer.html"
+    }
+  ],
+  "cites": [
+    32
+  ]
+}

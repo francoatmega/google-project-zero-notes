@@ -1,0 +1,78 @@
+{
+  "id": 247,
+  "file": "247-2026-01-pixel-0-click-part-3",
+  "title": "A 0-click exploit chain for the Pixel 9 Part 3: Where do we go from here?",
+  "title_pt": "Cadeia 0-click no Pixel 9, parte 3: e agora?",
+  "date": "2026-01-14",
+  "author": "Natalie Silvanovich",
+  "words": 2523,
+  "url": "https://projectzero.google/2026/01/pixel-0-click-part-3.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "media",
+    "kernel"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "patch-gap"
+  ],
+  "keywords": [
+    "pixel-9",
+    "ecosystem",
+    "patch-propagation"
+  ],
+  "cves": [
+    "CVE-2025-36934",
+    "CVE-2025-54957"
+  ],
+  "summary": {
+    "en": "Ecosystem problems: audio attack surface, discovery time, ease of exploitation and patch propagation; recommendations.",
+    "pt": "Problemas no ecossistema: superfície de áudio, tempo de descoberta, facilidade de exploração e propagação de patches; recomendações."
+  },
+  "topics": {
+    "en": [
+      "Patch propagation",
+      "Recommendations for Android"
+    ],
+    "pt": [
+      "Patch propagation",
+      "Recomendações para Android"
+    ]
+  },
+  "sections": [
+    "Audio Attack Surface",
+    "Bug Discovery Time Frames",
+    "Ease of Exploitability",
+    "Patch Timeframe",
+    "Patch Propagation",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Dolby security advisory CVE 2025 54957 Oct 14 25",
+      "url": "https://professional.dolby.com/siteassets/pdfs/dolby-security-advisory-CVE-2025-54957-Oct-14-25.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Vulnerability disclosure policy",
+      "url": "https://googleprojectzero.blogspot.com/p/vulnerability-disclosure-policy.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Queue hardening enhancements",
+      "url": "https://android-developers.googleblog.com/2019/05/queue-hardening-enhancements.html"
+    }
+  ],
+  "cites": [
+    215,
+    217,
+    220,
+    228,
+    240
+  ]
+}

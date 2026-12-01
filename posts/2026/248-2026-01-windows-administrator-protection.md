@@ -1,27 +1,41 @@
-# Bypassing Windows Administrator Protection
+# 248 · Bypassing Windows Administrator Protection
 
-> **Bypass do Windows Administrator Protection**
+🇧🇷 [Leia em português](248-2026-01-windows-administrator-protection.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 248 |
-| Data | 2026-01-26 |
-| Autor | James Forshaw |
-| Tamanho | ~4560 palavras (~20 min de leitura) |
-| Tags | `Windows`, `UAC`, `Administrator Protection` |
-| Link | https://projectzero.google/2026/26/windows-administrator-protection.html |
+| **Date** | 2026-01-26 |
+| **Author** | James Forshaw |
+| **Reading time** | ~20 min (4560 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [OS services & daemons](../../TOPICS.md#components-os-services), [Kernel](../../TOPICS.md#components-kernel) |
+| **Bug classes** | [Logic bug](../../TOPICS.md#bug_classes-logic-bug) |
+| **Techniques** | [Privilege escalation](../../TOPICS.md#techniques-privesc), [Mitigation bypass](../../TOPICS.md#techniques-mitigation-bypass) |
+| **Keywords** | `administrator-protection`, `uac`, `logon-sessions`, `dos-devices` |
+| **Series** | [Windows Administrator Protection](../../README.md#series-administrator-protection) — part 1 of 3 · [next part](../../posts/2026/250-2026-02-windows-administrator-protection.md) → |
+| **Original post** | https://projectzero.google/2026/26/windows-administrator-protection.html |
 
-## Resumo
+## Summary
 
-Visão do novo Administrator Protection do Windows 11 25H2 e um bypass via logon sessions e criação de diretório de objetos DOS device.
+An overview of Windows 11 25H2's new Administrator Protection and a bypass via logon sessions and creating a DOS device object directory.
 
-## Tópicos para estudar
+## Study checklist
 
 - [ ] Administrator Protection vs. UAC
 - [ ] Logon sessions
 - [ ] DOS device object directory
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [sandbox-attacksurface-analysis-tools / NtObjectManager (Project Zero)](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools) — PowerShell module and tools to inspect tokens, objects, RPC/COM servers and what a sandboxed process can reach. <sub>tool · intermediate</sub>
+- [Connor McGarr's blog](https://connormcgarr.github.io/) — Deep posts on modern Windows kernel and browser exploitation (CFG, CET, HVCI, kCFG, VBS). <sub>reading · advanced</sub>
+- [HackSys Extreme Vulnerable Driver (HEVD)](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver) — Intentionally vulnerable Windows driver with stack/pool overflows, UAF, type confusion, double fetch and more. <sub>lab · intermediate</sub>
+
+<details><summary>Sections of the original post</summary>
 
 - The Problem Administration Protection is Trying to Solve
 - Researching Administrator Protection
@@ -32,13 +46,13 @@ Visão do novo Administrator Protection do Windows 11 25H2 e um bypass via logon
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [here’s a video (YouTube)](https://www.youtube.com/watch?v=H03b0UaogVs)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Administrator Protection](https://blogs.windows.com/windowsdeveloper/2025/05/19/enhance-your-application-security-with-administrator-protection/)
 - [Exploiting environment variables in](https://www.tiraniddo.dev/2017/05/exploiting-environment-variables-in.html)
@@ -47,6 +61,5 @@ Visão do novo Administrator Protection do Windows 11 25H2 e um bypass via logon
 - [Bypassing uac in most complex way](https://www.tiraniddo.dev/2022/03/bypassing-uac-in-most-complex-way.html)
 - [Sudo on windows quick rundown](https://www.tiraniddo.dev/2024/02/sudo-on-windows-quick-rundown.html)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2026/247-2026-01-pixel-0-click-part-3.md) · [Next post →](../../posts/2026/249-2026-01-sound-barrier-2.md)

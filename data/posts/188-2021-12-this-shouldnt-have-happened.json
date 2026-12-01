@@ -1,0 +1,79 @@
+{
+  "id": 188,
+  "file": "188-2021-12-this-shouldnt-have-happened",
+  "title": "This shouldn't have happened: A vulnerability postmortem",
+  "title_pt": "This shouldn't have happened: postmortem de vulnerabilidade (NSS)",
+  "date": "2021-12-01",
+  "author": "Tavis Ormandy",
+  "words": 1916,
+  "url": "https://projectzero.google/2021/12/this-shouldnt-have-happened.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "toolchain"
+  ],
+  "bug_classes": [
+    "heap-overflow"
+  ],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "nss",
+    "signature-verification",
+    "postmortem"
+  ],
+  "cves": [
+    "CVE-2021-43527"
+  ],
+  "summary": {
+    "en": "Tavis finds a trivial overflow in NSS signature verification and analyses why fuzzing and review missed it: arbitrary limits and missing end-to-end tests.",
+    "pt": "Tavis encontra overflow trivial em verificação de assinatura no NSS e analisa por que fuzzing e revisão não o encontraram: limites arbitrários, falta de testes end-to-end."
+  },
+  "topics": {
+    "en": [
+      "Fuzzing gaps",
+      "Arbitrary size limits",
+      "Engineering lessons"
+    ],
+    "pt": [
+      "Lacunas de fuzzing",
+      "Limites arbitrários de tamanho",
+      "Lições de engenharia"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Analysis",
+    "How did I find the bug?",
+    "Stack Coverage",
+    "Object Isolation",
+    "Do these approaches work?",
+    "Lessons Learned",
+    "What went wrong",
+    "Issue #1 Missing end-to-end testing.",
+    "Issue #2 Arbitrary size limits.",
+    "Issue #3 Misleading metrics.",
+    "What Worked",
+    "Recommendations",
+    "Short Term",
+    "Solution",
+    "Credits"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Memory safety",
+      "url": "https://research.mozilla.org/rust/"
+    },
+    {
+      "kind": "blog",
+      "label": "Nss fuzzing corpus",
+      "url": "https://github.com/mozilla/nss-fuzzing-corpus"
+    }
+  ],
+  "cites": []
+}

@@ -1,0 +1,72 @@
+{
+  "id": 20,
+  "file": "020-2015-05-in-console-able",
+  "title": "In-Console-Able",
+  "title_pt": "In-Console-Able - escapando de job objects no Windows",
+  "date": "2015-05-04",
+  "author": "James Forshaw",
+  "words": 2689,
+  "url": "https://projectzero.google/2015/05/in-console-able.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "sandbox",
+    "kernel"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "sandbox-escape"
+  ],
+  "keywords": [
+    "job-objects",
+    "console-driver",
+    "conhost",
+    "chrome"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "An unpatched Windows 8.1 bug in the console driver allows escaping restrictive job objects, useful for Chrome sandbox escape chains; includes how to test the exploit inside a renderer.",
+    "pt": "Bug não corrigido no Windows 8.1 no driver de console que permite escapar de job objects restritivos, útil para cadeias de sandbox escape no Chrome; inclui como testar o exploit dentro de um renderer."
+  },
+  "topics": {
+    "en": [
+      "Job objects and process creation restrictions",
+      "The console driver (conhost) and its surface",
+      "Testing code inside the Chrome renderer",
+      "Fragility of user-mode sandboxes on Windows"
+    ],
+    "pt": [
+      "Job objects e restrições de criação de processos",
+      "Driver de console (conhost) e sua superfície",
+      "Testar código dentro do renderer do Chrome",
+      "Fragilidade de sandboxes user-mode no Windows"
+    ]
+  },
+  "sections": [
+    "Windows Job Objects",
+    "Console Driver Vulnerability",
+    "Exploiting the Issue in a Chrome Renderer",
+    "Custom Test Code in a Renderer",
+    "Testing the Exploit",
+    "Capturing New Process",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Windows Sandbox Paradox (SC2015).mp4",
+      "url": "https://ia601501.us.archive.org/15/items/shmoocon-2015-videos-playlist/Windows%20Sandbox%20Paradox%20%5BSC2015%5D.mp4"
+    },
+    {
+      "kind": "talk",
+      "label": "The windows sandbox paradox",
+      "url": "http://nullcon.net/website/archives/ppt/goa-15/the-windows-sandbox-paradox.pdf"
+    }
+  ],
+  "cites": []
+}

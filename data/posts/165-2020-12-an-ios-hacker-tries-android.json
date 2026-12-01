@@ -1,0 +1,91 @@
+{
+  "id": 165,
+  "file": "165-2020-12-an-ios-hacker-tries-android",
+  "title": "An iOS hacker tries Android",
+  "title_pt": "Um hacker de iOS tenta Android",
+  "date": "2020-12-21",
+  "author": "Brandon Azad",
+  "words": 13117,
+  "url": "https://projectzero.google/2020/12/an-ios-hacker-tries-android.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "heap-overflow",
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "heap-grooming",
+    "kaslr-bypass",
+    "mitigation-bypass",
+    "privesc"
+  ],
+  "keywords": [
+    "samsung",
+    "npu",
+    "pan",
+    "cfi",
+    "ios-vs-android"
+  ],
+  "cves": [
+    "CVE-2017-2370",
+    "CVE-2020-28343",
+    "CVE-2020-3837"
+  ],
+  "summary": {
+    "en": "Brandon Azad exploits bugs in Samsung's NPU driver (a heap overflow and an out-of-bounds addition), comparing Android and iOS exploitation techniques: heap shaping, stack manipulation and mitigation bypass.",
+    "pt": "Brandon Azad explora bugs no driver NPU da Samsung (heap overflow e out-of-bounds addition) comparando técnicas de exploração Android vs. iOS: heap shaping, manipulação de stack e bypass de mitigações."
+  },
+  "topics": {
+    "en": [
+      "Samsung NPU driver",
+      "iOS vs. Android exploitation differences",
+      "Heap shaping in the Linux/Android kernel",
+      "Bypassing KASLR, PAN, CFI"
+    ],
+    "pt": [
+      "Driver NPU Samsung",
+      "Diferenças de exploração iOS x Android",
+      "Heap shaping no kernel Linux/Android",
+      "Bypass de KASLR, PAN, CFI"
+    ]
+  },
+  "sections": [
+    "The initial vulnerability report",
+    "🤖 📱 🧠 👓 🐛🐛",
+    "The heap overflow",
+    "The out-of-bounds addition",
+    "\"Hey Siri, how do I exploit Android?\"",
+    "Thought experiment: an iOS heap overflow",
+    "Thought experiment: an iOS out-of-bounds addition",
+    "Choosing a path",
+    "Heap shaping",
+    "Stack manipulation",
+    "The write path",
+    "Blocking problems",
+    "Revisiting the read",
+    "Revisiting the write",
+    "Total meltdown",
+    "Revisiting the write (again)",
+    "Sizing the overflow",
+    "Controlling the contents",
+    "The ultimate ROP",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "IPC Voucher UaF Remote Jailbreak Stage 2 (EN)",
+      "url": "http://blogs.360.cn/post/IPC%20Voucher%20UaF%20Remote%20Jailbreak%20Stage%202%20(EN).html"
+    }
+  ],
+  "cites": [
+    69,
+    142
+  ]
+}

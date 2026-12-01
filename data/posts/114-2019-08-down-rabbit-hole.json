@@ -1,0 +1,75 @@
+{
+  "id": 114,
+  "file": "114-2019-08-down-rabbit-hole",
+  "title": "Down the Rabbit-Hole...",
+  "title_pt": "Down the Rabbit-Hole (CTF / ALPC do Windows)",
+  "date": "2019-08-13",
+  "author": "Tavis Ormandy",
+  "words": 4685,
+  "url": "https://projectzero.google/2019/08/down-rabbit-hole.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "ipc",
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "privesc",
+    "reverse-engineering",
+    "sandbox-escape"
+  ],
+  "keywords": [
+    "ctf",
+    "msctf",
+    "text-services-framework",
+    "alpc",
+    "ctftool"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Tavis investigates the Windows CTF protocol (Text Services Framework) and finds it is an unauthenticated protocol that lets any process attack others, including privileged sessions; releases ctftool.",
+    "pt": "Tavis investiga o protocolo CTF (Text Services Framework) do Windows e descobre que é um protocolo sem autenticação que permite a qualquer processo atacar outros, incluindo sessões privilegiadas; lança ctftool."
+  },
+  "topics": {
+    "en": [
+      "Text Services Framework / MSCTF",
+      "ALPC and window messages",
+      "No authentication between sessions",
+      "The ctftool tool"
+    ],
+    "pt": [
+      "Text Services Framework / MSCTF",
+      "ALPC e mensagens de janela",
+      "Ausência de autenticação entre sessões",
+      "Ferramenta ctftool"
+    ]
+  },
+  "sections": [
+    "It all seemed so clear..",
+    "Uh, string messages?"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Vídeo no YouTube",
+      "url": "https://www.youtube.com/watch?v=r3vrzzDpmhc"
+    },
+    {
+      "kind": "talk",
+      "label": "Vídeo no YouTube",
+      "url": "https://www.youtube.com/watch?v=quenNNqoDBs"
+    },
+    {
+      "kind": "blog",
+      "label": "blogger.com/u/1/null",
+      "url": "https://www.blogger.com/u/1/null"
+    }
+  ],
+  "cites": []
+}

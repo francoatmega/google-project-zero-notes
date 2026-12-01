@@ -1,0 +1,66 @@
+{
+  "id": 85,
+  "file": "085-2018-07-drawing-outside-box-precision-issues-in",
+  "title": "Drawing Outside the Box: Precision Issues in Graphic Libraries",
+  "title_pt": "Drawing Outside the Box: precisão em bibliotecas gráficas",
+  "date": "2018-07-26",
+  "author": "Mark Brand and Ivan Fratric",
+  "words": 5160,
+  "url": "https://projectzero.google/2018/07/drawing-outside-box-precision-issues-in.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "browser",
+    "gpu"
+  ],
+  "bug_classes": [
+    "out-of-bounds",
+    "integer-overflow"
+  ],
+  "techniques": [
+    "code-review",
+    "fuzzing"
+  ],
+  "keywords": [
+    "skia",
+    "swiftshader",
+    "floating-point",
+    "rasterisation",
+    "bug-class"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "A rare bug class: limited-precision (float) arithmetic invalidating security assumptions in SwiftShader and Skia, leading to out-of-bounds writes.",
+    "pt": "Classe rara de bugs: aritmética de precisão limitada (float) invalidando suposições de segurança em SwiftShader e Skia, levando a escrita fora dos limites."
+  },
+  "topics": {
+    "en": [
+      "Floating-point precision errors",
+      "Rasterisation and clipping",
+      "SwiftShader and Skia in Chrome"
+    ],
+    "pt": [
+      "Erros de precisão de ponto flutuante",
+      "Rasterização e clipping",
+      "SwiftShader e Skia no Chrome"
+    ]
+  },
+  "sections": [
+    "SwiftShader",
+    "Skia",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Universal rendering with swiftshader",
+      "url": "https://blog.chromium.org/2016/06/universal-rendering-with-swiftshader.html"
+    }
+  ],
+  "cites": [
+    75
+  ]
+}

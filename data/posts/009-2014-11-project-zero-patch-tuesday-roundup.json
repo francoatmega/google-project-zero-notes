@@ -1,0 +1,50 @@
+{
+  "id": 9,
+  "file": "009-2014-11-project-zero-patch-tuesday-roundup",
+  "title": "Project Zero Patch Tuesday roundup, November 2014",
+  "title_pt": "Patch Tuesday roundup - nov/2014",
+  "date": "2014-11-19",
+  "author": "Chris Evans",
+  "words": 749,
+  "url": "https://projectzero.google/2014/11/project-zero-patch-tuesday-roundup.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "sandbox",
+    "browser",
+    "kernel"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "patch-analysis",
+    "sandbox-escape"
+  ],
+  "keywords": [
+    "internet-explorer",
+    "epm",
+    "patch-tuesday"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Overview of Project Zero bugs fixed in the November 2014 Patch Tuesday: Internet Explorer sandbox escapes (Forshaw), kernel bugs and more, with commentary on the vulnerability classes.",
+    "pt": "Visão geral dos bugs do Project Zero corrigidos no Patch Tuesday de novembro de 2014: sandbox escapes do Internet Explorer (Forshaw), bugs de kernel e outros, com comentários sobre as classes de vulnerabilidade."
+  },
+  "topics": {
+    "en": [
+      "IE Enhanced Protected Mode sandbox escapes",
+      "Windows EoP bug classes",
+      "Reading advisories and linking them to technical reports"
+    ],
+    "pt": [
+      "Sandbox escapes do IE Enhanced Protected Mode",
+      "Classes de bugs de EoP no Windows",
+      "Como ler advisories e conectar com reports técnicos"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": 191,
+  "file": "191-2022-02-a-walk-through-project-zero-metrics",
+  "title": "A walk through Project Zero metrics",
+  "title_pt": "Métricas do Project Zero",
+  "date": "2022-02-10",
+  "author": "Ryan Schoen",
+  "words": 2557,
+  "url": "https://projectzero.google/2022/02/a-walk-through-project-zero-metrics.html",
+  "kind": "policy",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "disclosure",
+    "metrics",
+    "fix-time"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Data for 2019 to 2021: deadline adherence, fix time by vendor, phones and browsers.",
+    "pt": "Dados 2019–2021: cumprimento de prazos, tempo de correção por vendor, celulares e browsers."
+  },
+  "topics": {
+    "en": [
+      "Average fix time",
+      "Vendor comparisons"
+    ],
+    "pt": [
+      "Tempo médio de fix",
+      "Comparações entre vendors"
+    ]
+  },
+  "sections": [
+    "tl;dr",
+    "Overview",
+    "The data!",
+    "Deadline adherence",
+    "Deadline adherence and fix time 2019-2021, by bug report volume",
+    "Bug fix time 2019-2021, by bug report volume",
+    "Mobile phones",
+    "Browsers",
+    "Analysis, hopes, and dreams",
+    "Moving forward"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "4-week release cycle",
+      "url": "https://blog.chromium.org/2021/03/speeding-up-release-cycle.html"
+    }
+  ],
+  "cites": []
+}

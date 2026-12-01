@@ -1,0 +1,61 @@
+{
+  "id": 83,
+  "file": "083-2018-05-bypassing-mitigations-by-attacking-jit",
+  "title": "Bypassing Mitigations by Attacking JIT Server in Microsoft Edge",
+  "title_pt": "Bypass de mitigações atacando o JIT Server no Edge",
+  "date": "2018-05-10",
+  "author": "Ivan Fratric",
+  "words": 244,
+  "url": "https://projectzero.google/2018/05/bypassing-mitigations-by-attacking-jit.html",
+  "kind": "mitigation",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "browser",
+    "js-engine"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "edge",
+    "acg",
+    "out-of-process-jit"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "With ACG, Edge moved the JIT to another process; Ivan Fratric shows how to attack that JIT server to bypass the mitigation (short post + whitepaper).",
+    "pt": "Com o ACG o Edge moveu o JIT para outro processo; Ivan Fratric mostra como atacar esse servidor JIT para burlar a mitigação (post curto + whitepaper)."
+  },
+  "topics": {
+    "en": [
+      "Arbitrary Code Guard (ACG)",
+      "Out-of-process JIT",
+      "Mitigation bypass"
+    ],
+    "pt": [
+      "Arbitrary Code Guard (ACG)",
+      "Out-of-process JIT",
+      "Bypass de mitigações"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "JIT Server whitepaper",
+      "url": "https://github.com/google/p0tools/blob/master/JITServer/JIT-Server-whitepaper.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Arbitrary Code Guard (ACG)",
+      "url": "https://blogs.windows.com/msedgedev/2017/02/23/mitigating-arbitrary-native-code-execution/"
+    }
+  ],
+  "cites": []
+}

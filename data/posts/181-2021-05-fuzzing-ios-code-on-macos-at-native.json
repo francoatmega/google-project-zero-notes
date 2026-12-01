@@ -1,0 +1,61 @@
+{
+  "id": 181,
+  "file": "181-2021-05-fuzzing-ios-code-on-macos-at-native",
+  "title": "Fuzzing iOS code on macOS at native speed",
+  "title_pt": "Fuzzing de código iOS no macOS em velocidade nativa",
+  "date": "2021-05-20",
+  "author": "Samuel Groß",
+  "words": 2693,
+  "url": "https://projectzero.google/2021/05/fuzzing-ios-code-on-macos-at-native.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "ios",
+    "macos"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "m1",
+    "apple-silicon",
+    "interposition",
+    "no-jailbreak"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "On M1 Macs, iOS binaries can run natively; the post shows how to load and fuzz iOS libraries on macOS (runner/interpose).",
+    "pt": "Em Macs M1, binários iOS podem rodar nativamente; o post mostra como carregar e fuzzar bibliotecas iOS no macOS (runner/interpose)."
+  },
+  "topics": {
+    "en": [
+      "Running iOS code on ARM macOS",
+      "Function interposition",
+      "Fuzzing without a jailbreak"
+    ],
+    "pt": [
+      "Rodar código iOS no macOS ARM",
+      "Interposição de funções",
+      "Fuzzing sem jailbreak"
+    ]
+  },
+  "sections": [
+    "The Goal",
+    "The Kernel",
+    "Userspace",
+    "Fuzzing",
+    "Conclusion",
+    "Attachment 1: runner.c",
+    "Attachment 2: interpose.c"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Mac app store sandbox escape",
+      "url": "https://saagarjha.com/blog/2020/05/20/mac-app-store-sandbox-escape/"
+    }
+  ],
+  "cites": []
+}

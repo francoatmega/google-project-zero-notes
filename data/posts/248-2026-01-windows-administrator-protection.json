@@ -1,0 +1,95 @@
+{
+  "id": 248,
+  "file": "248-2026-01-windows-administrator-protection",
+  "title": "Bypassing Windows Administrator Protection",
+  "title_pt": "Bypass do Windows Administrator Protection",
+  "date": "2026-01-26",
+  "author": "James Forshaw",
+  "words": 4560,
+  "url": "https://projectzero.google/2026/26/windows-administrator-protection.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "os-services",
+    "kernel"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "privesc",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "administrator-protection",
+    "uac",
+    "logon-sessions",
+    "dos-devices"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "An overview of Windows 11 25H2's new Administrator Protection and a bypass via logon sessions and creating a DOS device object directory.",
+    "pt": "Visão do novo Administrator Protection do Windows 11 25H2 e um bypass via logon sessions e criação de diretório de objetos DOS device."
+  },
+  "topics": {
+    "en": [
+      "Administrator Protection vs. UAC",
+      "Logon sessions",
+      "DOS device object directory"
+    ],
+    "pt": [
+      "Administrator Protection vs. UAC",
+      "Logon sessions",
+      "DOS device object directory"
+    ]
+  },
+  "sections": [
+    "The Problem Administration Protection is Trying to Solve",
+    "Researching Administrator Protection",
+    "Logon Sessions",
+    "Creating a DOS Device Object Directory",
+    "Bypassing Administrator Protection",
+    "Final Thoughts"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "here’s a video (YouTube)",
+      "url": "https://www.youtube.com/watch?v=H03b0UaogVs"
+    },
+    {
+      "kind": "blog",
+      "label": "Administrator Protection",
+      "url": "https://blogs.windows.com/windowsdeveloper/2025/05/19/enhance-your-application-security-with-administrator-protection/"
+    },
+    {
+      "kind": "blog",
+      "label": "Exploiting environment variables in",
+      "url": "https://www.tiraniddo.dev/2017/05/exploiting-environment-variables-in.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Reading your way around uac part 1",
+      "url": "https://www.tiraniddo.dev/2017/05/reading-your-way-around-uac-part-1.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Administrator protection on windows 11",
+      "url": "https://techcommunity.microsoft.com/blog/windows-itpro-blog/administrator-protection-on-windows-11/4303482"
+    },
+    {
+      "kind": "blog",
+      "label": "Bypassing uac in most complex way",
+      "url": "https://www.tiraniddo.dev/2022/03/bypassing-uac-in-most-complex-way.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Sudo on windows quick rundown",
+      "url": "https://www.tiraniddo.dev/2024/02/sudo-on-windows-quick-rundown.html"
+    }
+  ],
+  "cites": []
+}

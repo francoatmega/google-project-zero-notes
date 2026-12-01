@@ -1,0 +1,76 @@
+{
+  "id": 202,
+  "file": "202-2022-10-rc4-is-still-considered-harmful",
+  "title": "RC4 Is Still Considered Harmful",
+  "title_pt": "RC4 ainda é considerado nocivo",
+  "date": "2022-10-27",
+  "author": "James Forshaw",
+  "words": 3993,
+  "url": "https://projectzero.google/2022/10/rc4-is-still-considered-harmful.html",
+  "kind": "research",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "network",
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "auth-bypass"
+  ],
+  "keywords": [
+    "kerberos",
+    "rc4",
+    "rc4-hmac",
+    "crypto"
+  ],
+  "cves": [
+    "CVE-2022-33647",
+    "CVE-2022-33679"
+  ],
+  "summary": {
+    "en": "Bugs in Windows' RC4 Kerberos implementation allow authenticating as another user, with and without interception.",
+    "pt": "Bugs na implementação Kerberos do Windows com RC4 permitem autenticar como outro usuário, com e sem interceptação."
+  },
+  "topics": {
+    "en": [
+      "Kerberos encryption types",
+      "RC4-HMAC weaknesses",
+      "On-the-wire attacks"
+    ],
+    "pt": [
+      "Kerberos encryption types",
+      "Fraquezas do RC4-HMAC",
+      "Ataques on-wire"
+    ]
+  },
+  "sections": [
+    "Background",
+    "Windows Kerberos Encryption Implementation",
+    "Exploitation on the Wire (CVE-2022-33647)",
+    "Exploitation without Interception (CVE-2022-33679)",
+    "The Fixes"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "A bit about kerberos",
+      "url": "https://syfuhs.net/a-bit-about-kerberos"
+    },
+    {
+      "kind": "blog",
+      "label": "Lessons in disabling rc4 in active directory",
+      "url": "https://syfuhs.net/lessons-in-disabling-rc4-in-active-directory"
+    },
+    {
+      "kind": "blog",
+      "label": "Kerberos Armoring (FAST)",
+      "url": "https://syfuhs.net/kerberos-fast-armoring"
+    }
+  ],
+  "cites": []
+}

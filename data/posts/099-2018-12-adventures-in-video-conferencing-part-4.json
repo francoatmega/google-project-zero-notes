@@ -1,0 +1,46 @@
+{
+  "id": 99,
+  "file": "099-2018-12-adventures-in-video-conferencing-part-4",
+  "title": "Adventures in Video Conferencing Part 4: What Didn't Work Out with WhatsApp",
+  "title_pt": "Videoconferência Parte 4: o que não deu certo no WhatsApp",
+  "date": "2018-12-12",
+  "author": "Natalie Silvanovich",
+  "words": 2307,
+  "url": "https://projectzero.google/2018/12/adventures-in-video-conferencing-part-4.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "components": [
+    "messaging"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "whatsapp",
+    "signalling",
+    "negative-results"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Account of unsuccessful research into WhatsApp signalling, shared to save other researchers time.",
+    "pt": "Relato de pesquisa sem sucesso na sinalização do WhatsApp, compartilhado para poupar tempo de outros pesquisadores."
+  },
+  "topics": {
+    "en": [
+      "Signalling analysis",
+      "The value of publishing negative results"
+    ],
+    "pt": [
+      "Análise de signalling",
+      "Valor de publicar resultados negativos"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": []
+}

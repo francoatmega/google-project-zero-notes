@@ -1,0 +1,76 @@
+{
+  "id": 251,
+  "file": "251-2026-02-gphfh-deep-dive",
+  "title": "A Deep Dive into the GetProcessHandleFromHwnd API",
+  "title_pt": "Mergulho na API GetProcessHandleFromHwnd",
+  "date": "2026-02-26",
+  "author": "James Forshaw",
+  "words": 3103,
+  "url": "https://projectzero.google/2026/02/gphfh-deep-dive.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "os-services",
+    "kernel"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "privesc",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "getprocesshandlefromhwnd",
+    "ui-access",
+    "protected-processes"
+  ],
+  "cves": [
+    "CVE-2023-41772"
+  ],
+  "summary": {
+    "en": "History of the GetProcessHandleFromHwnd API (several versions) and how to abuse it to hijack a TCB protected process.",
+    "pt": "Histórico da API GetProcessHandleFromHwnd (várias versões) e como abusá-la para sequestrar processo protegido TCB."
+  },
+  "topics": {
+    "en": [
+      "Window messages and process handles",
+      "UI Access",
+      "Protected Processes"
+    ],
+    "pt": [
+      "Window messages e handles de processo",
+      "UI Access",
+      "Protected Processes"
+    ]
+  },
+  "sections": [
+    "The First Version",
+    "The Second Version",
+    "The Third Version",
+    "The Latest Version",
+    "Hijacking a TCB level Protected Process",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "QuickAssist UAC Bypass",
+      "url": "https://github.com/R41N3RZUF477/QuickAssist_UAC_Bypass"
+    },
+    {
+      "kind": "blog",
+      "label": "Accessing access tokens for uiaccess",
+      "url": "https://www.tiraniddo.dev/2019/02/accessing-access-tokens-for-uiaccess.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Blog post",
+      "url": "https://googleprojectzero.blogspot.com/2018/11/"
+    }
+  ],
+  "cites": []
+}

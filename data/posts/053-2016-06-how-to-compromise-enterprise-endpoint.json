@@ -1,0 +1,74 @@
+{
+  "id": 53,
+  "file": "053-2016-06-how-to-compromise-enterprise-endpoint",
+  "title": "How to Compromise the Enterprise Endpoint",
+  "title_pt": "Como comprometer o endpoint corporativo (Symantec)",
+  "date": "2016-06-28",
+  "author": "Tavis Ormandy",
+  "words": 1622,
+  "url": "https://projectzero.google/2016/06/how-to-compromise-enterprise-endpoint.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "antivirus",
+    "kernel"
+  ],
+  "bug_classes": [
+    "stack-overflow",
+    "heap-overflow"
+  ],
+  "techniques": [
+    "code-review"
+  ],
+  "keywords": [
+    "symantec",
+    "norton",
+    "unpackers",
+    "wormable",
+    "powerpoint"
+  ],
+  "cves": [
+    "CVE-2016-2208"
+  ],
+  "summary": {
+    "en": "Tavis publishes several \"wormable\" RCEs in the Symantec/Norton engine, including an unpacker running in the kernel and a stack overflow in PowerPoint parsing, exploitable just by sending a file.",
+    "pt": "Tavis publica várias RCEs \"wormable\" no motor da Symantec/Norton, incluindo unpacker rodando no kernel e stack overflow em parsing de PowerPoint, exploráveis só enviando um arquivo."
+  },
+  "topics": {
+    "en": [
+      "Unpackers running with kernel privilege",
+      "Stack buffer overflow in format parsers",
+      "Heuristics (BloodHound) as attack surface",
+      "Zero-interaction vectors (email, download)"
+    ],
+    "pt": [
+      "Unpackers rodando com privilégio de kernel",
+      "Stack buffer overflow em parsers de formatos",
+      "Heurísticas (BloodHound) como superfície",
+      "Vetores sem interação (email, download)"
+    ]
+  },
+  "sections": [
+    "Posted by Tavis Ormandy.",
+    "CVE-2016-2208: Vulnerability Details",
+    "PowerPoint Stream Stack Buffer Overflow",
+    "BloodHound Heuristics",
+    "Exploitation",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Here",
+      "url": "https://www.symantec.com/avcenter/reference/heuristc.pdf"
+    }
+  ],
+  "cites": [
+    23,
+    38,
+    44
+  ]
+}

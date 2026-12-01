@@ -1,0 +1,69 @@
+{
+  "id": 227,
+  "file": "227-2024-12-windows-tooling-updates-oleviewnet",
+  "title": "Windows Tooling Updates: OleView.NET",
+  "title_pt": "Atualizações do OleView.NET",
+  "date": "2024-12-12",
+  "author": "James Forshaw",
+  "words": 3010,
+  "url": "https://projectzero.google/2024/12/windows-tooling-updates-oleviewnet.html",
+  "kind": "tooling",
+  "difficulty": "beginner",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "ipc"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "oleview-net",
+    "com",
+    "proxies"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Improvements to OleView.NET for researching COM services: formatting interfaces, generating them from proxies and calling methods.",
+    "pt": "Melhorias no OleView.NET para pesquisar serviços COM: formatar interfaces, gerar a partir de proxies e chamar métodos."
+  },
+  "topics": {
+    "en": [
+      "Researching the COM attack surface",
+      "Proxies and interface definitions"
+    ],
+    "pt": [
+      "Pesquisa de superfície COM",
+      "Proxies e definições de interface"
+    ]
+  },
+  "sections": [
+    "Using the OleView.NET Tooling",
+    "Researching COM Services",
+    "Formatting Interfaces Definitions",
+    "Genering Interfaces from a Proxy Definition",
+    "Calling Interface Methods"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "DCOM Research for Everyone!",
+      "url": "https://github.com/tyranid/infosec-presentations/blob/master/Bluehat/2024/DCOM%2520Research%2520for%2520Everyone!.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Sandbox attacksurface analysis tools.v1",
+      "url": "https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools.v1"
+    },
+    {
+      "kind": "blog",
+      "label": "Similar project",
+      "url": "https://blog.exatrack.com/STUBborn/"
+    }
+  ],
+  "cites": [
+    129
+  ]
+}

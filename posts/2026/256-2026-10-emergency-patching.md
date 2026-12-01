@@ -1,26 +1,32 @@
-# How to fix a bug in a fix
+# 256 · How to fix a bug in a fix
 
-> **Como corrigir um bug num fix (patches emergenciais)**
+🇧🇷 [Leia em português](256-2026-10-emergency-patching.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 256 |
-| Data | 2026-10-06 |
-| Autor | Natalie Silvanovich |
-| Tamanho | ~2038 palavras (~9 min de leitura) |
-| Tags | `patching`, `vendors` |
-| Link | https://projectzero.google/2026/10/emergency-patching.html |
+| **Date** | 2026-10-06 |
+| **Author** | Natalie Silvanovich |
+| **Reading time** | ~9 min (2038 words) |
+| **Type** | Policy & process |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Keywords** | `patching`, `emergency-patches`, `feature-flags`, `hotpatching` |
+| **Original post** | https://projectzero.google/2026/10/emergency-patching.html |
 
-## Resumo
+## Summary
 
-Métodos para patches emergenciais quando há exploração ativa: feature flags, filtragem, canais alternativos e hotpatching.
+Methods for emergency patches during active exploitation: feature flags, filtering, alternate channels and hotpatching.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Por que patches demoram
-- [ ] Feature flags e hotpatching
+- [ ] Why patching takes time
+- [ ] Feature flags and hotpatching
 
-<details><summary>Seções do post original</summary>
+## Read next (later posts that cite this one)
+
+- [🟢 258 Policy and Disclosure: 2026 Edition](../../posts/2026/258-2026-11-disclosure-policy.md "Policy and Disclosure: 2026 Edition")
+
+<details><summary>Sections of the original post</summary>
 
 - Why patching takes time
 - The challenges of emergency patches
@@ -33,9 +39,9 @@ Métodos para patches emergenciais quando há exploração ativa: feature flags,
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Chrome stronger with every update](https://blog.google/security/chrome-stronger-with-every-update/)
 - [Securing devices faster with hotpatch updates on by default](https://techcommunity.microsoft.com/blog/windows-itpro-blog/securing-devices-faster-with-hotpatch-updates-on-by-default/4500066)
@@ -44,6 +50,5 @@ Métodos para patches emergenciais quando há exploração ativa: feature flags,
 - [Intent Firewall](https://carteryagemann.com/pages/android-intent-firewall.html)
 - [Intent redirection vulnerability third party sdk android](https://www.microsoft.com/en-us/security/blog/2026/04/09/intent-redirection-vulnerability-third-party-sdk-android/)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2026/255-2026-09-windows-dangling-com.md) · [Next post →](../../posts/2026/257-2026-10-fuzzing-v-AI.md)

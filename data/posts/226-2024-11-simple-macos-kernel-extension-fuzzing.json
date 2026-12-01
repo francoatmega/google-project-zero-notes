@@ -1,0 +1,80 @@
+{
+  "id": 226,
+  "file": "226-2024-11-simple-macos-kernel-extension-fuzzing",
+  "title": "Simple macOS kernel extension fuzzing in userspace with IDA and TinyInst",
+  "title_pt": "Fuzzing de kexts macOS em userspace com IDA e TinyInst",
+  "date": "2024-11-21",
+  "author": "Ivan Fratric",
+  "words": 2405,
+  "url": "https://projectzero.google/2024/11/simple-macos-kernel-extension-fuzzing.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "macos"
+  ],
+  "components": [
+    "kernel",
+    "media"
+  ],
+  "bug_classes": [
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "fuzzing",
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "kext",
+    "appleavd",
+    "tinyinst",
+    "ida",
+    "av1"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Extracts kext code (AppleAVD) and runs it in userspace with a custom TinyInst module to fuzz AV1 parsing, with bugs found.",
+    "pt": "Extrai código de kext (AppleAVD) e roda em userspace com módulo TinyInst customizado para fuzzar parsing AV1, com bugs encontrados."
+  },
+  "topics": {
+    "en": [
+      "Extracting and loading kernel code",
+      "TinyInst modules",
+      "Fuzzing video parsing"
+    ],
+    "pt": [
+      "Extrair e carregar código de kernel",
+      "Módulos TinyInst",
+      "Fuzzing de parsing de vídeo"
+    ]
+  },
+  "sections": [
+    "Extracting kernel extension code",
+    "Loading and running",
+    "Writing a custom TinyInst module",
+    "Fuzzing and findings",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Cinema time!",
+      "url": "https://2022.hexacon.fr/slides/hexacon2022_AppleAVD.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "KextFuzz",
+      "url": "https://www.usenix.org/conference/usenixsecurity23/presentation/yin"
+    },
+    {
+      "kind": "blog",
+      "label": "Fairplay research",
+      "url": "https://github.com/pwn0rz/fairplay_research"
+    },
+    {
+      "kind": "blog",
+      "label": "Pishi",
+      "url": "https://r00tkitsmm.github.io/fuzzing/2024/11/08/Pishi.html"
+    }
+  ],
+  "cites": []
+}

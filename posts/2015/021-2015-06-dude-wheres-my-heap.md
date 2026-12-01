@@ -1,28 +1,41 @@
-# Dude, where’s my heap?
+# 021 · Dude, where’s my heap?
 
-> **Dude, where's my heap? (bypass de High Entropy ASLR)**
+🇧🇷 [Leia em português](021-2015-06-dude-wheres-my-heap.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 021 |
-| Data | 2015-06-15 |
-| Autor | Ivan Fratric |
-| Tamanho | ~2380 palavras (~10 min de leitura) |
-| Tags | `Windows`, `IE`, `ASLR`, `heap spray` |
-| Link | https://projectzero.google/2015/06/dude-wheres-my-heap.html |
+| **Date** | 2015-06-15 |
+| **Author** | Ivan Fratric |
+| **Reading time** | ~10 min (2380 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [Browser](../../TOPICS.md#components-browser) |
+| **Bug classes** | [Use-after-free](../../TOPICS.md#bug_classes-use-after-free) |
+| **Techniques** | [ASLR bypass](../../TOPICS.md#techniques-aslr-bypass), [Heap grooming / feng shui](../../TOPICS.md#techniques-heap-grooming) |
+| **Keywords** | `internet-explorer`, `heap-spray`, `high-entropy-aslr` |
+| **Original post** | https://projectzero.google/2015/06/dude-wheres-my-heap.html |
 
-## Resumo
+## Summary
 
-Ivan Fratric mostra como contornar a High Entropy Bottom-Up Randomization do Windows 8 no Internet Explorer 64-bit e voltar a ter heap spray em endereço previsível.
+Ivan Fratric shows how to bypass Windows 8 High Entropy Bottom-Up Randomization in 64-bit Internet Explorer and get heap sprays at predictable addresses again.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Heap spraying em browsers
-- [ ] High Entropy ASLR no Windows 64-bit
-- [ ] Bypass para obter endereços previsíveis
-- [ ] Resposta do vendor e colisão de bugs
+- [ ] Heap spraying in browsers
+- [ ] High Entropy ASLR on 64-bit Windows
+- [ ] Bypass to get predictable addresses
+- [ ] Vendor response and bug collision
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [RPISEC Modern Binary Exploitation](https://github.com/RPISEC/MBE) — University course (slides + labs) covering memory corruption, ROP, heap and kernel basics. <sub>course · beginner</sub>
+- [FuzzySecurity Windows exploit development tutorials](https://www.fuzzysecurity.com/tutorials.html) — Classic Windows exploit development tutorials: SEH, egghunters, heap spraying and HEVD kernel exploitation. <sub>reading · beginner</sub>
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+
+<details><summary>Sections of the original post</summary>
 
 - The Issue
 - Description of the Exploit
@@ -33,17 +46,16 @@ Ivan Fratric mostra como contornar a High Entropy Bottom-Up Randomization do Win
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [High Entropy Bottom-Up Randomization](https://media.blackhat.com/bh-us-12/Briefings/M_Miller/BH_US_12_Miller_Exploit_Mitigation_Slides.pdf)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [MemoryProtector](http://blog.fortinet.com/post/is-use-after-free-exploitation-dead-the-new-ie-memory-protector-will-tell-you)
 - [Web performance when millisecond resolution just isn t enough](http://blogs.msdn.com/b/ie/archive/2012/10/19/web-performance-when-millisecond-resolution-just-isn-t-enough.aspx)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2015/020-2015-05-in-console-able.md) · [Next post →](../../posts/2015/022-2015-06-owning-internet-printing-case-study-in.md)

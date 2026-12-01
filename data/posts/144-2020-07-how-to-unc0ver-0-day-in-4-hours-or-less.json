@@ -1,0 +1,69 @@
+{
+  "id": 144,
+  "file": "144-2020-07-how-to-unc0ver-0-day-in-4-hours-or-less",
+  "title": "How to unc0ver a 0-day in 4 hours or less",
+  "title_pt": "Como unc0ver um 0-day em 4 horas",
+  "date": "2020-07-09",
+  "author": "Brandon Azad",
+  "words": 2234,
+  "url": "https://projectzero.google/2020/07/how-to-unc0ver-0-day-in-4-hours-or-less.html",
+  "kind": "itw",
+  "difficulty": "intermediate",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "race-condition",
+    "double-free"
+  ],
+  "techniques": [
+    "reverse-engineering",
+    "patch-analysis"
+  ],
+  "keywords": [
+    "unc0ver",
+    "jailbreak",
+    "regression"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Brandon Azad identifies the 0-day used by the unc0ver jailbreak (iOS 13.5) within 4 hours despite obfuscation, with a PoC and the patch history (a regression).",
+    "pt": "Brandon Azad identifica o 0-day usado pelo jailbreak unc0ver (iOS 13.5) em 4 horas apesar da ofuscação, com PoC e histórico de patch (regressão)."
+  },
+  "topics": {
+    "en": [
+      "Rapid 0-day analysis",
+      "Behavioural diffing",
+      "Patch regressions"
+    ],
+    "pt": [
+      "Análise rápida de 0-day",
+      "Diff de comportamento",
+      "Regressões de patch"
+    ]
+  },
+  "sections": [
+    "Initial identification",
+    "Confirmation and POC",
+    "Patch history",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "LightSpeed, a race for an iOS/macOS sandbox escape",
+      "url": "https://www.synacktiv.com/posts/exploit/lightspeed-a-race-for-an-iosmacos-sandbox-escape.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Return of the ios sandbox escape lightspeeds back in the race",
+      "url": "https://www.synacktiv.com/posts/exploit/return-of-the-ios-sandbox-escape-lightspeeds-back-in-the-race.html"
+    }
+  ],
+  "cites": [
+    142
+  ]
+}

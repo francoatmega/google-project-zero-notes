@@ -1,0 +1,41 @@
+{
+  "id": 243,
+  "file": "243-2025-12-welcome",
+  "title": "Welcome to the new Project Zero Blog",
+  "title_pt": "Bem-vindo ao novo blog do Project Zero",
+  "date": "2025-12-16",
+  "author": "Natalie Silvanovich",
+  "words": 130,
+  "url": "https://projectzero.google/2025/12/welcome.html",
+  "kind": "policy",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "project-zero",
+    "new-blog"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Announcement of the new blog (projectzero.google), which also publishes old drafts.",
+    "pt": "Anúncio do novo blog (projectzero.google), com publicação de rascunhos antigos."
+  },
+  "topics": {
+    "en": [
+      "The new blog"
+    ],
+    "pt": [
+      "Novo blog"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": [
+    242,
+    244
+  ]
+}

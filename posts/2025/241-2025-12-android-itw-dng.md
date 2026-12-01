@@ -1,27 +1,45 @@
-# A look at an Android ITW DNG exploit
+# 241 · A look at an Android ITW DNG exploit
 
-> **Exploit Android ITW via DNG**
+🇧🇷 [Leia em português](241-2025-12-android-itw-dng.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 241 |
-| Data | 2025-12-12 |
-| Autor | Benoît Sevens, Google Threat Intelligence Group |
-| Tamanho | ~8045 palavras (~35 min de leitura) |
-| Tags | `Android`, `Samsung`, `Quram`, `DNG`, `ITW` |
-| Link | https://projectzero.google/2025/12/android-itw-dng.html |
+| **Date** | 2025-12-12 |
+| **Author** | Benoît Sevens, Google Threat Intelligence Group |
+| **Reading time** | ~35 min (8045 words) |
+| **Type** | In-the-wild analysis |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [Android](../../TOPICS.md#platforms-android) |
+| **Components** | [Media & image parsing](../../TOPICS.md#components-media), [Messaging & video calls](../../TOPICS.md#components-messaging) |
+| **Bug classes** | [Out-of-bounds access](../../TOPICS.md#bug_classes-out-of-bounds) |
+| **Techniques** | [Heap grooming / feng shui](../../TOPICS.md#techniques-heap-grooming), [Zero-click / remote](../../TOPICS.md#techniques-zero-click) |
+| **Keywords** | `samsung`, `quram`, `dng`, `tiff`, `scudo`, `landfall` |
+| **CVEs** | [CVE-2025-21042](https://www.cve.org/CVERecord?id=CVE-2025-21042) |
+| **Original post** | https://projectzero.google/2025/12/android-itw-dng.html |
 
-## Resumo
+## Summary
 
-Análise de exploit ITW em arquivo DNG contra a biblioteca Quram da Samsung (spyware LANDFALL): bug, heap shaping com Scudo e fluxo de exploração.
+Analysis of an ITW exploit in a DNG file against Samsung's Quram library (LANDFALL spyware): the bug, heap shaping with Scudo and the exploitation flow.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Formato DNG/TIFF
-- [ ] Biblioteca Quram
-- [ ] Alocador Scudo
+- [ ] DNG/TIFF format
+- [ ] The Quram library
+- [ ] The Scudo allocator
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+
+## Read first
+
+- [🟡 145 MMS Exploit Part 1: Introduction to the Samsung Qmage Codec and Remote Attack Surface](../../posts/2020/145-2020-07-mms-exploit-part-1-introduction-to-qmage.md "MMS Exploit Part 1: Introduction to the Samsung Qmage Codec and Remote Attack Surface")
+- [🔴 189 A deep dive into an NSO zero-click iMessage exploit: Remote Code Execution](../../posts/2021/189-2021-12-a-deep-dive-into-nso-zero-click.md "A deep dive into an NSO zero-click iMessage exploit: Remote Code Execution")
+
+<details><summary>Sections of the original post</summary>
 
 - Introduction
 - Attack vector
@@ -48,19 +66,13 @@ Análise de exploit ITW em arquivo DNG contra a biblioteca Quram da Samsung (spy
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Landfall is new commercial grade android spyware](https://unit42.paloaltonetworks.com/landfall-is-new-commercial-grade-android-spyware/)
 - [Behind the shield unmasking scudos defenses](https://www.synacktiv.com/en/publications/behind-the-shield-unmasking-scudos-defenses)
 - [Reporting transparency](https://googleprojectzero.blogspot.com/p/reporting-transparency.html)
 
-
-## Posts do Project Zero citados neste post
-
-- [145 — MMS Exploit Part 1: Introduction to the Samsung Qmage Codec and Remote Attack Surface](../2020/145-2020-07-mms-exploit-part-1-introduction-to-qmage.md)
-- [189 — A deep dive into an NSO zero-click iMessage exploit: Remote Code Execution](../2021/189-2021-12-a-deep-dive-into-nso-zero-click.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2025/240-2025-11-defeating-kaslr-by-doing-nothing-at-all.md) · [Next post →](../../posts/2025/242-2025-12-thinking-outside-the-box.md)

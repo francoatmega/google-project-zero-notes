@@ -1,0 +1,93 @@
+{
+  "id": 52,
+  "file": "052-2016-06-a-year-of-windows-kernel-font-fuzzing-1",
+  "title": "A year of Windows kernel font fuzzing #1: the results",
+  "title_pt": "Um ano de fuzzing de fontes no kernel Windows #1 - resultados",
+  "date": "2016-06-27",
+  "author": "Mateusz Jurczyk",
+  "words": 3301,
+  "url": "https://projectzero.google/2016/06/a-year-of-windows-kernel-font-fuzzing-1_27.html",
+  "kind": "tooling",
+  "difficulty": "beginner",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel",
+    "fonts"
+  ],
+  "bug_classes": [
+    "out-of-bounds",
+    "use-after-free"
+  ],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "win32k",
+    "truetype",
+    "opentype",
+    "hackingteam",
+    "bug-collision"
+  ],
+  "cves": [
+    "CVE-2015-2387",
+    "CVE-2015-2426",
+    "CVE-2015-2455"
+  ],
+  "summary": {
+    "en": "Overview of the at-scale fuzzing effort against TrueType/OpenType in the Windows kernel: 16 vulnerabilities, plus collisions with a HackingTeam 0-day and a pwn2own bug.",
+    "pt": "Visão geral do esforço de fuzzing em escala de TrueType/OpenType no kernel Windows: 16 vulnerabilidades, e colisões com 0-day da HackingTeam e bug do pwn2own."
+  },
+  "topics": {
+    "en": [
+      "Font rasterisation in the kernel (win32k)",
+      "Fuzzing at scale",
+      "Bug collisions with real attackers"
+    ],
+    "pt": [
+      "Font rasterization no kernel (win32k)",
+      "Fuzzing em escala",
+      "Bug collisions com atacantes reais"
+    ]
+  },
+  "sections": [
+    "Background",
+    "Addressing the font software security posture problem",
+    "Results",
+    "Collisions",
+    "The HackingTeam 0-day bug collision",
+    "The pwn2own bug collision",
+    "Closing thoughts"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "This Time Font hunt you down in 4 bytes",
+      "url": "http://www.slideshare.net/PeterHlavaty/windows-kernel-exploitation-this-time-font-hunt-you-down-in-4-bytes"
+    },
+    {
+      "kind": "blog",
+      "label": "Hacking team part5 atmfd 0day 2",
+      "url": "http://blogs.360.cn/blog/hacking-team-part5-atmfd-0day-2/"
+    },
+    {
+      "kind": "blog",
+      "label": "Exploiting cve 2015 2426 and how i ported it to a recent windows 8.1 64 bit",
+      "url": "https://www.nccgroup.trust/uk/about-us/newsroom-and-events/blogs/2015/september/exploiting-cve-2015-2426-and-how-i-ported-it-to-a-recent-windows-8.1-64-bit/"
+    },
+    {
+      "kind": "blog",
+      "label": "ZDI-15-388 advisory",
+      "url": "http://zerodayinitiative.com/advisories/ZDI-15-388/"
+    },
+    {
+      "kind": "blog",
+      "label": "CVE-2015-2387",
+      "url": "http://blog.trendmicro.com/trendlabs-security-intelligence/a-look-at-the-open-type-font-manager-vulnerability-from-the-hacking-team-leak/"
+    }
+  ],
+  "cites": [
+    29
+  ]
+}

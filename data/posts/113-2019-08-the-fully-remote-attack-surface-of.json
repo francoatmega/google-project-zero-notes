@@ -1,0 +1,79 @@
+{
+  "id": 113,
+  "file": "113-2019-08-the-fully-remote-attack-surface-of",
+  "title": "The Fully Remote Attack Surface of the iPhone",
+  "title_pt": "Superfície de ataque totalmente remota do iPhone",
+  "date": "2019-08-07",
+  "author": "Natalie Silvanovich",
+  "words": 4314,
+  "url": "https://projectzero.google/2019/08/the-fully-remote-attack-surface-of.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "messaging",
+    "media"
+  ],
+  "bug_classes": [
+    "out-of-bounds",
+    "use-after-free"
+  ],
+  "techniques": [
+    "zero-click",
+    "fuzzing",
+    "code-review"
+  ],
+  "keywords": [
+    "imessage",
+    "nskeyedarchiver",
+    "sms",
+    "mms",
+    "visual-voicemail"
+  ],
+  "cves": [
+    "CVE-2019-8613",
+    "CVE-2019-8624",
+    "CVE-2019-8626",
+    "CVE-2019-8646",
+    "CVE-2019-8647",
+    "CVE-2019-8661",
+    "CVE-2019-8662",
+    "CVE-2019-8663"
+  ],
+  "summary": {
+    "en": "Natalie investigates the iPhone's interaction-less attack surface: SMS, MMS, Visual Voicemail, email and iMessage (NSKeyedArchiver), finding several serious bugs.",
+    "pt": "Natalie investiga a superfície sem interação do iPhone: SMS, MMS, Visual Voicemail, email e iMessage (NSKeyedArchiver), encontrando vários bugs sérios."
+  },
+  "topics": {
+    "en": [
+      "Zero-click attack surface",
+      "iMessage and NSKeyedArchiver deserialisation",
+      "Visual Voicemail and MMS"
+    ],
+    "pt": [
+      "Superfície zero-click",
+      "iMessage e desserialização NSKeyedArchiver",
+      "Visual Voicemail e MMS"
+    ]
+  },
+  "sections": [
+    "SMS",
+    "MMS",
+    "Visual Voicemail",
+    "Email",
+    "iMessage",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "OMTP VVM Specification v1 3 Final",
+      "url": "http://www.omtp.org/OMTP_VVM_Specification_v1_3_Final.pdf"
+    }
+  ],
+  "cites": [
+    107
+  ]
+}

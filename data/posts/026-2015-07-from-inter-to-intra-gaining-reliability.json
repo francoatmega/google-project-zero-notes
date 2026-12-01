@@ -1,0 +1,51 @@
+{
+  "id": 26,
+  "file": "026-2015-07-from-inter-to-intra-gaining-reliability",
+  "title": "From inter to intra: gaining reliability",
+  "title_pt": "From inter to intra: ganhando confiabilidade (parte 2/4)",
+  "date": "2015-07-10",
+  "author": "Chris Evans",
+  "words": 850,
+  "url": "https://projectzero.google/2015/07/from-inter-to-intra-gaining-reliability_10.html",
+  "kind": "exploit",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "plugin"
+  ],
+  "bug_classes": [
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "exploit-reliability"
+  ],
+  "keywords": [
+    "flash",
+    "shaders",
+    "intra-chunk"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Follow-up: re-examines the Flash bug 324 primitive and shows how to turn an inter-chunk corruption into an intra-chunk one, producing a deterministic exploit.",
+    "pt": "Continuação: reexamina a primitiva do bug 324 do Flash e mostra como transformar a corrupção inter-chunk em intra-chunk, obtendo um exploit determinístico."
+  },
+  "topics": {
+    "en": [
+      "Intra-object vs. inter-object corruption",
+      "Removing dependence on heap layout",
+      "Flash shaders as an attack surface"
+    ],
+    "pt": [
+      "Corrupção intra-objeto vs. inter-objeto",
+      "Eliminando dependência do layout do heap",
+      "Shaders do Flash como superfície"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": [
+    24
+  ]
+}

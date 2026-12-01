@@ -1,0 +1,77 @@
+{
+  "id": 212,
+  "file": "212-2023-08-mte-as-implemented-part-2-mitigation",
+  "title": "MTE As Implemented, Part 2: Mitigation Case Studies",
+  "title_pt": "MTE na prática, parte 2: estudos de caso de mitigação",
+  "date": "2023-08-02",
+  "author": "Mark Brand",
+  "words": 1437,
+  "url": "https://projectzero.google/2023/08/mte-as-implemented-part-2-mitigation.html",
+  "kind": "mitigation",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "browser",
+    "ipc",
+    "messaging"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "type-confusion"
+  ],
+  "techniques": [
+    "mte"
+  ],
+  "keywords": [
+    "arm",
+    "chrome",
+    "binder",
+    "mojo",
+    "mte-as-implemented"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Assesses how much MTE would hinder attackers in real scenarios: Chrome (JS to renderer, renderer to Mojo), Android (app to Binder, remote to messenger), distinguishing \"hard\" from probabilistic mitigation.",
+    "pt": "Avalia quanto o MTE atrapalharia atacantes em cenários reais: Chrome (JS→renderer, renderer→Mojo), Android (app→Binder, remoto→mensageiro), distinguindo mitigação \"dura\" vs. probabilística."
+  },
+  "topics": {
+    "en": [
+      "Threat models per attack surface",
+      "Deterministic vs. probabilistic mitigation",
+      "Impact on real chains"
+    ],
+    "pt": [
+      "Modelos de ameaça por superfície",
+      "Mitigação determinística vs. probabilística",
+      "Impacto em cadeias reais"
+    ]
+  },
+  "sections": [
+    "Background",
+    "How much would MTE hurt attackers?",
+    "Chrome: Javascript -> Compromised Renderer",
+    "Chrome: Compromised Renderer -> Mojo IPC Sandbox Escape",
+    "Android: App -> Binder IPC Sandbox Escape",
+    "Android: Remote -> Messaging App",
+    "[1] A hard mitigation that does not provide deterministic protection, but which can be universally bypassed by the attacker \"winning\" a probabilistic condition, in the case of MTE (with 4 tag bits available, likely with one value reserved) this would probably imply a 1/15 chance of success.",
+    "[2] A hard mitigation that does provide deterministic protection."
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Arm a profile architecture 2018 developments armv85a",
+      "url": "https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/arm-a-profile-architecture-2018-developments-armv85a"
+    },
+    {
+      "kind": "blog",
+      "label": "Retrofitting temporal memory safety on c",
+      "url": "https://security.googleblog.com/2022/05/retrofitting-temporal-memory-safety-on-c.html"
+    }
+  ],
+  "cites": [
+    211,
+    213
+  ]
+}

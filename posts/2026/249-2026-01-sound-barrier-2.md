@@ -1,27 +1,46 @@
-# Breaking the Sound Barrier, Part II: Exploiting CVE-2024-54529
+# 249 · Breaking the Sound Barrier, Part II: Exploiting CVE-2024-54529
 
-> **Breaking the Sound Barrier II: explorando CVE-2024-54529**
+🇧🇷 [Leia em português](249-2026-01-sound-barrier-2.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 249 |
-| Data | 2026-01-30 |
-| Autor | Dillon Franke, Google Information Security Engineering, 20% time on Project Zero |
-| Tamanho | ~2887 palavras (~13 min de leitura) |
-| Tags | `macOS`, `CoreAudio`, `type confusion`, `exploit` |
-| Link | https://projectzero.google/2026/01/sound-barrier-2.html |
+| **Date** | 2026-01-30 |
+| **Author** | Dillon Franke, Google Information Security Engineering, 20% time on Project Zero |
+| **Reading time** | ~13 min (2887 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [macOS](../../TOPICS.md#platforms-macos) |
+| **Components** | [IPC (COM, Mach, Binder, Mojo...)](../../TOPICS.md#components-ipc), [Media & image parsing](../../TOPICS.md#components-media), [OS services & daemons](../../TOPICS.md#components-os-services) |
+| **Bug classes** | [Type confusion](../../TOPICS.md#bug_classes-type-confusion), [Uninitialized memory](../../TOPICS.md#bug_classes-uninitialized-memory) |
+| **Techniques** | [Heap grooming / feng shui](../../TOPICS.md#techniques-heap-grooming), [ROP / JOP](../../TOPICS.md#techniques-rop), [Sandbox escape](../../TOPICS.md#techniques-sandbox-escape) |
+| **Keywords** | `coreaudiod`, `corefoundation`, `cfstring`, `plists`, `sound-barrier` |
+| **CVEs** | [CVE-2024-54529](https://www.cve.org/CVERecord?id=CVE-2024-54529), [CVE-2025-31235](https://www.cve.org/CVERecord?id=CVE-2025-31235) |
+| **Series** | [Breaking the Sound Barrier (CoreAudio)](../../README.md#series-sound-barrier) — part 2 of 2 · ← [previous part](../../posts/2025/234-2025-05-breaking-sound-barrier-part-i-fuzzing.md) |
+| **Original post** | https://projectzero.google/2026/01/sound-barrier-2.html |
 
-## Resumo
+## Summary
 
-Exploração da type confusion no coreaudiod: forçar OOB reads, memória não inicializada e heap feng shui com property lists.
+Exploiting the type confusion in coreaudiod: forcing OOB reads, uninitialized memory and heap feng shui with property lists.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Type confusion em CoreFoundation
-- [ ] Heap feng shui com plists
-- [ ] Ferramentas de exploração no macOS
+- [ ] Type confusion in CoreFoundation
+- [ ] Heap feng shui with plists
+- [ ] Exploitation tooling on macOS
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+- [*OS Internals (Jonathan Levin)](https://newosxbook.com/) — The reference books and tools (jtool) on macOS/iOS internals and security. <sub>reading · intermediate</sub>
+
+## Read first
+
+- [🟡 234 Breaking the Sound Barrier Part I: Fuzzing CoreAudio with Mach Messages](../../posts/2025/234-2025-05-breaking-sound-barrier-part-i-fuzzing.md "Breaking the Sound Barrier Part I: Fuzzing CoreAudio with Mach Messages")
+
+<details><summary>Sections of the original post</summary>
 
 - The Vulnerability: A Quick Recap
 - Understanding the Objective
@@ -44,9 +63,5 @@ Exploração da type confusion no coreaudiod: forçar OOB reads, memória não i
 
 </details>
 
-## Posts do Project Zero citados neste post
-
-- [234 — Breaking the Sound Barrier Part I: Fuzzing CoreAudio with Mach Messages](../2025/234-2025-05-breaking-sound-barrier-part-i-fuzzing.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2026/248-2026-01-windows-administrator-protection.md) · [Next post →](../../posts/2026/250-2026-02-windows-administrator-protection.md)

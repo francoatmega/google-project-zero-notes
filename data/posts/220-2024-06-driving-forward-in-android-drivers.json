@@ -1,0 +1,91 @@
+{
+  "id": 220,
+  "file": "220-2024-06-driving-forward-in-android-drivers",
+  "title": "Driving forward in Android drivers",
+  "title_pt": "Avançando em drivers Android",
+  "date": "2024-06-13",
+  "author": "Seth Jenkins",
+  "words": 5130,
+  "url": "https://projectzero.google/2024/06/driving-forward-in-android-drivers.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "race-condition"
+  ],
+  "techniques": [
+    "arbitrary-rw",
+    "privesc"
+  ],
+  "keywords": [
+    "mediatek",
+    "drivers",
+    "selinux",
+    "jpeg-accelerator",
+    "ged"
+  ],
+  "cves": [
+    "CVE-2023-32832",
+    "CVE-2023-32837"
+  ],
+  "summary": {
+    "en": "Seth Jenkins enumerates drivers reachable by apps on Android devices (MediaTek), finds bugs (JPEG accelerator, GED) and shows exploitation techniques up to root.",
+    "pt": "Seth Jenkins enumera drivers acessíveis por apps em dispositivos Android (MediaTek), encontra bugs (JPEG accelerator, GED) e mostra técnicas de exploração até root."
+  },
+  "topics": {
+    "en": [
+      "Enumerating reachable drivers (SELinux)",
+      "Bugs in vendor drivers",
+      "Arbitrary R/W and root"
+    ],
+    "pt": [
+      "Enumerar drivers acessíveis (SELinux)",
+      "Bugs em drivers de vendor",
+      "R/W arbitrário e root"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Driver Enumeration: Not as Easy as it Looks",
+    "MediaTek JPEG Decoding Accelerator",
+    "The Journey to root",
+    "Some Other Novel Exploitation Technique",
+    "The GED driver",
+    "Achieving arbitrary read",
+    "Achieving arbitrary write",
+    "Getting a root shell",
+    "Conclusion",
+    "Resources"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Year in Review of ZeroDays",
+      "url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/Year_in_Review_of_ZeroDays.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Shmoocon2024 SethJenkins Driving Forward in Android Drivers.mp4",
+      "url": "https://archive.org/details/shmoocon2024/Shmoocon2024-SethJenkins-Driving_Forward_in_Android_Drivers.mp4"
+    },
+    {
+      "kind": "blog",
+      "label": "C compilers often throw away writes to objects that are about to be freed",
+      "url": "https://www.cryptologie.net/article/419/zeroing-memory-compiler-optimizations-and-memset_s/"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE 2022 22265",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild//0day-RCAs/2022/CVE-2022-22265.html"
+    }
+  ],
+  "cites": [
+    215
+  ]
+}

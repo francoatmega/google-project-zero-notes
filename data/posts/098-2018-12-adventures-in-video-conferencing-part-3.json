@@ -1,0 +1,56 @@
+{
+  "id": 98,
+  "file": "098-2018-12-adventures-in-video-conferencing-part-3",
+  "title": "Adventures in Video Conferencing Part 3: The Even Wilder World of WhatsApp",
+  "title_pt": "Videoconferência Parte 3: WhatsApp",
+  "date": "2018-12-11",
+  "author": "Natalie Silvanovich",
+  "words": 928,
+  "url": "https://projectzero.google/2018/12/adventures-in-video-conferencing-part-3.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "components": [
+    "messaging",
+    "media"
+  ],
+  "bug_classes": [
+    "heap-overflow"
+  ],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "whatsapp",
+    "pjsip",
+    "rtp",
+    "video-conferencing"
+  ],
+  "cves": [
+    "CVE-2018-6344"
+  ],
+  "summary": {
+    "en": "Fuzzing WhatsApp's RTP (based on PJSIP), with a replay setup and the bugs found.",
+    "pt": "Fuzzing do RTP do WhatsApp (baseado em PJSIP), com setup de replay e bugs encontrados."
+  },
+  "topics": {
+    "en": [
+      "PJSIP and VoIP stacks",
+      "Media fuzzing"
+    ],
+    "pt": [
+      "PJSIP e stacks de VoIP",
+      "Fuzzing de mídia"
+    ]
+  },
+  "sections": [
+    "Fuzzing Set-up",
+    "Replay Set-up",
+    "Results"
+  ],
+  "references": [],
+  "cites": []
+}

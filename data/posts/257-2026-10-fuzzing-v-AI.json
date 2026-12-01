@@ -1,0 +1,91 @@
+{
+  "id": 257,
+  "file": "257-2026-10-fuzzing-v-AI",
+  "title": "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines",
+  "title_pt": "Fuzzers vs. IA: Fuzzilli vs. BigSleep",
+  "date": "2026-10-27",
+  "author": "Samuel Groß",
+  "words": 6529,
+  "url": "https://projectzero.google/2026/10/fuzzing-v-AI.html",
+  "kind": "tooling",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "js-engine"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "fuzzing",
+    "ai-assisted"
+  ],
+  "keywords": [
+    "fuzzilli",
+    "big-sleep",
+    "v8",
+    "llm"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Comparison on V8: Big Sleep found more bugs than Fuzzilli (45 vs. 37) with 25% overlap; analysis of memorisation, difficulty and components.",
+    "pt": "Comparação no V8: BigSleep achou mais bugs que o Fuzzilli (45 vs 37) com 25% de sobreposição; análise de memorização, dificuldade e componentes."
+  },
+  "topics": {
+    "en": [
+      "Complementary tools",
+      "Comparison methodology"
+    ],
+    "pt": [
+      "Ferramentas complementares",
+      "Metodologia de comparação"
+    ]
+  },
+  "sections": [
+    "Summary",
+    "Introduction",
+    "Part 1: Production Statistics",
+    "Part 2: Overlap",
+    "Bugtracker Overlap",
+    "Overlap Experiment",
+    "Memorization",
+    "Difficulty",
+    "Components",
+    "Prompting",
+    "Summary",
+    "Part 3: Shape of Bugs",
+    "BigSleep: Chrome Bug 449760249 (October 2025)",
+    "Background: TDZ and Hole Check Elision",
+    "The Original Vulnerability",
+    "Discovery of the Variant",
+    "Proof of Concept",
+    "BigSleep: Chrome Bug 443765373 (September 2025)",
+    "Background: Exception handling in V8",
+    "The Bug",
+    "Fuzzilli: Chrome Bug 40076141 (November 2023)",
+    "Background: Value Representation in V8",
+    "The Testcase",
+    "The Graph Builder",
+    "The MaglevPhiRepresentationSelector"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Chrome stronger with every update",
+      "url": "https://blog.google/security/chrome-stronger-with-every-update/"
+    },
+    {
+      "kind": "blog",
+      "label": "Gemini 3 6 flash",
+      "url": "https://deepmind.google/models/model-cards/gemini-3-6-flash"
+    },
+    {
+      "kind": "blog",
+      "label": "Pointer compression",
+      "url": "https://v8.dev/blog/pointer-compression"
+    }
+  ],
+  "cites": [
+    225
+  ]
+}

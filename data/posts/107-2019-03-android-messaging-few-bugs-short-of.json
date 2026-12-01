@@ -1,0 +1,67 @@
+{
+  "id": 107,
+  "file": "107-2019-03-android-messaging-few-bugs-short-of",
+  "title": "Android Messaging: A Few Bugs Short of a Chain",
+  "title_pt": "Mensageiros Android: alguns bugs a menos de uma cadeia",
+  "date": "2019-03-07",
+  "author": "Natalie Silvanovich",
+  "words": 1773,
+  "url": "https://projectzero.google/2019/03/android-messaging-few-bugs-short-of.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "messaging"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "code-review"
+  ],
+  "keywords": [
+    "messages",
+    "gmail",
+    "outlook",
+    "whatsapp",
+    "telegram",
+    "signal",
+    "negative-results"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Research into Android messaging/email clients (Messages, Gmail, Outlook, WhatsApp, Telegram, Signal) that found bugs but did not complete a chain; discusses how design choices affect security.",
+    "pt": "Pesquisa em clientes de mensagens/email Android (Messages, Gmail, Outlook, WhatsApp, Telegram, Signal) que achou bugs mas não fechou uma cadeia; discute como escolhas de design afetam segurança."
+  },
+  "topics": {
+    "en": [
+      "Android messenger attack surface",
+      "Design choices and security",
+      "Publishing research that did not work out"
+    ],
+    "pt": [
+      "Superfície de mensageiros Android",
+      "Design choices e segurança",
+      "Publicar pesquisas que não deram certo"
+    ]
+  },
+  "sections": [
+    "Messages",
+    "Gmail",
+    "Outlook",
+    "Facebook Messenger",
+    "WhatsApp",
+    "Telegram",
+    "Signal"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "OMTP VVM Specification v1 3 Final",
+      "url": "http://www.omtp.org/OMTP_VVM_Specification_v1_3_Final.pdf"
+    }
+  ],
+  "cites": [
+    99
+  ]
+}

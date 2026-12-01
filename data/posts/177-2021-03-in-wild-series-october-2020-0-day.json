@@ -1,0 +1,103 @@
+{
+  "id": 177,
+  "file": "177-2021-03-in-wild-series-october-2020-0-day",
+  "title": "In-the-Wild Series: October 2020 0-day discovery",
+  "title_pt": "Série ITW: descoberta de 0-days em outubro de 2020",
+  "date": "2021-03-18",
+  "author": "Maddie Stone",
+  "words": 969,
+  "url": "https://projectzero.google/2021/03/in-wild-series-october-2020-0-day.html",
+  "kind": "itw",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "browser",
+    "kernel"
+  ],
+  "bug_classes": [
+    "heap-overflow",
+    "type-confusion"
+  ],
+  "techniques": [
+    "exploit-chain"
+  ],
+  "keywords": [
+    "in-the-wild-series",
+    "october-2020"
+  ],
+  "cves": [
+    "CVE-2020-15999",
+    "CVE-2020-16009",
+    "CVE-2020-16010",
+    "CVE-2020-17087",
+    "CVE-2020-27930",
+    "CVE-2020-27932",
+    "CVE-2020-27950"
+  ],
+  "summary": {
+    "en": "The same group came back with 7 0-days (Chrome, Android, Windows, iOS); a summary of what happened.",
+    "pt": "Mesmo grupo voltou com 7 0-days (Chrome, Android, Windows, iOS); resumo do que aconteceu."
+  },
+  "topics": {
+    "en": [
+      "October 2020 campaign",
+      "How fast 0-days are swapped"
+    ],
+    "pt": [
+      "Campanha de outubro de 2020",
+      "Velocidade de troca de 0-days"
+    ]
+  },
+  "sections": [
+    "What happened",
+    "The exploits",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "pz",
+      "label": "0-Day Exploit Root Cause Analyses",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/rca.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2020-15999",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-15999.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2020-17087",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-17087.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2020-16009",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-16009.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2020-16010",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-16010.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2020-27930",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-27930.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2020-27950",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-27950.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2020-27932",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-27932.html"
+    }
+  ],
+  "cites": [
+    171
+  ]
+}

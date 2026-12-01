@@ -1,27 +1,41 @@
-# An EPYC escape: Case-study of a KVM breakout
+# 182 · An EPYC escape: Case-study of a KVM breakout
 
-> **An EPYC escape: escape de KVM**
+🇧🇷 [Leia em português](182-2021-06-an-epyc-escape-case-study-of-kvm.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 182 |
-| Data | 2021-06-29 |
-| Autor | Felix Wilhelm |
-| Tamanho | ~6673 palavras (~29 min de leitura) |
-| Tags | `KVM`, `AMD SVM`, `hypervisor`, `Linux` |
-| Link | https://projectzero.google/2021/06/an-epyc-escape-case-study-of-kvm.html |
+| **Date** | 2021-06-29 |
+| **Author** | Felix Wilhelm |
+| **Reading time** | ~28 min (6414 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [Linux](../../TOPICS.md#platforms-linux) |
+| **Components** | [Hypervisor / VM](../../TOPICS.md#components-hypervisor) |
+| **Bug classes** | [Race condition / TOCTOU](../../TOPICS.md#bug_classes-race-condition), [Logic bug](../../TOPICS.md#bug_classes-logic-bug) |
+| **Techniques** | [VM escape](../../TOPICS.md#techniques-vm-escape), [ROP / JOP](../../TOPICS.md#techniques-rop) |
+| **Keywords** | `kvm`, `amd-svm`, `vmcb`, `nested-virtualisation` |
+| **CVEs** | [CVE-2021-29657](https://www.cve.org/CVERecord?id=CVE-2021-29657) |
+| **Original post** | https://projectzero.google/2021/06/an-epyc-escape-case-study-of-kvm.html |
 
-## Resumo
+## Summary
 
-Felix Wilhelm explora bug na virtualização aninhada de AMD (SVM) do KVM para escapar do guest e executar código no host.
+Felix Wilhelm exploits a bug in KVM's AMD (SVM) nested virtualisation to escape the guest and run code on the host.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] KVM e nested virtualization
+- [ ] KVM and nested virtualisation
 - [ ] AMD SVM / VMCB
-- [ ] TOCTOU no hypervisor
+- [ ] TOCTOU in the hypervisor
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+- [pwnable.kr](http://pwnable.kr/) — Always-on wargame with pwn challenges from toddler's bottle to hacker's secret. <sub>CTF / wargame · intermediate</sub>
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+
+<details><summary>Sections of the original post</summary>
 
 - Introduction
 - KVM
@@ -31,17 +45,16 @@ Felix Wilhelm explora bug na virtualização aninhada de AMD (SVM) do KVM para e
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
 - [AMD64 Architecture Programmer’s Manual, Volume 2: System Programming Chapter 15](https://www.amd.com/system/files/TechDocs/24593.pdf)
 - [BIOS and Kernel Developer’s Guide](https://www.amd.com/system/files/TechDocs/52740_16h_Models_30h-3Fh_BKDG.pdf)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [AMD IBS Toolkit](https://github.com/jlgreathouse/AMD_IBS_Toolkit)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2021/181-2021-05-fuzzing-ios-code-on-macos-at-native.md) · [Next post →](../../posts/2021/183-2021-08-understanding-network-access-windows-app.md)

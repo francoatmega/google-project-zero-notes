@@ -1,27 +1,46 @@
-# Racing against the clock -- hitting a tiny kernel race window
+# 192 · Racing against the clock -- hitting a tiny kernel race window
 
-> **Corrida contra o relógio: janelas de race minúsculas no kernel**
+🇧🇷 [Leia em português](192-2022-03-racing-against-clock-hitting-tiny.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 192 |
-| Data | 2022-03-24 |
-| Autor | Jann Horn |
-| Tamanho | ~6560 palavras (~29 min de leitura) |
-| Tags | `Linux kernel`, `race condition`, `timers` |
-| Link | https://projectzero.google/2022/03/racing-against-clock-hitting-tiny.html |
+| **Date** | 2022-03-24 |
+| **Author** | Jann Horn |
+| **Reading time** | ~28 min (6496 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [Linux](../../TOPICS.md#platforms-linux) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel) |
+| **Bug classes** | [Race condition / TOCTOU](../../TOPICS.md#bug_classes-race-condition), [Use-after-free](../../TOPICS.md#bug_classes-use-after-free) |
+| **Techniques** | [Winning races](../../TOPICS.md#techniques-race-winning) |
+| **Keywords** | `race-window`, `timers`, `cache-misses`, `scm-rights` |
+| **CVEs** | [CVE-2021-0920](https://www.cve.org/CVERecord?id=CVE-2021-0920) |
+| **Series** | [Linux kernel GC & SCM_RIGHTS race (CVE-2021-0920)](../../README.md#series-linux-gc-scm-rights) — part 1 of 2 · [next part](../../posts/2022/201-2022-08-the-quantum-state-of-linux-kernel.md) → |
+| **Original post** | https://projectzero.google/2022/03/racing-against-clock-hitting-tiny.html |
 
-## Resumo
+## Summary
 
-Jann Horn alarga janela de race no kernel usando misses de cache, interrupções de timer e listas grandes para atingir confiabilidade, medindo resultados.
+Jann Horn widens a kernel race window using cache misses, timer interrupts and large lists to reach reliability, measuring the results.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Técnicas para widening de race windows
-- [ ] Timers e interrupções
-- [ ] Medição estatística
+- [ ] Race window widening techniques
+- [ ] Timers and interrupts
+- [ ] Statistical measurement
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Google kernelCTF](https://google.github.io/security-research/kernelctf/rules.html) — Google's live Linux kernel exploitation program; the submitted exploits in google/security-research are excellent study material. <sub>CTF / wargame · advanced</sub>
+- [PAWNYABLE: Linux kernel exploitation](https://pawnyable.cafe/linux-kernel/) — Step-by-step Linux kernel exploitation course with QEMU images: stack/heap overflows, UAF, races, SMEP/SMAP/KPTI bypass. <sub>course · intermediate</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+
+## Read next (later posts that cite this one)
+
+- [🔴 201 The quantum state of Linux kernel garbage collection CVE-2021-0920 (Part I)](../../posts/2022/201-2022-08-the-quantum-state-of-linux-kernel.md "The quantum state of Linux kernel garbage collection CVE-2021-0920 (Part I)")
+
+<details><summary>Sections of the original post</summary>
 
 - Introduction
 - The bug
@@ -43,7 +62,7 @@ Jann Horn alarga janela de race no kernel usando misses de cache, interrupções
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
@@ -51,11 +70,10 @@ Jann Horn alarga janela de race no kernel usando misses de cache, interrupções
 - [Eviction set](https://www.cs.columbia.edu/~simha/spyjs.ccs15.pdf)
 - [Intel SDM, Volume 3A](https://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-software-developer-vol-3a-part-1-manual.pdf#page=378)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Anders Fogh's blogpost](https://dreamsofastone.blogspot.com/2016/02/row-hammer-java-script-and-mesi.html)
 - [Gamozo Labs' Sushi Roll](https://gamozolabs.github.io/metrology/2019/08/19/sushi_roll.html)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2022/191-2022-02-a-walk-through-project-zero-metrics.md) · [Next post →](../../posts/2022/193-2022-03-forcedentry-sandbox-escape.md)

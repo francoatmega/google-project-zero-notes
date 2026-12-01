@@ -1,27 +1,50 @@
-# First handset with MTE on the market
+# 217 · First handset with MTE on the market
 
-> **Primeiro celular com MTE no mercado (Pixel 8)**
+🇧🇷 [Leia em português](217-2023-11-first-handset-with-mte-on-market.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 217 |
-| Data | 2023-11-03 |
-| Autor | Mark Brand |
-| Tamanho | ~1847 palavras (~8 min de leitura) |
-| Tags | `Android`, `Pixel`, `MTE` |
-| Link | https://projectzero.google/2023/11/first-handset-with-mte-on-market.html |
+| **Date** | 2023-11-03 |
+| **Author** | Mark Brand |
+| **Reading time** | ~8 min (1757 words) |
+| **Type** | Mitigation analysis |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Android](../../TOPICS.md#platforms-android) |
+| **Components** | [OS services & daemons](../../TOPICS.md#components-os-services), [Browser](../../TOPICS.md#components-browser) |
+| **Bug classes** | [Use-after-free](../../TOPICS.md#bug_classes-use-after-free) |
+| **Techniques** | [Memory tagging (MTE)](../../TOPICS.md#techniques-mte) |
+| **Keywords** | `pixel-8`, `arm`, `chrome` |
+| **Series** | [MTE As Implemented](../../README.md#series-mte-as-implemented) — part 5 of 5 · ← [previous part](../../posts/2023/214-2023-08-summary-mte-as-implemented.md) |
+| **Original post** | https://projectzero.google/2023/11/first-handset-with-mte-on-market.html |
 
-## Resumo
+## Summary
 
-Com o Pixel 8, o MTE fica disponível em produção; Mark Brand mostra como habilitar MTE no sistema e no Chrome e os resultados de uso diário.
+With the Pixel 8, MTE becomes available in production; Mark Brand shows how to enable MTE system-wide and in Chrome, and the results of daily use.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Habilitar MTE em Android
-- [ ] MTE no Chrome
-- [ ] Bugs encontrados no uso
+- [ ] Enabling MTE on Android
+- [ ] MTE in Chrome
+- [ ] Bugs found through daily use
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Azeria Labs: ARM assembly & exploitation](https://azeria-labs.com/writing-arm-assembly-part-1/) — Beginner-friendly ARM/AArch64 assembly and exploitation basics — a prerequisite for iOS and Android posts. <sub>course · beginner</sub>
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+
+## Read first
+
+- [🟢 214 Summary: MTE As Implemented](../../posts/2023/214-2023-08-summary-mte-as-implemented.md "Summary: MTE As Implemented")
+- [🔴 212 MTE As Implemented, Part 2: Mitigation Case Studies](../../posts/2023/212-2023-08-mte-as-implemented-part-2-mitigation.md "MTE As Implemented, Part 2: Mitigation Case Studies")
+
+## Read next (later posts that cite this one)
+
+- [🟢 247 A 0-click exploit chain for the Pixel 9 Part 3: Where do we go from here?](../../posts/2026/247-2026-01-pixel-0-click-part-3.md "A 0-click exploit chain for the Pixel 9 Part 3: Where do we go from here?")
+
+<details><summary>Sections of the original post</summary>
 
 - Introduction
 - Disclaimer
@@ -32,16 +55,11 @@ Com o Pixel 8, o MTE fica disponível em produção; Mark Brand mostra como habi
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Pixel 8 / Pixel 8 Pro](https://blog.google/products/pixel/google-pixel-8-pro/)
 
-
-## Posts do Project Zero citados neste post
-
-- [212 — MTE As Implemented, Part 2: Mitigation Case Studies](212-2023-08-mte-as-implemented-part-2-mitigation.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2023/216-2023-10-an-analysis-of-an-in-the-wild-ios-safari-sandbox-escape.md) · [Next post →](../../posts/2024/218-2024-04-the-windows-registry-adventure-1.md)

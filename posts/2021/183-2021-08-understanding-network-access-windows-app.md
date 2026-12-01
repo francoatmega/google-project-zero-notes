@@ -1,27 +1,44 @@
-# Understanding Network Access in Windows AppContainers
+# 183 · Understanding Network Access in Windows AppContainers
 
-> **Acesso à rede em AppContainers Windows**
+🇧🇷 [Leia em português](183-2021-08-understanding-network-access-windows-app.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 183 |
-| Data | 2021-08-19 |
-| Autor | James Forshaw |
-| Tamanho | ~8148 palavras (~35 min de leitura) |
-| Tags | `Windows`, `firewall`, `AppContainer`, `sandbox` |
-| Link | https://projectzero.google/2021/08/understanding-network-access-windows-app.html |
+| **Date** | 2021-08-19 |
+| **Author** | James Forshaw |
+| **Reading time** | ~35 min (8076 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [Network stack & protocols](../../TOPICS.md#components-network), [Sandbox](../../TOPICS.md#components-sandbox) |
+| **Bug classes** | [Logic bug](../../TOPICS.md#bug_classes-logic-bug) |
+| **Techniques** | [Sandbox escape](../../TOPICS.md#techniques-sandbox-escape), [Reverse engineering](../../TOPICS.md#techniques-reverse-engineering) |
+| **Keywords** | `wfp`, `windows-filtering-platform`, `appcontainer`, `firewall`, `capabilities` |
+| **Original post** | https://projectzero.google/2021/08/understanding-network-access-windows-app.html |
 
-## Resumo
+## Summary
 
-Arquitetura do Windows Filtering Platform (layers, filters, callout drivers) e como capabilities restringem rede em AppContainers, com bugs encontrados.
+The architecture of the Windows Filtering Platform (layers, filters, callout drivers) and how capabilities restrict networking in AppContainers, with bugs found.
 
-## Tópicos para estudar
+## Study checklist
 
 - [ ] Windows Filtering Platform
 - [ ] AppContainer capabilities
-- [ ] Inspeção de configuração de firewall
+- [ ] Inspecting firewall configuration
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [sandbox-attacksurface-analysis-tools / NtObjectManager (Project Zero)](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools) — PowerShell module and tools to inspect tokens, objects, RPC/COM servers and what a sandboxed process can reach. <sub>tool · intermediate</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+
+**Project Zero tools used in this post:**
+
+- [googleprojectzero/sandbox-attacksurface-analysis-tools](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools) — NtObjectManager and tools to analyse Windows sandboxes, tokens, RPC and COM.
+
+<details><summary>Sections of the original post</summary>
 
 - Windows Firewall Architecture Primer
 - Layers, Sublayers and Filters
@@ -38,12 +55,11 @@ Arquitetura do Windows Filtering Platform (layers, filters, callout drivers) e c
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Find wfp callouts](https://codemachine.com/articles/find_wfp_callouts.html)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2021/182-2021-06-an-epyc-escape-case-study-of-kvm.md) · [Next post →](../../posts/2021/184-2021-09-fuzzing-closed-source-javascript.md)

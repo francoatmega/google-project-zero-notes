@@ -1,0 +1,96 @@
+{
+  "id": 199,
+  "file": "199-2022-06-curious-case-carrier-app",
+  "title": "The curious tale of a fake Carrier.app",
+  "title_pt": "A curiosa história de um Carrier.app falso",
+  "date": "2022-06-23",
+  "author": "Ian Beer",
+  "words": 4608,
+  "url": "https://projectzero.google/2022/06/curious-case-carrier-app.html",
+  "kind": "itw",
+  "difficulty": "advanced",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "kernel",
+    "firmware"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "dcp",
+    "display-coprocessor",
+    "carrier-app",
+    "malware"
+  ],
+  "cves": [
+    "CVE-2021-30983"
+  ],
+  "summary": {
+    "en": "A fake carrier app distributed outside the App Store exploited a bug in the iOS DCP (display coprocessor) driver.",
+    "pt": "App falso de operadora distribuído fora da App Store explorava bug no driver DCP (display coprocessor) do iOS."
+  },
+  "topics": {
+    "en": [
+      "Distribution via enterprise/carrier",
+      "Display Co-Processor",
+      "Driver exploitation"
+    ],
+    "pt": [
+      "Distribuição via enterprise/carrier",
+      "Display Co-Processor",
+      "Exploração de driver"
+    ]
+  },
+  "sections": [
+    "App structure",
+    "Something's missing? Or am I missing something?",
+    "DCP?",
+    "Setting the stage",
+    "My kingdom for a .dSYM!",
+    "Day 1; Instruction 1",
+    "Object structure",
+    "Exploit flow",
+    "Exploit flow: the other side",
+    "Memory Mapping",
+    "SetBlock_Impl",
+    "sudo make me a DART mapping",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "SP20608 Apple M1 System on Chip Sample",
+      "url": "https://www.systemplus.fr/wp-content/uploads/2020/12/SP20608-Apple-M1-System-on-Chip-Sample.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "TAG has published an additional post with more details around the targeting and the actor",
+      "url": "https://blog.google/threat-analysis-group/italian-spyware-vendor-targets-users-in-italy-and-kazakhstan/"
+    },
+    {
+      "kind": "blog",
+      "label": "Progress report august 2021",
+      "url": "https://asahilinux.org/2021/08/progress-report-august-2021/"
+    },
+    {
+      "kind": "blog",
+      "label": "September 2021",
+      "url": "https://asahilinux.org/2021/10/progress-report-september-2021/"
+    },
+    {
+      "kind": "blog",
+      "label": "Tech Insights",
+      "url": "https://www.techinsights.com/blog/two-new-apple-socs-two-market-events-apple-a14-and-m1"
+    }
+  ],
+  "cites": [
+    79,
+    193
+  ]
+}

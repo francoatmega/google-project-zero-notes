@@ -1,0 +1,114 @@
+{
+  "id": 216,
+  "file": "216-2023-10-an-analysis-of-an-in-the-wild-ios-safari-sandbox-escape",
+  "title": "An analysis of an in-the-wild iOS Safari WebContent to GPU Process exploit",
+  "title_pt": "Exploit ITW iOS: WebContent → processo GPU",
+  "date": "2023-10-13",
+  "author": "Ian Beer",
+  "words": 12756,
+  "url": "https://projectzero.google/2023/10/an-analysis-of-an-in-the-wild-ios-safari-sandbox-escape.html",
+  "kind": "itw",
+  "difficulty": "advanced",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "browser",
+    "gpu",
+    "ipc",
+    "kernel"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "sandbox-escape",
+    "exploit-chain"
+  ],
+  "keywords": [
+    "safari",
+    "webcontent",
+    "gpu-process",
+    "mach-messages",
+    "applem2scalercscdriver"
+  ],
+  "cves": [
+    "CVE-2023-28205",
+    "CVE-2023-28206",
+    "CVE-2023-32409"
+  ],
+  "summary": {
+    "en": "Ian Beer analyses an ITW exploit stage that, from the Safari renderer, attacks the GPU process and builds IPCs implemented in JS to reach the kernel (AppleM2ScalerCSCDriver).",
+    "pt": "Ian Beer analisa estágio de exploit ITW que, a partir do renderer do Safari, ataca o GPU process e cria IPCs implementadas em JS para alcançar o kernel (AppleM2ScalerCSCDriver)."
+  },
+  "topics": {
+    "en": [
+      "Safari process architecture",
+      "Mach messages and custom IPC",
+      "Pivot from renderer to GPU process to kernel"
+    ],
+    "pt": [
+      "Arquitetura de processos do Safari",
+      "Mach messages e IPC customizados",
+      "Pivot renderer → GPU process → kernel"
+    ]
+  },
+  "sections": [
+    "By Ian Beer",
+    "Setting the stage",
+    "Part I - Mysterious Messages",
+    "Down the rabbit hole",
+    "The path less trodden",
+    "Finding a way",
+    "Defining features",
+    "A pattern appears",
+    "A strange argument",
+    "Buffer lifecycles",
+    "Buffer origins",
+    "mapAsync",
+    "unmap",
+    "Destination unknown?",
+    "To the core...",
+    "Groom 2",
+    "Overflow 1",
+    "IPC 1 - MapAsync",
+    "IPC 2 - Unmap",
+    "IPC 3 - DrawNativeImage",
+    "IPC 4 - CreateCDM",
+    "Over and over - arbitrary read",
+    "Arbitrary read IPC 1 & 2: MapAsync/Unmap",
+    "Arbitrary read IPC 3: SetCTM",
+    "Arbitrary read IPC 4: FillRect"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Very useful helper functions",
+      "url": "http://www.phrack.org/issues/70/3.html#article"
+    },
+    {
+      "kind": "paper",
+      "label": "Thomas Dullien's weird machines paper",
+      "url": "https://ieeexplore.ieee.org/document/8226852"
+    },
+    {
+      "kind": "talk",
+      "label": "Heapple Pie presentation",
+      "url": "https://www.synacktiv.com/ressources/Sthack_2018_Heapple_Pie.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Understanding apples binary property list format 281e6da00dbd",
+      "url": "https://medium.com/@karaiskc/understanding-apples-binary-property-list-format-281e6da00dbd"
+    },
+    {
+      "kind": "blog",
+      "label": "See no eval runtime code execution objc",
+      "url": "https://codecolor.ist/2021/01/16/see-no-eval-runtime-code-execution-objc/"
+    }
+  ],
+  "cites": [
+    133,
+    193
+  ]
+}

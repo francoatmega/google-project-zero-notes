@@ -1,27 +1,56 @@
-# The More You Know, The More You Know You Don’t Know
+# 196 · The More You Know, The More You Know You Don’t Know
 
-> **The More You Know... 0-days ITW em 2021**
+🇧🇷 [Leia em português](196-2022-04-the-more-you-know-more-you-know-you.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 196 |
-| Data | 2022-04-19 |
-| Autor | Maddie Stone |
-| Tamanho | ~6186 palavras (~27 min de leitura) |
-| Tags | `ITW`, `análise anual` |
-| Link | https://projectzero.google/2022/04/the-more-you-know-more-you-know-you.html |
+| **Date** | 2022-04-19 |
+| **Author** | Maddie Stone |
+| **Reading time** | ~26 min (5925 words) |
+| **Type** | In-the-wild analysis |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Techniques** | [Variant analysis](../../TOPICS.md#techniques-variant-analysis) |
+| **Keywords** | `0day-itw`, `year-in-review`, `2021` |
+| **CVEs** | [CVE-2021-21166](https://www.cve.org/CVERecord?id=CVE-2021-21166), [CVE-2021-26411](https://www.cve.org/CVERecord?id=CVE-2021-26411), [CVE-2021-30632](https://www.cve.org/CVERecord?id=CVE-2021-30632), [CVE-2021-30860](https://www.cve.org/CVERecord?id=CVE-2021-30860), [CVE-2021-30869](https://www.cve.org/CVERecord?id=CVE-2021-30869), [CVE-2021-33742](https://www.cve.org/CVERecord?id=CVE-2021-33742), [CVE-2021-40444](https://www.cve.org/CVERecord?id=CVE-2021-40444), [CVE-2021-42321](https://www.cve.org/CVERecord?id=CVE-2021-42321) |
+| **Series** | [In-the-wild 0-day year in review](../../README.md#series-itw-year-review) — part 3 of 4 · ← [previous part](../../posts/2021/176-2021-02-deja-vu-lnerability.md) · [next part](../../posts/2022/200-2022-06-2022-0-day-in-wild-exploitationso-far.md) → |
+| **Original post** | https://projectzero.google/2022/04/the-more-you-know-more-you-know-you.html |
 
-## Resumo
+## Summary
 
-2021 foi recorde em 0-days ITW detectados (58); mais detecção e disclosure, mas técnicas antigas e bugs semelhantes.
+2021 was a record year for detected ITW 0-days (58); more detection and disclosure, but old techniques and similar bugs.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Tendências de 2021
-- [ ] Classes de bugs repetidas
-- [ ] Por plataforma
+- [ ] 2021 trends
+- [ ] Repeated bug classes
+- [ ] By platform
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [0days In-the-Wild root cause analyses (Project Zero)](https://googleprojectzero.github.io/0days-in-the-wild/) — Project Zero's tracker and RCAs of every detected ITW 0-day — perfect for practising root cause and variant analysis. <sub>reading · intermediate</sub>
+
+**Project Zero tools used in this post:**
+
+- [googleprojectzero/0days-in-the-wild](https://github.com/googleprojectzero/0days-in-the-wild) — Data and root cause analyses of 0-days exploited in the wild.
+
+## Read first
+
+- [🔴 104 voucher_swap: Exploiting MIG reference counting in iOS 12](../../posts/2019/104-2019-01-voucherswap-exploiting-mig-reference.md "voucher_swap: Exploiting MIG reference counting in iOS 12")
+- [🔴 122 In-the-wild iOS Exploit Chain 5](../../posts/2019/122-2019-08-in-wild-ios-exploit-chain-5.md "In-the-wild iOS Exploit Chain 5")
+- [🟢 148 Detection Deficit: A Year in Review of 0-days Used In-The-Wild in 2019](../../posts/2020/148-2020-07-detection-deficit-year-in-review-of-0.md "Detection Deficit: A Year in Review of 0-days Used In-The-Wild in 2019")
+- [🔴 160 Attacking the Qualcomm Adreno GPU](../../posts/2020/160-2020-09-attacking-qualcomm-adreno-gpu.md "Attacking the Qualcomm Adreno GPU")
+- [🟡 176 Déjà vu-lnerability](../../posts/2021/176-2021-02-deja-vu-lnerability.md "Déjà vu-lnerability")
+- [🔴 189 A deep dive into an NSO zero-click iMessage exploit: Remote Code Execution](../../posts/2021/189-2021-12-a-deep-dive-into-nso-zero-click.md "A deep dive into an NSO zero-click iMessage exploit: Remote Code Execution")
+- [🔴 193 FORCEDENTRY: Sandbox Escape](../../posts/2022/193-2022-03-forcedentry-sandbox-escape.md "FORCEDENTRY: Sandbox Escape")
+
+## Read next (later posts that cite this one)
+
+- [🟢 200 2022 0-day In-the-Wild Exploitation…so far](../../posts/2022/200-2022-06-2022-0-day-in-wild-exploitationso-far.md "2022 0-day In-the-Wild Exploitation…so far")
+
+<details><summary>Sections of the original post</summary>
 
 - Executive Summary
 - A Record Year for In-the-Wild 0-days
@@ -44,18 +73,18 @@
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
 - [TiYunZong: An Exploit Chain to Remotely Root Modern Android Devices](https://github.com/secmob/TiYunZong-An-Exploit-Chain-to-Remotely-Root-Modern-Android-Devices/blob/master/us-20-Gong-TiYunZong-An-Exploit-Chain-to-Remotely-Root-Modern-Android-Devices-wp.pdf)
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [CVE-2016-4654](https://www.blackhat.com/docs/us-16/materials/us-16-Wang-Pangu-9-Internals.pdf)
 - [Presented on this vulnerability at zer0con 2021](https://github.com/wangtielei/Slides/blob/main/zer0con21.pdf)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [About the pegasus project](https://forbiddenstories.org/about-the-pegasus-project/)
 - [Hooking candiru another mercenary spyware vendor comes into focus](https://citizenlab.ca/2021/07/hooking-candiru-another-mercenary-spyware-vendor-comes-into-focus/)
@@ -70,7 +99,7 @@
 - [Exclusive us state department phones hacked with israeli company spyware sources 2021 12 03](https://www.reuters.com/technology/exclusive-us-state-department-phones-hacked-with-israeli-company-spyware-sources-2021-12-03/)
 - [Update campaign targeting security researchers](https://blog.google/threat-analysis-group/update-campaign-targeting-security-researchers/)
 
-**Root Cause Analysis / material do próprio PZ**
+**Project Zero RCA / material**
 
 - [0-Day Exploit Root Cause Analyses](https://googleprojectzero.github.io/0days-in-the-wild/rca.html)
 - [CVE-2021-30632](https://googleprojectzero.github.io/0days-in-the-wild//0day-RCAs/2021/CVE-2021-30632.html)
@@ -93,16 +122,5 @@
 - [CVE-2021-1048](https://googleprojectzero.github.io/0days-in-the-wild//0day-RCAs/2021/CVE-2021-1048.html)
 - [CVE-2021-26855](https://googleprojectzero.github.io/0days-in-the-wild//0day-RCAs/2021/CVE-2021-26855.html)
 
-
-## Posts do Project Zero citados neste post
-
-- [104 — voucher_swap: Exploiting MIG reference counting in iOS 12](../2019/104-2019-01-voucherswap-exploiting-mig-reference.md)
-- [122 — In-the-wild iOS Exploit Chain 5](../2019/122-2019-08-in-wild-ios-exploit-chain-5.md)
-- [148 — Detection Deficit: A Year in Review of 0-days Used In-The-Wild in 2019](../2020/148-2020-07-detection-deficit-year-in-review-of-0.md)
-- [160 — Attacking the Qualcomm Adreno GPU](../2020/160-2020-09-attacking-qualcomm-adreno-gpu.md)
-- [176 — Déjà vu-lnerability](../2021/176-2021-02-deja-vu-lnerability.md)
-- [189 — A deep dive into an NSO zero-click iMessage exploit: Remote Code Execution](../2021/189-2021-12-a-deep-dive-into-nso-zero-click.md)
-- [193 — FORCEDENTRY: Sandbox Escape](193-2022-03-forcedentry-sandbox-escape.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2022/195-2022-04-cve-2021-1782-ios-in-wild-vulnerability.md) · [Next post →](../../posts/2022/197-2022-05-release-of-technical-report-into-amd.md)

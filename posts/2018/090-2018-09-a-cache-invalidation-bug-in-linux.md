@@ -1,28 +1,46 @@
-# A cache invalidation bug in Linux memory management
+# 090 · A cache invalidation bug in Linux memory management
 
-> **Bug de invalidação de cache na gerência de memória do Linux**
+🇧🇷 [Leia em português](090-2018-09-a-cache-invalidation-bug-in-linux.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 090 |
-| Data | 2018-09-26 |
-| Autor | Jann Horn |
-| Tamanho | ~4028 palavras (~18 min de leitura) |
-| Tags | `Linux kernel`, `UAF`, `VMA`, `mm` |
-| Link | https://projectzero.google/2018/09/a-cache-invalidation-bug-in-linux.html |
+| **Date** | 2018-09-26 |
+| **Author** | Jann Horn |
+| **Reading time** | ~18 min (4028 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [Linux](../../TOPICS.md#platforms-linux) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel) |
+| **Bug classes** | [Use-after-free](../../TOPICS.md#bug_classes-use-after-free), [Integer overflow / truncation](../../TOPICS.md#bug_classes-integer-overflow) |
+| **Techniques** | [Privilege escalation](../../TOPICS.md#techniques-privesc), [KASLR bypass](../../TOPICS.md#techniques-kaslr-bypass) |
+| **Keywords** | `vmacache`, `vma`, `mm`, `dmesg`, `jop` |
+| **CVEs** | [CVE-2018-17182](https://www.cve.org/CVERecord?id=CVE-2018-17182) |
+| **Original post** | https://projectzero.google/2018/09/a-cache-invalidation-bug-in-linux.html |
 
-## Resumo
+## Summary
 
-Exploração do CVE-2018-17182 (vmacache sequence number overflow) causando UAF em VMAs, com leak via dmesg e JOP.
+Exploitation of CVE-2018-17182 (vmacache sequence number overflow) causing a UAF on VMAs, with a leak via dmesg and JOP.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] vmacache e sequence numbers
-- [ ] UAF de VMA
+- [ ] vmacache and sequence numbers
+- [ ] VMA use-after-free
 - [ ] Leaks via dmesg/WARN
-- [ ] JOP no kernel
+- [ ] Kernel JOP
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [PAWNYABLE: Linux kernel exploitation](https://pawnyable.cafe/linux-kernel/) — Step-by-step Linux kernel exploitation course with QEMU images: stack/heap overflows, UAF, races, SMEP/SMAP/KPTI bypass. <sub>course · intermediate</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+- [Learning Linux kernel exploitation (lkmidas)](https://lkmidas.github.io/posts/20210123-linux-kernel-pwn-part-1/) — Classic blog series solving a kernel CTF challenge while adding one mitigation at a time (SMEP, SMAP, KPTI, KASLR). <sub>reading · intermediate</sub>
+
+## Read next (later posts that cite this one)
+
+- [🔴 185 How a simple Linux kernel memory corruption bug can lead to complete system compromise](../../posts/2021/185-2021-10-how-simple-linux-kernel-memory.md "How a simple Linux kernel memory corruption bug can lead to complete system compromise")
+
+<details><summary>Sections of the original post</summary>
 
 - The bug
 - Reachability and Impact
@@ -36,12 +54,11 @@ Exploração do CVE-2018-17182 (vmacache sequence number overflow) causando UAF 
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [CVE 2018 17182](https://people.canonical.com/~ubuntu-security/cve/2018/CVE-2018-17182.html)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2018/089-2018-09-oatmeal-on-universal-cereal-bus.md) · [Next post →](../../posts/2018/091-2018-10-365-days-later-finding-and-exploiting.md)

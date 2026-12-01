@@ -1,0 +1,78 @@
+{
+  "id": 110,
+  "file": "110-2019-04-virtually-unlimited-memory-escaping",
+  "title": "Virtually Unlimited Memory: Escaping the Chrome Sandbox",
+  "title_pt": "Virtually Unlimited Memory: escapando do sandbox do Chrome",
+  "date": "2019-04-11",
+  "author": "Mark Brand",
+  "words": 3768,
+  "url": "https://projectzero.google/2019/04/virtually-unlimited-memory-escaping.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "browser",
+    "ipc",
+    "sandbox"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "info-leak"
+  ],
+  "techniques": [
+    "sandbox-escape",
+    "exploit-chain",
+    "aslr-bypass"
+  ],
+  "keywords": [
+    "chrome",
+    "mojo",
+    "browser-process",
+    "full-chain"
+  ],
+  "cves": [
+    "CVE-2019-5782"
+  ],
+  "summary": {
+    "en": "Mark Brand builds a full Chrome chain: a renderer bug plus a UAF in the browser process via Mojo, with steps for trigger, replacement, info leaks and ASLR bypass.",
+    "pt": "Mark Brand constrói full chain do Chrome: bug de renderer + UAF no browser process via Mojo, com passos de trigger, substituição, info leaks e bypass de ASLR."
+  },
+  "topics": {
+    "en": [
+      "Mojo IPC and privileged interfaces",
+      "UAF in the browser process",
+      "Chained info leaks",
+      "Full chain from renderer to browser"
+    ],
+    "pt": [
+      "Mojo IPC e interfaces privilegiadas",
+      "UAF no browser process",
+      "Info leaks em sequência",
+      "Full chain renderer → browser"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Getting started",
+    "Exploiting the renderer",
+    "Talking to the Browser Process",
+    "The bug",
+    "Step 1: A Trigger",
+    "Step 2: Replacement",
+    "Step 3: Information Leak",
+    "Step 4: Information Leak (round #2)",
+    "Step 5: ASLR Bypass",
+    "Roadmap",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Important abstractions and data structures",
+      "url": "https://www.chromium.org/developers/coding-style/important-abstractions-and-data-structures"
+    }
+  ],
+  "cites": []
+}

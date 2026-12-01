@@ -1,0 +1,50 @@
+{
+  "id": 214,
+  "file": "214-2023-08-summary-mte-as-implemented",
+  "title": "Summary: MTE As Implemented",
+  "title_pt": "Resumo: MTE na prática",
+  "date": "2023-08-02",
+  "author": "Mark Brand",
+  "words": 417,
+  "url": "https://projectzero.google/2023/08/summary-mte-as-implemented.html",
+  "kind": "mitigation",
+  "difficulty": "beginner",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "kernel",
+    "os-services"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "mte"
+  ],
+  "keywords": [
+    "arm",
+    "conclusions",
+    "mte-as-implemented"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Series conclusions: despite its limitations, MTE was the most promising path to improve C/C++ security in 2023, especially in SYNC mode.",
+    "pt": "Conclusões da série: apesar das limitações, MTE é o caminho mais promissor para melhorar a segurança de C/C++ em 2023, especialmente em modo SYNC."
+  },
+  "topics": {
+    "en": [
+      "Overall effectiveness of MTE",
+      "Configuration recommendations"
+    ],
+    "pt": [
+      "Efetividade geral do MTE",
+      "Recomendações de configuração"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": [
+    211,
+    212,
+    213
+  ]
+}

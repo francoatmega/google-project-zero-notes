@@ -1,28 +1,48 @@
-# A Token’s Tale
+# 014 · A Token’s Tale
 
-> **A Token's Tale - por que escrevemos PoCs**
+🇧🇷 [Leia em português](014-2015-02-a-tokens-tale.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 014 |
-| Data | 2015-02-09 |
-| Autor | James Forshaw currently impersonating NT AUTHORITY |
-| Tamanho | ~3474 palavras (~15 min de leitura) |
-| Tags | `Windows`, `tokens`, `impersonation`, `EoP` |
-| Link | https://projectzero.google/2015/02/a-tokens-tale_9.html |
+| **Date** | 2015-02-09 |
+| **Author** | James Forshaw currently impersonating NT AUTHORITY |
+| **Reading time** | ~15 min (3474 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [OS services & daemons](../../TOPICS.md#components-os-services) |
+| **Bug classes** | [Logic bug](../../TOPICS.md#bug_classes-logic-bug) |
+| **Techniques** | [Token abuse](../../TOPICS.md#techniques-token-abuse), [Privilege escalation](../../TOPICS.md#techniques-privesc) |
+| **Keywords** | `tokens`, `impersonation`, `reporting` |
+| **CVEs** | [CVE-2015-0002](https://www.cve.org/CVERecord?id=CVE-2015-0002) |
+| **Original post** | https://projectzero.google/2015/02/a-tokens-tale_9.html |
 
-## Resumo
+## Summary
 
-Forshaw mostra, a partir de um bug de impersonation em tokens do Windows, por que o Project Zero investe em provas de conceito completas: o processo de reportar, provar explorabilidade por experimentação e transformar um bug aparentemente trivial em EoP real.
+Starting from a Windows token impersonation bug, Forshaw shows why Project Zero invests in full proofs of concept: the reporting process, proving exploitability through experimentation, and turning a seemingly trivial bug into a real EoP.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Tokens do Windows e níveis de impersonation
-- [ ] Processo de report e escrita de PoC
-- [ ] Experimentação para provar explorabilidade
-- [ ] EoP para SYSTEM
+- [ ] Windows tokens and impersonation levels
+- [ ] Reporting and writing a PoC
+- [ ] Experimentation to prove exploitability
+- [ ] EoP to SYSTEM
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [sandbox-attacksurface-analysis-tools / NtObjectManager (Project Zero)](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools) — PowerShell module and tools to inspect tokens, objects, RPC/COM servers and what a sandboxed process can reach. <sub>tool · intermediate</sub>
+- [FuzzySecurity Windows exploit development tutorials](https://www.fuzzysecurity.com/tutorials.html) — Classic Windows exploit development tutorials: SEH, egghunters, heap spraying and HEVD kernel exploitation. <sub>reading · beginner</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+
+## Read first
+
+- [🔴 010 pwn4fun Spring 2014 - Safari - Part II](../../posts/2014/010-2014-11-pwn4fun-spring-2014-safari-part-ii.md "pwn4fun Spring 2014 - Safari - Part II")
+- [🟡 012 Finding and exploiting ntpd vulnerabilities](../../posts/2015/012-2015-01-finding-and-exploiting-ntpd.md "Finding and exploiting ntpd vulnerabilities")
+- [🔴 013 Exploiting NVMAP to escape the Chrome sandbox - CVE-2014-5332](../../posts/2015/013-2015-01-exploiting-nvmap-to-escape-chrome.md "Exploiting NVMAP to escape the Chrome sandbox - CVE-2014-5332")
+
+<details><summary>Sections of the original post</summary>
 
 - Reporting a Vulnerability
 - Writing up a Report
@@ -36,11 +56,5 @@ Forshaw mostra, a partir de um bug de impersonation em tokens do Windows, por qu
 
 </details>
 
-## Posts do Project Zero citados neste post
-
-- [010 — pwn4fun Spring 2014 - Safari - Part II](../2014/010-2014-11-pwn4fun-spring-2014-safari-part-ii.md)
-- [012 — Finding and exploiting ntpd vulnerabilities](012-2015-01-finding-and-exploiting-ntpd.md)
-- [013 — Exploiting NVMAP to escape the Chrome sandbox - CVE-2014-5332](013-2015-01-exploiting-nvmap-to-escape-chrome.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2015/013-2015-01-exploiting-nvmap-to-escape-chrome.md) · [Next post →](../../posts/2015/015-2015-02-exploitingscve-2015-0318sinsflash.md)

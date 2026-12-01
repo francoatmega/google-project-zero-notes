@@ -1,0 +1,55 @@
+{
+  "id": 3,
+  "file": "003-2014-07-mac-os-x-and-iphone-sandbox-escapes",
+  "title": "Mac OS X and iPhone sandbox escapes",
+  "title_pt": "Sandbox escapes no OS X/iOS",
+  "date": "2014-07-30",
+  "author": "Chris Evans",
+  "words": 361,
+  "url": "https://projectzero.google/2014/07/mac-os-x-and-iphone-sandbox-escapes.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "macos",
+    "ios"
+  ],
+  "components": [
+    "sandbox",
+    "kernel",
+    "ipc"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "sandbox-escape",
+    "code-review"
+  ],
+  "keywords": [
+    "iokit",
+    "bug-tracker",
+    "poc"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Short post explaining Project Zero's process for making bugs public after the patch, using as an example a batch of OS X and iOS sandbox escapes and kernel bugs fixed by Apple. Points to tracker issues with PoCs.",
+    "pt": "Post curto que explica o processo do Project Zero para tornar bugs públicos após o patch, usando como exemplo uma leva de sandbox escapes e bugs de kernel no OS X e iOS corrigidos pela Apple. Aponta as issues no tracker com PoCs."
+  },
+  "topics": {
+    "en": [
+      "How bugs are published after the patch",
+      "OS X/iOS sandbox escapes via privileged services",
+      "Kernel bugs (IOKit) reachable from the sandbox",
+      "Reading PoCs on the bug tracker as study material"
+    ],
+    "pt": [
+      "Processo de publicação de bugs após o patch",
+      "Sandbox escapes no OS X/iOS via serviços privilegiados",
+      "Bugs de kernel (IOKit) acessíveis a partir do sandbox",
+      "Ler PoCs no bug tracker como material de estudo"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": [
+    1
+  ]
+}

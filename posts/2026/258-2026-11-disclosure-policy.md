@@ -1,27 +1,35 @@
-# Policy and Disclosure: 2026 Edition
+# 258 · Policy and Disclosure: 2026 Edition
 
-> **Política e Disclosure: edição 2026 ("Full X")**
+🇧🇷 [Leia em português](258-2026-11-disclosure-policy.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 258 |
-| Data | 2026-11-13 |
-| Autor | Natalie Silvanovich |
-| Tamanho | ~1125 palavras (~5 min de leitura) |
-| Tags | `disclosure`, `política`, `AI` |
-| Link | https://projectzero.google/2026/11/disclosure-policy.html |
+| **Date** | 2026-11-13 |
+| **Author** | Natalie Silvanovich |
+| **Reading time** | ~5 min (1125 words) |
+| **Type** | Policy & process |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Keywords** | `disclosure`, `full-x`, `ai`, `llm` |
+| **Series** | [Policy and Disclosure](../../README.md#series-policy) — part 5 of 5 · ← [previous part](../../posts/2025/237-2025-07-reporting-transparency.md) |
+| **Original post** | https://projectzero.google/2026/11/disclosure-policy.html |
 
-## Resumo
+## Summary
 
-Com LLMs acelerando descoberta e exploração, o PZ adota "Full X": divulgação X dias após o report (90, depois 60, depois menos), sem soak time.
+With LLMs speeding up discovery and exploitation, PZ adopts "Full X": disclosure X days after the report (90, then 60, then less), with no soak time.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Impacto de IA no threat model
-- [ ] Fim do patch soak time
-- [ ] Automação da política
+- [ ] Impact of AI on the threat model
+- [ ] End of patch soak time
+- [ ] Automating the policy
 
-<details><summary>Seções do post original</summary>
+## Read first
+
+- [🟢 237 Policy and Disclosure: 2025 Edition](../../posts/2025/237-2025-07-reporting-transparency.md "Policy and Disclosure: 2025 Edition")
+- [🟢 256 How to fix a bug in a fix](../../posts/2026/256-2026-10-emergency-patching.md "How to fix a bug in a fix")
+
+<details><summary>Sections of the original post</summary>
 
 - Our new policy: “Full X”
 - Why reduce remediation time gradually?
@@ -31,9 +39,5 @@ Com LLMs acelerando descoberta e exploração, o PZ adota "Full X": divulgação
 
 </details>
 
-## Posts do Project Zero citados neste post
-
-- [256 — How to fix a bug in a fix](256-2026-10-emergency-patching.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2026/257-2026-10-fuzzing-v-AI.md) · [Next post →](../../posts/2026/259-2026-11-virtualbox-process-hardening.md)

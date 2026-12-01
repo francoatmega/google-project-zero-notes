@@ -1,0 +1,114 @@
+{
+  "id": 103,
+  "file": "103-2019-01-taking-page-from-kernels-book-tlb-issue",
+  "title": "Taking a page from the kernel's book: A TLB issue in mremap()",
+  "title_pt": "Problema de TLB em mremap() do Linux",
+  "date": "2019-01-17",
+  "author": "Jann Horn",
+  "words": 4762,
+  "url": "https://projectzero.google/2019/01/taking-page-from-kernels-book-tlb-issue.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "linux"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "logic-bug"
+  ],
+  "techniques": [
+    "privesc",
+    "page-table"
+  ],
+  "keywords": [
+    "tlb",
+    "mremap",
+    "mm",
+    "page-cache",
+    "dirty-cow"
+  ],
+  "cves": [
+    "CVE-2016-5195",
+    "CVE-2017-15588",
+    "CVE-2018-1038",
+    "CVE-2018-18281"
+  ],
+  "summary": {
+    "en": "Jann Horn explains late TLB flush bugs in kernels and exploits one in Linux mremap(), which allows access to already freed physical pages, using a page cache strategy.",
+    "pt": "Jann Horn explica bugs de TLB flush tardio em kernels e explora um no mremap() do Linux, que permite acesso a páginas físicas já liberadas, com estratégia via page cache."
+  },
+  "topics": {
+    "en": [
+      "TLBs and paging-structure caches",
+      "Memory management bugs (Dirty COW etc.)",
+      "Page allocator and page reuse",
+      "Forcing page cache reload and choosing a victim page"
+    ],
+    "pt": [
+      "TLBs e paging-structure caches",
+      "Bugs de memory management (Dirty COW etc.)",
+      "Page allocator e reuso de páginas",
+      "Forçar reload de page cache e escolher página vítima"
+    ]
+  },
+  "sections": [
+    "Introduction: Bugs in Memory Management code",
+    "Introduction: TLBs and paging-structure caches",
+    "Linux: mremap() TLB flush too late",
+    "The bug",
+    "Locks and preemption",
+    "The page allocator",
+    "Exploit strategy",
+    "Forcing page cache reloads",
+    "Picking a victim page",
+    "Putting it together",
+    "Timeline",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Intel Optimization Reference Manual",
+      "url": "https://www.intel.com/content/dam/www/public/us/en/documents/manuals/64-ia-32-architectures-optimization-manual.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Revanc ir cs 77",
+      "url": "https://www.cs.vu.nl/~herbertb/download/papers/revanc_ir-cs-77.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Lcjp13 ishimatsu",
+      "url": "https://events.static.linuxfound.org/sites/events/files/lcjp13_ishimatsu.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "arxiv.org/abs/1710.00551",
+      "url": "https://arxiv.org/abs/1710.00551"
+    },
+    {
+      "kind": "talk",
+      "label": "are coming (YouTube)",
+      "url": "https://www.youtube.com/watch?v=BxJm-Ujipcg"
+    },
+    {
+      "kind": "blog",
+      "label": "CVE-2018-1038",
+      "url": "http://blog.frizk.net/2018/03/total-meltdown.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Golang data races to break memory safety",
+      "url": "https://blog.stalkr.net/2015/04/golang-data-races-to-break-memory-safety.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Software Optimization Guides",
+      "url": "https://developer.amd.com/resources/developer-guides-manuals/"
+    }
+  ],
+  "cites": []
+}

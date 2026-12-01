@@ -1,0 +1,68 @@
+{
+  "id": 14,
+  "file": "014-2015-02-a-tokens-tale",
+  "title": "A Token’s Tale",
+  "title_pt": "A Token's Tale - por que escrevemos PoCs",
+  "date": "2015-02-09",
+  "author": "James Forshaw currently impersonating NT AUTHORITY",
+  "words": 3474,
+  "url": "https://projectzero.google/2015/02/a-tokens-tale_9.html",
+  "kind": "exploit",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "token-abuse",
+    "privesc"
+  ],
+  "keywords": [
+    "tokens",
+    "impersonation",
+    "reporting"
+  ],
+  "cves": [
+    "CVE-2015-0002"
+  ],
+  "summary": {
+    "en": "Starting from a Windows token impersonation bug, Forshaw shows why Project Zero invests in full proofs of concept: the reporting process, proving exploitability through experimentation, and turning a seemingly trivial bug into a real EoP.",
+    "pt": "Forshaw mostra, a partir de um bug de impersonation em tokens do Windows, por que o Project Zero investe em provas de conceito completas: o processo de reportar, provar explorabilidade por experimentação e transformar um bug aparentemente trivial em EoP real."
+  },
+  "topics": {
+    "en": [
+      "Windows tokens and impersonation levels",
+      "Reporting and writing a PoC",
+      "Experimentation to prove exploitability",
+      "EoP to SYSTEM"
+    ],
+    "pt": [
+      "Tokens do Windows e níveis de impersonation",
+      "Processo de report e escrita de PoC",
+      "Experimentação para provar explorabilidade",
+      "EoP para SYSTEM"
+    ]
+  },
+  "sections": [
+    "Reporting a Vulnerability",
+    "Writing up a Report",
+    "Proving Exploitability through Experimentation",
+    "Developing a Proof of Concept",
+    "Vulnerability Technical Details",
+    "Proving Trivial Exploitation",
+    "Improving the Proof-of-Concept",
+    "Final Bit of Fun",
+    "Conclusions"
+  ],
+  "references": [],
+  "cites": [
+    10,
+    12,
+    13
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": 158,
+  "file": "158-2020-09-jitsploitation-three",
+  "title": "JITSploitation III: Subverting Control Flow",
+  "title_pt": "JITSploitation III: subvertendo control flow",
+  "date": "2020-09-01",
+  "author": "Samuel Groß",
+  "words": 4458,
+  "url": "https://projectzero.google/2020/09/jitsploitation-three.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "js-engine",
+    "browser"
+  ],
+  "bug_classes": [
+    "jit-bug",
+    "race-condition"
+  ],
+  "techniques": [
+    "pac-bypass",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "aprr",
+    "jit-hardening",
+    "shellcode-less",
+    "jitsploitation"
+  ],
+  "cves": [
+    "CVE-2020-9802",
+    "CVE-2020-9870",
+    "CVE-2020-9910"
+  ],
+  "summary": {
+    "en": "Bypassing iOS JIT hardening (APRR, PAC): shellcode-less exploitation, races, unprotected code pointers, Mach messages and signal handlers.",
+    "pt": "Contornar hardenings de JIT do iOS (APRR, PAC): exploração sem shellcode, races, ponteiros de código não protegidos, Mach messages e signal handlers."
+  },
+  "topics": {
+    "en": [
+      "APRR and JIT write protection",
+      "PAC in userspace",
+      "Shellcode-less techniques"
+    ],
+    "pt": [
+      "APRR e JIT write-protect",
+      "PAC em userspace",
+      "Técnicas sem shellcode"
+    ]
+  },
+  "sections": [
+    "The Evolution of iOS JIT Hardenings",
+    "APRR",
+    "PAC",
+    "Summary",
+    "Bypassing The JIT Hardenings",
+    "Shellcode-less Exploitation",
+    "Race Conditions",
+    "Unprotected Code Pointers",
+    "Manipulating Mach Messages",
+    "Abusing Signal Handlers",
+    "Variants",
+    "Summary",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Attacking javascript engines",
+      "url": "http://www.phrack.org/papers/attacking_javascript_engines.html"
+    },
+    {
+      "kind": "paper",
+      "label": "Evolution of iOS mitigations",
+      "url": "https://papers.put.as/papers/ios/2019/Siguza_-_Mitigations.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Bulletproof JIT",
+      "url": "https://www.blackhat.com/docs/us-16/materials/us-16-Krstic.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "demonstrated in the past (YouTube)",
+      "url": "https://youtu.be/a0yPYpmUpIA"
+    },
+    {
+      "kind": "blog",
+      "label": "Introducing the b3 jit compiler",
+      "url": "https://webkit.org/blog/5852/introducing-the-b3-jit-compiler/"
+    },
+    {
+      "kind": "blog",
+      "label": "Mach msg header",
+      "url": "http://web.mit.edu/darwin/src/modules/xnu/osfmk/man/mach_msg_header.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Catch exception raise",
+      "url": "http://web.mit.edu/darwin/src/modules/xnu/osfmk/man/catch_exception_raise.html"
+    }
+  ],
+  "cites": [
+    105,
+    133,
+    157,
+    159
+  ]
+}

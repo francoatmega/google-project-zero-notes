@@ -1,0 +1,75 @@
+{
+  "id": 67,
+  "file": "067-2017-04-notes-on-windows-uniscribe-fuzzing",
+  "title": "Notes on Windows Uniscribe Fuzzing",
+  "title_pt": "Notas sobre fuzzing do Uniscribe",
+  "date": "2017-04-10",
+  "author": "Mateusz Jurczyk",
+  "words": 2681,
+  "url": "https://projectzero.google/2017/04/notes-on-windows-uniscribe-fuzzing.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "fonts"
+  ],
+  "bug_classes": [
+    "out-of-bounds",
+    "heap-overflow"
+  ],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "uniscribe",
+    "text-shaping",
+    "pageheap"
+  ],
+  "cves": [
+    "CVE-2016-7274",
+    "CVE-2017-0084",
+    "CVE-2017-0086",
+    "CVE-2017-0087",
+    "CVE-2017-0088",
+    "CVE-2017-0089",
+    "CVE-2017-0090",
+    "CVE-2017-0108"
+  ],
+  "summary": {
+    "en": "29 bugs in Uniscribe font code; the key was the fuzzing approach: corpus, mutation configuration and user-mode crash detection.",
+    "pt": "29 bugs em código de fontes do Uniscribe; diferencial foi a abordagem de fuzzing com corpus, configuração de mutação e detecção de crashes em user-mode."
+  },
+  "topics": {
+    "en": [
+      "Uniscribe and text shaping",
+      "Corpus, mutation and crash detection (PageHeap)"
+    ],
+    "pt": [
+      "Uniscribe e shaping de texto",
+      "Corpus, mutação e detecção de crashes (PageHeap)"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Results at a glance",
+    "Input corpus, mutation configuration and adjusting the test harness",
+    "Crash detection",
+    "Conclusions",
+    "References"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Microsoft windows loaduvstable heap based buffer overflow vulnerability",
+      "url": "http://blogs.flexerasoftware.com/secunia-research/2016/12/microsoft_windows_loaduvstable_heap_based_buffer_overflow_vulnerability.html"
+    }
+  ],
+  "cites": [
+    29,
+    36,
+    52,
+    54
+  ]
+}

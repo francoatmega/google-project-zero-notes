@@ -1,27 +1,39 @@
-# Android Messaging: A Few Bugs Short of a Chain
+# 107 · Android Messaging: A Few Bugs Short of a Chain
 
-> **Mensageiros Android: alguns bugs a menos de uma cadeia**
+🇧🇷 [Leia em português](107-2019-03-android-messaging-few-bugs-short-of.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 107 |
-| Data | 2019-03-07 |
-| Autor | Natalie Silvanovich |
-| Tamanho | ~1773 palavras (~8 min de leitura) |
-| Tags | `Android`, `messaging`, `research negativo` |
-| Link | https://projectzero.google/2019/03/android-messaging-few-bugs-short-of.html |
+| **Date** | 2019-03-07 |
+| **Author** | Natalie Silvanovich |
+| **Reading time** | ~8 min (1773 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Android](../../TOPICS.md#platforms-android) |
+| **Components** | [Messaging & video calls](../../TOPICS.md#components-messaging) |
+| **Techniques** | [Code review / auditing](../../TOPICS.md#techniques-code-review) |
+| **Keywords** | `messages`, `gmail`, `outlook`, `whatsapp`, `telegram`, `signal`, `negative-results` |
+| **Original post** | https://projectzero.google/2019/03/android-messaging-few-bugs-short-of.html |
 
-## Resumo
+## Summary
 
-Pesquisa em clientes de mensagens/email Android (Messages, Gmail, Outlook, WhatsApp, Telegram, Signal) que achou bugs mas não fechou uma cadeia; discute como escolhas de design afetam segurança.
+Research into Android messaging/email clients (Messages, Gmail, Outlook, WhatsApp, Telegram, Signal) that found bugs but did not complete a chain; discusses how design choices affect security.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Superfície de mensageiros Android
-- [ ] Design choices e segurança
-- [ ] Publicar pesquisas que não deram certo
+- [ ] Android messenger attack surface
+- [ ] Design choices and security
+- [ ] Publishing research that did not work out
 
-<details><summary>Seções do post original</summary>
+## Read first
+
+- [🟢 099 Adventures in Video Conferencing Part 4: What Didn't Work Out with WhatsApp](../../posts/2018/099-2018-12-adventures-in-video-conferencing-part-4.md "Adventures in Video Conferencing Part 4: What Didn't Work Out with WhatsApp")
+
+## Read next (later posts that cite this one)
+
+- [🟡 113 The Fully Remote Attack Surface of the iPhone](../../posts/2019/113-2019-08-the-fully-remote-attack-surface-of.md "The Fully Remote Attack Surface of the iPhone")
+
+<details><summary>Sections of the original post</summary>
 
 - Messages
 - Gmail
@@ -33,16 +45,11 @@ Pesquisa em clientes de mensagens/email Android (Messages, Gmail, Outlook, Whats
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
 - [OMTP VVM Specification v1 3 Final](http://www.omtp.org/OMTP_VVM_Specification_v1_3_Final.pdf)
 
-
-## Posts do Project Zero citados neste post
-
-- [099 — Adventures in Video Conferencing Part 4: What Didn't Work Out with WhatsApp](../2018/099-2018-12-adventures-in-video-conferencing-part-4.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2019/106-2019-02-the-curious-case-of-convexity-confusion.md) · [Next post →](../../posts/2019/108-2019-03-windows-kernel-logic-bug-class-access.md)

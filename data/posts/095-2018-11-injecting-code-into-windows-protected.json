@@ -1,0 +1,74 @@
+{
+  "id": 95,
+  "file": "095-2018-11-injecting-code-into-windows-protected",
+  "title": "Injecting Code into Windows Protected Processes using COM - Part 2",
+  "title_pt": "Injetando código em Protected Processes via COM - Parte 2",
+  "date": "2018-11-30",
+  "author": "James Forshaw",
+  "words": 4279,
+  "url": "https://projectzero.google/2018/11/injecting-code-into-windows-protected.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "os-services",
+    "ipc"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "com-abuse",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "protected-processes",
+    "com-remoting",
+    "docallback",
+    "werfaultsecure"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Extends the technique to full Protected Processes (PP-WindowsTCB) by abusing COM remoting internals (DoCallback) and WerFaultSecure.",
+    "pt": "Estende a técnica para Protected Processes completos (PP-WindowsTCB) abusando de internals de COM remoting (DoCallback) e WerFaultSecure."
+  },
+  "topics": {
+    "en": [
+      "COM remoting internals",
+      "IRundown::DoCallback",
+      "WerFaultSecure"
+    ],
+    "pt": [
+      "COM remoting internals",
+      "IRundown::DoCallback",
+      "WerFaultSecure"
+    ]
+  },
+  "sections": [
+    "Finding a New Target",
+    "Digging into COM Remoting Internals",
+    "Abusing DoCallback",
+    "Using WerFaultSecure for its Original Purpose",
+    "Putting it All Together",
+    "Wrapping Up"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "NoSuchCon about PPL",
+      "url": "http://www.nosuchcon.org/talks/2014/D3_05_Alex_ionescu_Breaking_protected_processes.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Windows Defender System Guard",
+      "url": "https://cloudblogs.microsoft.com/microsoftsecure/2018/04/19/introducing-windows-defender-system-guard-runtime-attestation/"
+    }
+  ],
+  "cites": [
+    11,
+    87,
+    92
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": 237,
+  "file": "237-2025-07-reporting-transparency",
+  "title": "Policy and Disclosure: 2025 Edition",
+  "title_pt": "Política e Disclosure: edição 2025 (transparência)",
+  "date": "2025-07-29",
+  "author": "Tim Willis",
+  "words": 757,
+  "url": "https://projectzero.google/2025/07/reporting-transparency.html",
+  "kind": "policy",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "disclosure",
+    "reporting-transparency",
+    "patch-gap"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "A \"Reporting Transparency\" trial: publicly disclosing that a bug was reported (vendor, product, date) right after reporting, to reduce the patch gap.",
+    "pt": "Teste de \"Reporting Transparency\": divulgar publicamente que um bug foi reportado (vendor, produto, data) logo após o report, para reduzir o patch gap."
+  },
+  "topics": {
+    "en": [
+      "Upstream patch gap",
+      "Reporting transparency"
+    ],
+    "pt": [
+      "Patch gap upstream",
+      "Transparência de reports"
+    ]
+  },
+  "sections": [
+    "The Trial: Reporting Transparency",
+    "Why the Change? Increased Transparency to Close the Gap",
+    "Will this help attackers?"
+  ],
+  "references": [],
+  "cites": []
+}

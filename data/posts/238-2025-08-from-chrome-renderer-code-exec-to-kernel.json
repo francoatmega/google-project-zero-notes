@@ -1,0 +1,94 @@
+{
+  "id": 238,
+  "file": "238-2025-08-from-chrome-renderer-code-exec-to-kernel",
+  "title": "From Chrome renderer code exec to kernel with MSG_OOB",
+  "title_pt": "Do renderer do Chrome ao kernel com MSG_OOB",
+  "date": "2025-08-08",
+  "author": "Jann Horn",
+  "words": 8208,
+  "url": "https://projectzero.google/2025/08/from-chrome-renderer-code-exec-to-kernel.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "linux"
+  ],
+  "components": [
+    "kernel",
+    "sandbox",
+    "browser"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "sandbox-escape",
+    "arbitrary-rw",
+    "privesc"
+  ],
+  "keywords": [
+    "msg-oob",
+    "unix-sockets",
+    "chrome-renderer",
+    "per-cpu"
+  ],
+  "cves": [
+    "CVE-2025-38236"
+  ],
+  "summary": {
+    "en": "Jann Horn finds CVE-2025-38236 in MSG_OOB on UNIX sockets (Linux 6.9+), reachable from the Chrome sandbox, and writes an exploit from the renderer to the kernel.",
+    "pt": "Jann Horn acha CVE-2025-38236 em MSG_OOB de sockets UNIX (Linux ≥6.9), alcançável do sandbox do Chrome, e escreve exploit do renderer até o kernel."
+  },
+  "topics": {
+    "en": [
+      "MSG_OOB on UNIX stream sockets",
+      "Read/write primitives",
+      "Per-cpu state",
+      "Sandbox attack surface reduction"
+    ],
+    "pt": [
+      "MSG_OOB em UNIX stream sockets",
+      "Primitivas de leitura/escrita",
+      "Estado per-cpu",
+      "Redução de superfície do sandbox"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Backstory: The feature",
+    "Backstory: The bug, and what led to it",
+    "The initial primitive",
+    "My exploit for this issue",
+    "Discarded strategy for using the write primitive: Pointer increment",
+    "Overall strategy",
+    "Dealing with per-cpu state",
+    "Setting up the read primitive - mostly boring spraying",
+    "Properties of the read primitive",
+    "Locating the kernel image",
+    "Using the read primitive to observe allocator state and other things",
+    "Finding a reallocation target: The magic of CONFIG_RANDOMIZE_KSTACK_OFFSET",
+    "Reallocating a SLUB page as a stack page, with arb-read assistance",
+    "Remaining prerequisites for using the write primitive",
+    "Selecting an OOB overwrite target",
+    "Detecting pipe_write() stack depth",
+    "Letting the reads in the increment primitive see the right data",
+    "Slowing down copy_from_iter()",
+    "Page table control",
+    "Takeaway: Chrome sandbox attack surface",
+    "Takeaway: Esoteric kernel features in core interfaces are an issue for browser sandboxes",
+    "Takeaway: probabilistic mitigations against attackers with arbitrary read",
+    "Takeaway: syzkaller fuzzing and complex data structures",
+    "Takeaway: copy_from_user() delays don’t require FUSE or userfaultfd"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "LSSEU2019 Exploiting race conditions on Linux",
+      "url": "https://static.sched.com/hosted_files/lsseu2019/04/LSSEU2019%20-%20Exploiting%20race%20conditions%20on%20Linux.pdf"
+    }
+  ],
+  "cites": [
+    51,
+    185,
+    206
+  ]
+}

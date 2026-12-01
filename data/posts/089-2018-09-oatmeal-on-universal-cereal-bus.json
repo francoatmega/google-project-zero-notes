@@ -1,0 +1,78 @@
+{
+  "id": 89,
+  "file": "089-2018-09-oatmeal-on-universal-cereal-bus",
+  "title": "OATmeal on the Universal Cereal Bus: Exploiting Android phones over USB",
+  "title_pt": "OATmeal na USB: explorando Android via USB",
+  "date": "2018-09-10",
+  "author": "Jann Horn",
+  "words": 4364,
+  "url": "https://projectzero.google/2018/09/oatmeal-on-universal-cereal-bus.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "os-services",
+    "filesystem",
+    "kernel"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "exploit-chain",
+    "privesc"
+  ],
+  "keywords": [
+    "usb",
+    "vold",
+    "vfat",
+    "selinux",
+    "physical-access",
+    "zygote"
+  ],
+  "cves": [
+    "CVE-2018-9445",
+    "CVE-2018-9488"
+  ],
+  "summary": {
+    "en": "Physical attack over USB against a locked Pixel 2: a bug in vold when mounting USB storage (vfat), followed by a zygote, vold, init, kernel chain, while dealing with SELinux.",
+    "pt": "Ataque físico via USB contra Pixel 2 bloqueado: bug em vold ao montar storage USB (vfat), seguido de cadeia por zygote → vold → init → kernel, lidando com SELinux."
+  },
+  "topics": {
+    "en": [
+      "USB attack surface on locked phones",
+      "A \"chameleonic\" USB mass storage device",
+      "Privilege chain on Android",
+      "SELinux and contexts"
+    ],
+    "pt": [
+      "Superfície de USB em telefones bloqueados",
+      "Dispositivo USB \"camaleão\" (mass storage)",
+      "Cadeia de privilégios no Android",
+      "SELinux e contextos"
+    ]
+  },
+  "sections": [
+    "The attack surface",
+    "The bug (part 1): Determining partition attributes",
+    "The bug (part 2): Mounting the filesystem",
+    "Exploitation: Chameleonic USB mass storage",
+    "Dealing with SELinux: Triggering the bug twice",
+    "Injecting into zygote",
+    "Crashing the system",
+    "From zygote to vold",
+    "From vold to init context",
+    "From init context to the kernel",
+    "Lessons learned"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Andrzej Pietrasiewicz's talk Make your own USB gadget",
+      "url": "https://events.static.linuxfound.org/sites/events/files/slides/LinuxConNA-Make-your-own-USB-gadget-Andrzej.Pietrasiewicz.pdf"
+    }
+  ],
+  "cites": []
+}

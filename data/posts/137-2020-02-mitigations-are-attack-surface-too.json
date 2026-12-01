@@ -1,0 +1,89 @@
+{
+  "id": 137,
+  "file": "137-2020-02-mitigations-are-attack-surface-too",
+  "title": "Mitigations are attack surface, too",
+  "title_pt": "Mitigações também são superfície de ataque",
+  "date": "2020-02-12",
+  "author": "Jann Horn",
+  "words": 5014,
+  "url": "https://projectzero.google/2020/02/mitigations-are-attack-surface-too.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "race-condition"
+  ],
+  "techniques": [
+    "race-winning",
+    "privesc"
+  ],
+  "keywords": [
+    "samsung",
+    "proca",
+    "vendor-kernel",
+    "upstream-patch-gap"
+  ],
+  "cves": [
+    "CVE-2018-17972"
+  ],
+  "summary": {
+    "en": "A memory corruption bug in a Samsung security module (PROCA) in the Galaxy A50 kernel, with an (unstable) exploit and an old infoleak fixed upstream but not on the device.",
+    "pt": "Bug de memory corruption em módulo de segurança da Samsung (PROCA) no kernel do Galaxy A50, com exploit (instável) e um infoleak antigo corrigido upstream mas não no device."
+  },
+  "topics": {
+    "en": [
+      "Vendor kernel modifications",
+      "Race conditions and widening the window",
+      "Upstream patches not propagated"
+    ],
+    "pt": [
+      "Modificações de vendor no kernel",
+      "Race conditions e alargamento de janela",
+      "Patches upstream não propagados"
+    ]
+  },
+  "sections": [
+    "Vendor-specific kernel modifications",
+    "Samsung's \"Process Authenticator\" (PROCA)",
+    "The subsystem",
+    "Two logic bugs",
+    "A memory safety bug",
+    "Becoming authenticated",
+    "Basic race scenario",
+    "Widening the race window",
+    "An unfixed infoleak from September 2018",
+    "Figuring out where preemption occurred",
+    "Bypassing PAN using the direct mapping of a user page",
+    "Spraying the heap",
+    "Getting arbitrary read/write",
+    "Doing something useful with the read/write",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "gave a talk about (YouTube)",
+      "url": "https://youtube.com/watch?v=MIJL5wLUtKE"
+    },
+    {
+      "kind": "blog",
+      "label": "The hashDoS attack at 28C3",
+      "url": "https://fahrplan.events.ccc.de/congress/2011/Fahrplan/events/4680.en.html"
+    },
+    {
+      "kind": "blog",
+      "label": "What stable kernel should i use",
+      "url": "http://www.kroah.com/log/blog/2018/08/24/what-stable-kernel-should-i-use/"
+    }
+  ],
+  "cites": [
+    103,
+    127
+  ]
+}

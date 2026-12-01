@@ -1,0 +1,66 @@
+{
+  "id": 1,
+  "file": "001-2014-07-announcing-project-zero",
+  "title": "Announcing Project Zero",
+  "title_pt": "Anúncio do Project Zero",
+  "date": "2014-07-15",
+  "author": "Chris Evans",
+  "words": 445,
+  "url": "https://projectzero.google/2014/07/announcing-project-zero.html",
+  "kind": "policy",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [],
+  "keywords": [
+    "project-zero",
+    "disclosure",
+    "history"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Launch post of Project Zero: Google creates a full-time team dedicated to finding 0-days in widely used software (not only Google's), aiming to significantly reduce the number of people harmed by targeted attacks. It sets out the principles of transparency and the commitment to publish technical details.",
+    "pt": "Post de lançamento do Project Zero: o Google cria uma equipe dedicada em tempo integral a encontrar 0-days em software amplamente usado (não só do Google), com a meta de reduzir significativamente o número de pessoas prejudicadas por ataques direcionados. Define os princípios de transparência e o compromisso de publicar detalhes técnicos."
+  },
+  "topics": {
+    "en": [
+      "Project Zero's mission and why 0-days matter",
+      "Targeted / state-sponsored attacks and the cost of a 0-day",
+      "Transparency: public bug tracker and disclosure deadlines",
+      "Historical context (Heartbleed, part-time research at Google)"
+    ],
+    "pt": [
+      "Missão do Project Zero e por que 0-days importam",
+      "Ataques direcionados / state-sponsored e o custo de um 0-day",
+      "Transparência: bug tracker público e prazos de disclosure",
+      "Contexto histórico (Heartbleed, pesquisa part-time no Google)"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Protecting data for long term with",
+      "url": "http://googleonlinesecurity.blogspot.com/2011/11/protecting-data-for-long-term-with.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Research that makes the Internet safer",
+      "url": "https://www.google.com/about/appsecurity/research/"
+    },
+    {
+      "kind": "blog",
+      "label": "Adobe Flash Player 0 day and HackingTeam s Remote Control System",
+      "url": "https://www.securelist.com/en/blog/208194112/Adobe_Flash_Player_0_day_and_HackingTeam_s_Remote_Control_System"
+    },
+    {
+      "kind": "blog",
+      "label": "Operation greedywonk multiple economic and foreign policy sites compromised serving up flash zero day exploit",
+      "url": "http://www.fireeye.com/blog/technical/targeted-attack/2014/02/operation-greedywonk-multiple-economic-and-foreign-policy-sites-compromised-serving-up-flash-zero-day-exploit.html"
+    }
+  ],
+  "cites": []
+}

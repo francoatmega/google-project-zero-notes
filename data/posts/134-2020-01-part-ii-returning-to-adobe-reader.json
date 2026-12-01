@@ -1,0 +1,61 @@
+{
+  "id": 134,
+  "file": "134-2020-01-part-ii-returning-to-adobe-reader",
+  "title": "Part II: Returning to Adobe Reader symbols on macOS",
+  "title_pt": "Parte II: símbolos do Adobe Reader no macOS",
+  "date": "2020-01-30",
+  "author": "Mateusz Jurczyk",
+  "words": 2533,
+  "url": "https://projectzero.google/2020/01/part-ii-returning-to-adobe-reader.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "macos"
+  ],
+  "components": [
+    "plugin",
+    "fonts"
+  ],
+  "bug_classes": [
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "adobe-reader",
+    "cooltype",
+    "mach-o",
+    "debug-symbols"
+  ],
+  "cves": [
+    "CVE-2019-8042",
+    "CVE-2019-8048"
+  ],
+  "summary": {
+    "en": "Analyses symbols in Mach-O builds of Acrobat and uses them to understand CoolType bugs (CVE-2019-8048, 8042).",
+    "pt": "Analisa símbolos em builds Mach-O do Acrobat e usa-os para entender bugs no CoolType (CVE-2019-8048, 8042)."
+  },
+  "topics": {
+    "en": [
+      "Mach-O and symbols",
+      "Analysing CoolType bugs"
+    ],
+    "pt": [
+      "Mach-O e símbolos",
+      "Análise de bugs em CoolType"
+    ]
+  },
+  "sections": [
+    "Review of core Acrobat Mach-O images",
+    "Digging into the CoolType symbols",
+    "Analyzing issue #1888 (CVE-2019-8048)",
+    "Analyzing issue #1891 (CVE-2019-8042)",
+    "Conclusion"
+  ],
+  "references": [],
+  "cites": [
+    29,
+    125
+  ]
+}

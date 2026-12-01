@@ -1,26 +1,41 @@
-# Windows Tooling Updates: OleView.NET
+# 227 · Windows Tooling Updates: OleView.NET
 
-> **Atualizações do OleView.NET**
+🇧🇷 [Leia em português](227-2024-12-windows-tooling-updates-oleviewnet.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 227 |
-| Data | 2024-12-12 |
-| Autor | James Forshaw |
-| Tamanho | ~3094 palavras (~13 min de leitura) |
-| Tags | `Windows`, `COM`, `ferramentas` |
-| Link | https://projectzero.google/2024/12/windows-tooling-updates-oleviewnet.html |
+| **Date** | 2024-12-12 |
+| **Author** | James Forshaw |
+| **Reading time** | ~13 min (3010 words) |
+| **Type** | Fuzzing & tooling |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [IPC (COM, Mach, Binder, Mojo...)](../../TOPICS.md#components-ipc) |
+| **Techniques** | [Reverse engineering](../../TOPICS.md#techniques-reverse-engineering) |
+| **Keywords** | `oleview-net`, `com`, `proxies` |
+| **Original post** | https://projectzero.google/2024/12/windows-tooling-updates-oleviewnet.html |
 
-## Resumo
+## Summary
 
-Melhorias no OleView.NET para pesquisar serviços COM: formatar interfaces, gerar a partir de proxies e chamar métodos.
+Improvements to OleView.NET for researching COM services: formatting interfaces, generating them from proxies and calling methods.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Pesquisa de superfície COM
-- [ ] Proxies e definições de interface
+- [ ] Researching the COM attack surface
+- [ ] Proxies and interface definitions
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+- [sandbox-attacksurface-analysis-tools / NtObjectManager (Project Zero)](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools) — PowerShell module and tools to inspect tokens, objects, RPC/COM servers and what a sandboxed process can reach. <sub>tool · intermediate</sub>
+
+## Read first
+
+- [🟡 129 Calling Local Windows RPC Servers from .NET](../../posts/2019/129-2019-12-calling-local-windows-rpc-servers-from.md "Calling Local Windows RPC Servers from .NET")
+
+<details><summary>Sections of the original post</summary>
 
 - Using the OleView.NET Tooling
 - Researching COM Services
@@ -30,21 +45,16 @@ Melhorias no OleView.NET para pesquisar serviços COM: formatar interfaces, gera
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [DCOM Research for Everyone!](https://github.com/tyranid/infosec-presentations/blob/master/Bluehat/2024/DCOM%2520Research%2520for%2520Everyone!.pdf)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Sandbox attacksurface analysis tools.v1](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools.v1)
 - [Similar project](https://blog.exatrack.com/STUBborn/)
 
-
-## Posts do Project Zero citados neste post
-
-- [129 — Calling Local Windows RPC Servers from .NET](../2019/129-2019-12-calling-local-windows-rpc-servers-from.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2024/226-2024-11-simple-macos-kernel-extension-fuzzing.md) · [Next post →](../../posts/2024/228-2024-12-qualcomm-dsp-driver-unexpectedly-excavating-exploit.md)

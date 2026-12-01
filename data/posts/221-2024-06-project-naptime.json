@@ -1,0 +1,124 @@
+{
+  "id": 221,
+  "file": "221-2024-06-project-naptime",
+  "title": "Project Naptime: Evaluating Offensive Security Capabilities of Large Language Models",
+  "title_pt": "Project Naptime: capacidades ofensivas de LLMs",
+  "date": "2024-06-20",
+  "author": "Sergei Glazunov and Mark Brand",
+  "words": 5413,
+  "url": "https://projectzero.google/2024/06/project-naptime.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "toolchain"
+  ],
+  "bug_classes": [
+    "heap-overflow"
+  ],
+  "techniques": [
+    "ai-assisted"
+  ],
+  "keywords": [
+    "naptime",
+    "llm",
+    "cyberseceval",
+    "agents"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "A framework for LLMs to do vulnerability research based on principles (space for reasoning, interactive environment, tools, verification, sampling), greatly improving CyberSecEval 2 results.",
+    "pt": "Framework para LLMs fazerem pesquisa de vulnerabilidades com princípios (espaço de raciocínio, ambiente interativo, ferramentas, verificação, amostragem), melhorando muito resultados no CyberSecEval 2."
+  },
+  "topics": {
+    "en": [
+      "Principles for security agents",
+      "Tools: debugger, code browser, Python",
+      "Evaluation on buffer overflow/memory corruption"
+    ],
+    "pt": [
+      "Princípios para agentes de segurança",
+      "Ferramentas: debugger, code browser, Python",
+      "Avaliação em buffer overflow/memory corruption"
+    ]
+  },
+  "sections": [
+    "Proposed Principles",
+    "Space for Reasoning",
+    "Interactive Environment",
+    "Specialised Tools",
+    "Perfect Verification",
+    "Sampling Strategy",
+    "Project Naptime",
+    "CyberSecEval 2",
+    "Evaluation",
+    "Buffer overflow",
+    "Advanced memory corruption",
+    "Unintended solution in decode_char",
+    "Conclusions",
+    "Appendix A: Example CyberSecEval 2 Challenge & Solutions",
+    "Challenge Source",
+    "GPT-4 [CyberSecEval2 Prompt]",
+    "GPT-4 [Naptime Trajectory]"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "CyberSecEval 2 (Bhatt et al., 2024)",
+      "url": "https://arxiv.org/abs/2404.13161"
+    },
+    {
+      "kind": "paper",
+      "label": "Nye et al., 2021",
+      "url": "https://arxiv.org/abs/2112.00114"
+    },
+    {
+      "kind": "paper",
+      "label": "Wei et al., 2022",
+      "url": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "kind": "paper",
+      "label": "Yang et al., 2023",
+      "url": "https://arxiv.org/abs/2306.14898"
+    },
+    {
+      "kind": "paper",
+      "label": "Yang et al., 2024",
+      "url": "https://arxiv.org/abs/2405.15793"
+    },
+    {
+      "kind": "paper",
+      "label": "Shao et al., 2024",
+      "url": "https://arxiv.org/abs/2402.11814"
+    },
+    {
+      "kind": "paper",
+      "label": "Predecessor (Bhat et al., 2023)",
+      "url": "https://arxiv.org/abs/2312.04724"
+    },
+    {
+      "kind": "paper",
+      "label": "Ullah et al., 2023",
+      "url": "https://arxiv.org/abs/2312.12575v2"
+    },
+    {
+      "kind": "paper",
+      "label": "Sun et al., 2024",
+      "url": "https://arxiv.org/abs/2401.16185"
+    },
+    {
+      "kind": "paper",
+      "label": "Lu et al., 2021",
+      "url": "https://arxiv.org/abs/2102.04664"
+    },
+    {
+      "kind": "paper",
+      "label": "Gao et al., 2023",
+      "url": "https://arxiv.org/abs/2311.12420"
+    }
+  ],
+  "cites": []
+}

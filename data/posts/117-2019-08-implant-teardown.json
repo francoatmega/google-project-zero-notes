@@ -1,0 +1,65 @@
+{
+  "id": 117,
+  "file": "117-2019-08-implant-teardown",
+  "title": "Implant Teardown",
+  "title_pt": "Implant Teardown (implante iOS ITW)",
+  "date": "2019-08-29",
+  "author": "Ian Beer",
+  "words": 3121,
+  "url": "https://projectzero.google/2019/08/implant-teardown.html",
+  "kind": "itw",
+  "difficulty": "intermediate",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "os-services"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "implant",
+    "malware",
+    "exfiltration",
+    "keychain"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Reverse engineering of the implant installed by the ITW iOS chains: it runs as root and exfiltrates messages (WhatsApp, Telegram, iMessage), location and keychain, with no persistence.",
+    "pt": "Engenharia reversa do implante instalado pelas cadeias iOS ITW: roda como root, exfiltra mensagens (WhatsApp, Telegram, iMessage), localização, keychain, sem persistência."
+  },
+  "topics": {
+    "en": [
+      "Implant structure and command loop",
+      "Exfiltrating app data",
+      "Impact and lack of indicators"
+    ],
+    "pt": [
+      "Estrutura do implante e loop de comandos",
+      "Exfiltração de dados de apps",
+      "Impacto e ausência de indicadores"
+    ]
+  },
+  "sections": [
+    "Posted by Ian Beer, Project Zero",
+    "Whatsapp",
+    "Telegram",
+    "iMessage",
+    "Gmail",
+    "Reversing",
+    "Structure",
+    "The command loop",
+    "App contents",
+    "Impact"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Get iphone location in ios without preference location services set to on",
+      "url": "https://stackoverflow.com/questions/25608339/get-iphone-location-in-ios-without-preference-location-services-set-to-on"
+    }
+  ],
+  "cites": []
+}

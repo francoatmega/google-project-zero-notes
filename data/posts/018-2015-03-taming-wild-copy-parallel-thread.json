@@ -1,0 +1,74 @@
+{
+  "id": 18,
+  "file": "018-2015-03-taming-wild-copy-parallel-thread",
+  "title": "Taming the wild copy: Parallel Thread Corruption",
+  "title_pt": "Domando a wild copy: Parallel Thread Corruption",
+  "date": "2015-03-19",
+  "author": "Chris Evans",
+  "words": 2237,
+  "url": "https://projectzero.google/2015/03/taming-wild-copy-parallel-thread.html",
+  "kind": "exploit",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "plugin"
+  ],
+  "bug_classes": [
+    "heap-overflow",
+    "race-condition"
+  ],
+  "techniques": [
+    "exploit-reliability",
+    "race-winning"
+  ],
+  "keywords": [
+    "wild-copy",
+    "memcpy",
+    "flash",
+    "threads"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Shows how to exploit \"wild copies\" (memcpy with a huge length that looks like DoS only) by using concurrent corruption from another thread before the crash, applied to a real Flash bug.",
+    "pt": "Mostra como explorar \"wild copies\" (memcpy com tamanho gigante, que parece só DoS) usando corrupção concorrente por outra thread antes do crash, aplicado a um bug real no Flash."
+  },
+  "topics": {
+    "en": [
+      "Wild copy / memcpy with negative length",
+      "Racing the copy with another thread that uses the corrupted data",
+      "Historical example: Apache chunked encoding (2002)",
+      "Techniques to avoid the copy segfault"
+    ],
+    "pt": [
+      "Wild copy / memcpy com length negativo",
+      "Corrida entre a cópia e outra thread que usa os dados corrompidos",
+      "Exemplo histórico do Apache chunked encoding (2002)",
+      "Técnicas para evitar o segfault da cópia"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "This GIAC paper",
+      "url": "http://www.giac.org/paper/gcih/361/port-80-apache-http-daemon-exploit/103818"
+    },
+    {
+      "kind": "paper",
+      "label": "Eglibc exec.txt",
+      "url": "http://sebug.net/paper/Exploits-Archives/2012-exploits/1208-exploits/eglibc-exec.txt"
+    },
+    {
+      "kind": "blog",
+      "label": "CESA 2006 004",
+      "url": "http://scary.beasts.org/security/CESA-2006-004.html"
+    }
+  ],
+  "cites": [
+    2,
+    5,
+    15
+  ]
+}

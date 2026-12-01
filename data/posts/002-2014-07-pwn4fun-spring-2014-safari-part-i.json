@@ -1,0 +1,92 @@
+{
+  "id": 2,
+  "file": "002-2014-07-pwn4fun-spring-2014-safari-part-i",
+  "title": "pwn4fun Spring 2014 - Safari - Part I",
+  "title_pt": "pwn4fun 2014 Safari - Parte I (JavaScriptCore RCE)",
+  "date": "2014-07-24",
+  "author": "Ian Beer",
+  "words": 4148,
+  "url": "https://projectzero.google/2014/07/pwn4fun-spring-2014-safari-part-i_24.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "macos"
+  ],
+  "components": [
+    "browser",
+    "js-engine"
+  ],
+  "bug_classes": [
+    "integer-overflow",
+    "heap-overflow"
+  ],
+  "techniques": [
+    "heap-grooming",
+    "arbitrary-rw",
+    "rop",
+    "variant-analysis"
+  ],
+  "keywords": [
+    "safari",
+    "javascriptcore",
+    "webkit",
+    "pwn4fun",
+    "lp64"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Ian Beer describes the pwn4fun (CanSecWest 2014) exploit against Safari: an integer truncation bug in JavaScriptCore turned into unbounded copies, address leaks, allocation/free primitives and code execution via ROP inside the sandboxed renderer.",
+    "pt": "Ian Beer descreve o exploit usado no pwn4fun (CanSecWest 2014) contra o Safari: um bug de truncamento de inteiro no JavaScriptCore transformado em cópias sem limite, leak de endereços, primitivas de alocação/liberação e execução de código via ROP dentro do renderer sandboxed."
+  },
+  "topics": {
+    "en": [
+      "Variant analysis: finding new bugs from old patches",
+      "Integer truncation on LP64 and unbounded copies",
+      "Heap feng shui in WebKit/JSC",
+      "Info leaks: WebCore base and JS string addresses",
+      "Building a ROP payload in the renderer"
+    ],
+    "pt": [
+      "Variant analysis: achar bugs novos a partir de patches antigos",
+      "Integer truncation em LP64 e cópias unbounded",
+      "Heap feng shui no WebKit/JSC",
+      "Info leaks: base do WebCore e endereço de strings JS",
+      "Construção de ROP payload no renderer"
+    ]
+  },
+  "sections": [
+    "LP64",
+    "Exploiting unbounded copies",
+    "The heap",
+    "Leaking useful addresses",
+    "Allocation and free primitives",
+    "Leaking useful things",
+    "WebCore base address leak",
+    "Arbitrary javascript string address leak",
+    "Code execution",
+    "ROP payload"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "immunityinc.com/infiltrate/archives/webkit_heap.pdf",
+      "url": "https://immunityinc.com/infiltrate/archives/webkit_heap.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "BH US 12 Serna Leak Era Slides",
+      "url": "https://media.blackhat.com/bh-us-12/Briefings/Serna/BH_US_12_Serna_Leak_Era_Slides.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Pwning lulzand charity",
+      "url": "http://www.pwn2own.com/2014/03/pwning-lulzand-charity/"
+    },
+    {
+      "kind": "blog",
+      "label": "Heap feng shui",
+      "url": "http://www.phreedom.org/research/heap-feng-shui/heap-feng-shui.html"
+    }
+  ],
+  "cites": []
+}

@@ -1,0 +1,67 @@
+{
+  "id": 246,
+  "file": "246-2026-01-pixel-0-click-part-2",
+  "title": "A 0-click exploit chain for the Pixel 9 Part 2: Cracking the Sandbox with a Big Wave",
+  "title_pt": "Cadeia 0-click no Pixel 9, parte 2: BigWave",
+  "date": "2026-01-14",
+  "author": "Seth Jenkins",
+  "words": 2399,
+  "url": "https://projectzero.google/2026/01/pixel-0-click-part-2.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "kernel",
+    "sandbox"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "sandbox-escape",
+    "kaslr-bypass",
+    "arbitrary-rw",
+    "exploit-chain"
+  ],
+  "keywords": [
+    "pixel-9",
+    "bigwave",
+    "drivercartographer",
+    "mediacodec"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "From the mediacodec context, Seth Jenkins finds a bug in the /dev/bigwave driver, uses the leak-free KASLR trick and gets kernel R/W to complete the chain.",
+    "pt": "A partir do contexto mediacodec, Seth Jenkins acha bug no driver /dev/bigwave, usa o truque de KASLR sem leak e obtém R/W de kernel para completar a cadeia."
+  },
+  "topics": {
+    "en": [
+      "DriverCartographer and driver enumeration",
+      "The BigWave bug",
+      "Integrating the stages"
+    ],
+    "pt": [
+      "DriverCartographer e enumeração de drivers",
+      "Bug no BigWave",
+      "Integração das etapas"
+    ]
+  },
+  "sections": [
+    "The (Very Short) Bug Hunt",
+    "The Nicest Bug",
+    "Defeating KASLR (by doing nothing at all)",
+    "Creating an arbitrary read/write",
+    "Integrating into the Dolby exploit",
+    "Finalizing the exploit"
+  ],
+  "references": [],
+  "cites": [
+    215,
+    220,
+    228,
+    240,
+    247
+  ]
+}

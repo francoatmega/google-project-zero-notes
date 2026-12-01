@@ -1,0 +1,55 @@
+{
+  "id": 33,
+  "file": "033-2015-08-three-bypasses-and-fix-for-one-of",
+  "title": "Three bypasses and a fix for one of Flash's Vector.<*> mitigations",
+  "title_pt": "Três bypasses e um fix para mitigação de Vector.<*> do Flash",
+  "date": "2015-08-19",
+  "author": "Chris Evans",
+  "words": 1701,
+  "url": "https://projectzero.google/2015/08/three-bypasses-and-fix-for-one-of.html",
+  "kind": "mitigation",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "plugin"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "flash",
+    "vector-length",
+    "cookie"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Shows three ways to bypass the first implementation of Flash's Vector length check, and how it was fixed, illustrating the natural iteration of new mitigations.",
+    "pt": "Mostra três formas de contornar a primeira implementação da checagem de length de Vector do Flash, e como foi corrigida — ilustrando a iteração natural de mitigações novas."
+  },
+  "topics": {
+    "en": [
+      "Critical evaluation of mitigations",
+      "Bypassing cookies/checksums",
+      "Iterating and hardening mitigations"
+    ],
+    "pt": [
+      "Avaliação crítica de mitigações",
+      "Bypass de cookies/checksums",
+      "Iteração e endurecimento de mitigações"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Pwnium 2 use-after-free exploit",
+      "url": "http://conference.hitb.org/hitbsecconf2012kul/materials/D2T1%20-%20Chris%20Evans%20-%20Element%201337%20in%20the%20Periodic%20Table%20-%20Pwnium.pdf"
+    }
+  ],
+  "cites": [
+    27
+  ]
+}

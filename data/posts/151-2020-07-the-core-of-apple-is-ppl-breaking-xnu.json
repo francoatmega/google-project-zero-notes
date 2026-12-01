@@ -1,0 +1,51 @@
+{
+  "id": 151,
+  "file": "151-2020-07-the-core-of-apple-is-ppl-breaking-xnu",
+  "title": "The core of Apple is PPL: Breaking the XNU kernel's kernel",
+  "title_pt": "The core of Apple is PPL",
+  "date": "2020-07-31",
+  "author": "Brandon Azad",
+  "words": 1232,
+  "url": "https://projectzero.google/2020/07/the-core-of-apple-is-ppl-breaking-xnu.html",
+  "kind": "mitigation",
+  "difficulty": "advanced",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "ppl",
+    "page-protection-layer",
+    "physical-mapping"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Ideas for bypassing the Page Protection Layer using only a physical mapping primitive, plus a bug found in PPL.",
+    "pt": "Ideias para burlar o Page Protection Layer usando só primitiva de mapeamento físico, mais um bug encontrado no PPL."
+  },
+  "topics": {
+    "en": [
+      "Page Protection Layer",
+      "Privilege above the kernel"
+    ],
+    "pt": [
+      "Page Protection Layer",
+      "Privilégio acima do kernel"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": [
+    103,
+    137,
+    150
+  ]
+}

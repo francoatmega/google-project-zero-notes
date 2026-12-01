@@ -1,27 +1,37 @@
-# The State of State Machines
+# 173 · The State of State Machines
 
-> **The State of State Machines**
+🇧🇷 [Leia em português](173-2021-01-the-state-of-state-machines.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 173 |
-| Data | 2021-01-19 |
-| Autor | Natalie Silvanovich |
-| Tamanho | ~3798 palavras (~17 min de leitura) |
-| Tags | `WebRTC`, `mensageiros`, `state machine`, `privacidade` |
-| Link | https://projectzero.google/2021/01/the-state-of-state-machines.html |
+| **Date** | 2021-01-19 |
+| **Author** | Natalie Silvanovich |
+| **Reading time** | ~16 min (3789 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Components** | [Messaging & video calls](../../TOPICS.md#components-messaging) |
+| **Bug classes** | [Logic bug](../../TOPICS.md#bug_classes-logic-bug) |
+| **Keywords** | `webrtc`, `signalling`, `state-machines`, `signal`, `duo`, `messenger`, `privacy` |
+| **Original post** | https://projectzero.google/2021/01/the-state-of-state-machines.html |
 
-## Resumo
+## Summary
 
-Bugs de máquina de estados em sinalização de chamadas (Signal, Duo, Messenger, JioChat, Mocha) que permitiam transmitir áudio/vídeo do chamado sem que ele atendesse.
+State machine bugs in call signalling (Signal, Duo, Messenger, JioChat, Mocha) that allowed transmitting the callee's audio/video without them answering.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Signalling e state machines
-- [ ] Bugs lógicos em WebRTC
-- [ ] Impacto de privacidade
+- [ ] Signalling and state machines
+- [ ] Logic bugs in WebRTC
+- [ ] Privacy impact
 
-<details><summary>Seções do post original</summary>
+## Read first
+
+- [🟢 096 Adventures in Video Conferencing Part 1: The Wild World of WebRTC](../../posts/2018/096-2018-12-adventures-in-video-conferencing-part-1.md "Adventures in Video Conferencing Part 1: The Wild World of WebRTC")
+- [🔴 152 Exploiting Android Messengers with WebRTC: Part 1](../../posts/2020/152-2020-08-exploiting-android-messengers-part-1.md "Exploiting Android Messengers with WebRTC: Part 1")
+- [🟢 155 Exploiting Android Messengers with WebRTC: Part 3](../../posts/2020/155-2020-08-exploiting-android-messengers-part-3.md "Exploiting Android Messengers with WebRTC: Part 3")
+
+<details><summary>Sections of the original post</summary>
 
 - WebRTC and State Machines
 - Signal Messenger
@@ -34,19 +44,12 @@ Bugs de máquina de estados em sinalização de chamadas (Signal, Duo, Messenger
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Video engineering](https://engineering.fb.com/2020/12/21/video-engineering/rsys/)
 - [Under the hood building and open sourcing fbthrift](https://engineering.fb.com/2014/02/20/open-source/under-the-hood-building-and-open-sourcing-fbthrift/)
 
-
-## Posts do Project Zero citados neste post
-
-- [096 — Adventures in Video Conferencing Part 1: The Wild World of WebRTC](../2018/096-2018-12-adventures-in-video-conferencing-part-1.md)
-- [152 — Exploiting Android Messengers with WebRTC: Part 1](../2020/152-2020-08-exploiting-android-messengers-part-1.md)
-- [155 — Exploiting Android Messengers with WebRTC: Part 3](../2020/155-2020-08-exploiting-android-messengers-part-3.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2021/172-2021-01-hunting-for-bugs-in-windows-mini-filter.md) · [Next post →](../../posts/2021/174-2021-01-windows-exploitation-tricks-trapping.md)

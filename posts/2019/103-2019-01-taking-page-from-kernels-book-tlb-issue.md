@@ -1,28 +1,47 @@
-# Taking a page from the kernel's book: A TLB issue in mremap()
+# 103 · Taking a page from the kernel's book: A TLB issue in mremap()
 
-> **Problema de TLB em mremap() do Linux**
+🇧🇷 [Leia em português](103-2019-01-taking-page-from-kernels-book-tlb-issue.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 103 |
-| Data | 2019-01-17 |
-| Autor | Jann Horn |
-| Tamanho | ~4762 palavras (~21 min de leitura) |
-| Tags | `Linux kernel`, `TLB`, `mm`, `exploit` |
-| Link | https://projectzero.google/2019/01/taking-page-from-kernels-book-tlb-issue.html |
+| **Date** | 2019-01-17 |
+| **Author** | Jann Horn |
+| **Reading time** | ~21 min (4762 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [Linux](../../TOPICS.md#platforms-linux) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel) |
+| **Bug classes** | [Use-after-free](../../TOPICS.md#bug_classes-use-after-free), [Logic bug](../../TOPICS.md#bug_classes-logic-bug) |
+| **Techniques** | [Privilege escalation](../../TOPICS.md#techniques-privesc), [Page table attacks](../../TOPICS.md#techniques-page-table) |
+| **Keywords** | `tlb`, `mremap`, `mm`, `page-cache`, `dirty-cow` |
+| **CVEs** | [CVE-2016-5195](https://www.cve.org/CVERecord?id=CVE-2016-5195), [CVE-2017-15588](https://www.cve.org/CVERecord?id=CVE-2017-15588), [CVE-2018-1038](https://www.cve.org/CVERecord?id=CVE-2018-1038), [CVE-2018-18281](https://www.cve.org/CVERecord?id=CVE-2018-18281) |
+| **Original post** | https://projectzero.google/2019/01/taking-page-from-kernels-book-tlb-issue.html |
 
-## Resumo
+## Summary
 
-Jann Horn explica bugs de TLB flush tardio em kernels e explora um no mremap() do Linux, que permite acesso a páginas físicas já liberadas, com estratégia via page cache.
+Jann Horn explains late TLB flush bugs in kernels and exploits one in Linux mremap(), which allows access to already freed physical pages, using a page cache strategy.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] TLBs e paging-structure caches
-- [ ] Bugs de memory management (Dirty COW etc.)
-- [ ] Page allocator e reuso de páginas
-- [ ] Forçar reload de page cache e escolher página vítima
+- [ ] TLBs and paging-structure caches
+- [ ] Memory management bugs (Dirty COW etc.)
+- [ ] Page allocator and page reuse
+- [ ] Forcing page cache reload and choosing a victim page
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Google kernelCTF](https://google.github.io/security-research/kernelctf/rules.html) — Google's live Linux kernel exploitation program; the submitted exploits in google/security-research are excellent study material. <sub>CTF / wargame · advanced</sub>
+- [PAWNYABLE: Linux kernel exploitation](https://pawnyable.cafe/linux-kernel/) — Step-by-step Linux kernel exploitation course with QEMU images: stack/heap overflows, UAF, races, SMEP/SMAP/KPTI bypass. <sub>course · intermediate</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+
+## Read next (later posts that cite this one)
+
+- [🔴 137 Mitigations are attack surface, too](../../posts/2020/137-2020-02-mitigations-are-attack-surface-too.md "Mitigations are attack surface, too")
+- [🔴 151 The core of Apple is PPL: Breaking the XNU kernel's kernel](../../posts/2020/151-2020-07-the-core-of-apple-is-ppl-breaking-xnu.md "The core of Apple is PPL: Breaking the XNU kernel's kernel")
+
+<details><summary>Sections of the original post</summary>
 
 - Introduction: Bugs in Memory Management code
 - Introduction: TLBs and paging-structure caches
@@ -39,7 +58,7 @@ Jann Horn explica bugs de TLB flush tardio em kernels e explora um no mremap() d
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
@@ -48,16 +67,15 @@ Jann Horn explica bugs de TLB flush tardio em kernels e explora um no mremap() d
 - [Lcjp13 ishimatsu](https://events.static.linuxfound.org/sites/events/files/lcjp13_ishimatsu.pdf)
 - [arxiv.org/abs/1710.00551](https://arxiv.org/abs/1710.00551)
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [are coming (YouTube)](https://www.youtube.com/watch?v=BxJm-Ujipcg)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [CVE-2018-1038](http://blog.frizk.net/2018/03/total-meltdown.html)
 - [Golang data races to break memory safety](https://blog.stalkr.net/2015/04/golang-data-races-to-break-memory-safety.html)
 - [Software Optimization Guides](https://developer.amd.com/resources/developer-guides-manuals/)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2018/102-2018-12-on-vbscript.md) · [Next post →](../../posts/2019/104-2019-01-voucherswap-exploiting-mig-reference.md)

@@ -1,0 +1,71 @@
+{
+  "id": 230,
+  "file": "230-2025-01-windows-bug-class-accessing-trapped-com",
+  "title": "Windows Bug Class: Accessing Trapped COM Objects with IDispatch",
+  "title_pt": "Classe de bug: objetos COM presos via IDispatch",
+  "date": "2025-01-30",
+  "author": "James Forshaw",
+  "words": 4150,
+  "url": "https://projectzero.google/2025/01/windows-bug-class-accessing-trapped-com.html",
+  "kind": "research",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "ipc",
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "com-abuse",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "idispatch",
+    "type-libraries",
+    "ppl",
+    "trapped-com-objects",
+    "bug-class"
+  ],
+  "cves": [
+    "CVE-2014-0257",
+    "CVE-2017-0211",
+    "CVE-2019-0555"
+  ],
+  "summary": {
+    "en": "COM objects reachable via IDispatch/type libraries can expose \"trapped\" server-side objects, enabling injection into protected processes.",
+    "pt": "Objetos COM acessíveis via IDispatch/type libraries podem expor objetos \"presos\" do lado do servidor, permitindo injeção em processos protegidos."
+  },
+  "topics": {
+    "en": [
+      "IDispatch and type info",
+      "Remoting and boundaries",
+      "Protected process injection"
+    ],
+    "pt": [
+      "IDispatch e type info",
+      "Remoting e boundaries",
+      "Protected Process injection"
+    ]
+  },
+  "sections": [
+    "Where Does IDispatch Fits In?",
+    "Protected Process Injection",
+    "The Problem with Windows 11",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Others",
+      "url": "https://blog.slowerzs.net/posts/pplsystem/"
+    }
+  ],
+  "cites": [
+    70,
+    92
+  ]
+}

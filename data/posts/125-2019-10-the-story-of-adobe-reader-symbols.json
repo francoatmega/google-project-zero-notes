@@ -1,0 +1,65 @@
+{
+  "id": 125,
+  "file": "125-2019-10-the-story-of-adobe-reader-symbols",
+  "title": "The story of Adobe Reader symbols",
+  "title_pt": "A história dos símbolos do Adobe Reader",
+  "date": "2019-10-08",
+  "author": "Mateusz Jurczyk",
+  "words": 2142,
+  "url": "https://projectzero.google/2019/10/the-story-of-adobe-reader-symbols.html",
+  "kind": "tooling",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "plugin",
+    "fonts"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "adobe-reader",
+    "debug-symbols",
+    "crash-triage"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Jurczyk discovers old Unix builds of Reader with debug symbols and shows how to use them to understand components and triage crashes.",
+    "pt": "Jurczyk descobre versões antigas do Reader para Unix com símbolos de debug e mostra como usá-los para entender componentes e classificar crashes."
+  },
+  "topics": {
+    "en": [
+      "Reverse engineering with symbols",
+      "Alternative sources of symbols",
+      "Crash triage"
+    ],
+    "pt": [
+      "Engenharia reversa com símbolos",
+      "Fontes alternativas de símbolos",
+      "Triagem de crashes"
+    ]
+  },
+  "sections": [
+    "Adobe Reader debug symbols",
+    "Putting the symbols to use"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Infiltrate 2016 Pwning Adobe Reader with XFA",
+      "url": "https://github.com/bitshifter123/arpwn/blob/master/slidedecks/Infiltrate_2016_-_Pwning_Adobe_Reader_with_XFA.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "One font vulnerability to rule them all",
+      "url": "https://j00ru.vexillium.org/slides/2015/recon.pdf"
+    }
+  ],
+  "cites": [
+    29,
+    134
+  ]
+}

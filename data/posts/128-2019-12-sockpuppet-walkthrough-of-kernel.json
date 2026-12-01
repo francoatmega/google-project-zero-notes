@@ -1,0 +1,103 @@
+{
+  "id": 128,
+  "file": "128-2019-12-sockpuppet-walkthrough-of-kernel",
+  "title": "SockPuppet: A Walkthrough of a Kernel Exploit for iOS 12.4",
+  "title_pt": "SockPuppet: exploit de kernel para iOS 12.4",
+  "date": "2019-12-10",
+  "author": "Ned Williamson",
+  "words": 8680,
+  "url": "https://projectzero.google/2019/12/sockpuppet-walkthrough-of-kernel.html",
+  "kind": "exploit",
+  "difficulty": "intermediate",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "kernel",
+    "network"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "fuzzing",
+    "arbitrary-rw",
+    "privesc"
+  ],
+  "keywords": [
+    "xnu",
+    "sockets",
+    "protobuf",
+    "tfp0",
+    "sockpuppet"
+  ],
+  "cves": [
+    "CVE-2019-8605"
+  ],
+  "summary": {
+    "en": "Ned Williamson shows how network fuzzing (protobuf) found a UAF in XNU sockets (CVE-2019-8605) and the process, as an iOS beginner, of turning it into tfp0.",
+    "pt": "Ned Williamson mostra como fuzzing de rede (protobuf) achou um UAF em sockets XNU (CVE-2019-8605) e o processo, como iniciante em iOS, de transformá-lo em tfp0."
+  },
+  "topics": {
+    "en": [
+      "Fuzzing a network stack with protobuf",
+      "UAF and heap spray in XNU",
+      "tfp0 and fake structures"
+    ],
+    "pt": [
+      "Fuzzing de stack de rede com protobuf",
+      "UAF e heap spray no XNU",
+      "tfp0 e estruturas falsas"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Bug Hunting",
+    "Why network fuzzing?",
+    "From Protobuf to PoC",
+    "Exploitation",
+    "How use after free works",
+    "Bootstrapping better primitives",
+    "Implementing and testing the heap spray",
+    "Learning about tfp0",
+    "Defeating ASLR and faking data structures",
+    "Injecting our kernel_task port",
+    "Evaluating PAC and MTE",
+    "The iOS Exploit Meta",
+    "A bug’s life",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "here (YouTube)",
+      "url": "https://www.youtube.com/watch?v=YV3jewkUJ54"
+    },
+    {
+      "kind": "talk",
+      "label": "Cansecwest 2017 portal to the ios core",
+      "url": "https://www.slideshare.net/i0n1c/cansecwest-2017-portal-to-the-ios-core"
+    },
+    {
+      "kind": "blog",
+      "label": "ICMP packet parsing buffer overflow",
+      "url": "https://lgtm.com/blog/apple_xnu_icmp_error_CVE-2018-4407"
+    },
+    {
+      "kind": "blog",
+      "label": "Adopting arm memory tagging extension",
+      "url": "https://security.googleblog.com/2019/08/adopting-arm-memory-tagging-extension.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Enhancing memory safety",
+      "url": "https://community.arm.com/developer/ip-products/processors/b/processors-ip-blog/posts/enhancing-memory-safety"
+    }
+  ],
+  "cites": [
+    24,
+    105,
+    118,
+    119
+  ]
+}

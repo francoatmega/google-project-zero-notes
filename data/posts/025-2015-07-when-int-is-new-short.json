@@ -1,0 +1,70 @@
+{
+  "id": 25,
+  "file": "025-2015-07-when-int-is-new-short",
+  "title": "When ‘int’ is the new ‘short’",
+  "title_pt": "Quando 'int' é o novo 'short'",
+  "date": "2015-07-07",
+  "author": "Mark Brand",
+  "words": 1022,
+  "url": "https://projectzero.google/2015/07/when-int-is-new-short.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "browser",
+    "network"
+  ],
+  "bug_classes": [
+    "integer-overflow",
+    "heap-overflow"
+  ],
+  "techniques": [
+    "code-review"
+  ],
+  "keywords": [
+    "chrome",
+    "iobuffer",
+    "integer-truncation",
+    "api-design"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "A Chrome bug caused by the design of the IOBuffer API, which uses int for sizes: integer truncation on large buffers leads to an overflow.",
+    "pt": "Bug no Chrome causado pelo design da API IOBuffer, que usa int para tamanhos: truncamento de inteiros em buffers grandes leva a overflow."
+  },
+  "topics": {
+    "en": [
+      "Integer truncation (size_t to int)",
+      "API design as a source of bugs",
+      "Chrome network stack"
+    ],
+    "pt": [
+      "Integer truncation (size_t → int)",
+      "Design de APIs como fonte de bugs",
+      "Network stack do Chrome"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Chrome sandbox part 1 of 3 overview",
+      "url": "http://blog.azimuthsecurity.com/2010/05/chrome-sandbox-part-1-of-3-overview.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Tale of two pwnies part 1",
+      "url": "http://blog.chromium.org/2012/05/tale-of-two-pwnies-part-1.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Tale of two pwnies part 2",
+      "url": "http://blog.chromium.org/2012/06/tale-of-two-pwnies-part-2.html"
+    }
+  ],
+  "cites": [
+    2
+  ]
+}

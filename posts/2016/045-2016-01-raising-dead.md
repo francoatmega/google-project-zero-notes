@@ -1,27 +1,40 @@
-# Raising the Dead
+# 045 · Raising the Dead
 
-> **Raising the Dead - ressuscitando processos (Terminal Services)**
+🇧🇷 [Leia em português](045-2016-01-raising-dead.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 045 |
-| Data | 2016-01-12 |
-| Autor | James Forshaw |
-| Tamanho | ~3989 palavras (~17 min de leitura) |
-| Tags | `Windows`, `Terminal Services`, `EoP` |
-| Link | https://projectzero.google/2016/01/raising-dead.html |
+| **Date** | 2016-01-12 |
+| **Author** | James Forshaw |
+| **Reading time** | ~17 min (3989 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [OS services & daemons](../../TOPICS.md#components-os-services) |
+| **Bug classes** | [Logic bug](../../TOPICS.md#bug_classes-logic-bug) |
+| **Techniques** | [Privilege escalation](../../TOPICS.md#techniques-privesc) |
+| **Keywords** | `terminal-services`, `sessions` |
+| **Original post** | https://projectzero.google/2016/01/raising-dead.html |
 
-## Resumo
+## Summary
 
-Bug em Terminal Services que permite "ressuscitar" processos de outros usuários; parece DoS mas Forshaw mostra que é EoP explorável em sistemas multiusuário.
+A Terminal Services bug that lets you "resurrect" other users' processes; it looks like DoS but Forshaw shows it is an exploitable EoP on multi-user systems.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Sessões e Terminal Services
-- [ ] Reuso de identificadores de processo/sessão
-- [ ] De DoS aparente a EoP
+- [ ] Sessions and Terminal Services
+- [ ] Reuse of process/session identifiers
+- [ ] From apparent DoS to EoP
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [sandbox-attacksurface-analysis-tools / NtObjectManager (Project Zero)](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools) — PowerShell module and tools to inspect tokens, objects, RPC/COM servers and what a sandboxed process can reach. <sub>tool · intermediate</sub>
+- [FuzzySecurity Windows exploit development tutorials](https://www.fuzzysecurity.com/tutorials.html) — Classic Windows exploit development tutorials: SEH, egghunters, heap spraying and HEVD kernel exploitation. <sub>reading · beginner</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+
+<details><summary>Sections of the original post</summary>
 
 - Terminal Services Background
 - The Vulnerability
@@ -31,4 +44,4 @@ Bug em Terminal Services que permite "ressuscitar" processos de outros usuários
 </details>
 
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2015/044-2015-12-fireeye-exploitation-project-zeros.md) · [Next post →](../../posts/2016/046-2016-02-racing-midi-messages-in-chrome.md)

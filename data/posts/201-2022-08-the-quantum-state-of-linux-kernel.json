@@ -1,0 +1,82 @@
+{
+  "id": 201,
+  "file": "201-2022-08-the-quantum-state-of-linux-kernel",
+  "title": "The quantum state of Linux kernel garbage collection CVE-2021-0920 (Part I)",
+  "title_pt": "Garbage collection do kernel Linux - CVE-2021-0920 (Parte I)",
+  "date": "2022-08-10",
+  "author": "Xingyu Jin",
+  "words": 4857,
+  "url": "https://projectzero.google/2022/08/the-quantum-state-of-linux-kernel.html",
+  "kind": "itw",
+  "difficulty": "advanced",
+  "platforms": [
+    "linux",
+    "android"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "race-condition",
+    "use-after-free"
+  ],
+  "techniques": [
+    "race-winning"
+  ],
+  "keywords": [
+    "scm-rights",
+    "unix-sockets",
+    "garbage-collection",
+    "msg-peek"
+  ],
+  "cves": [
+    "CVE-2021-0920",
+    "CVE-2021-4083"
+  ],
+  "summary": {
+    "en": "Analysis of the race bug in the Unix socket garbage collector (SCM_RIGHTS) exploited ITW on Android.",
+    "pt": "Análise do bug de race no garbage collector de sockets Unix (SCM_RIGHTS) explorado ITW em Android."
+  },
+  "topics": {
+    "en": [
+      "SCM_RIGHTS and fd passing",
+      "Inflight counting and GC",
+      "MSG_PEEK race"
+    ],
+    "pt": [
+      "SCM_RIGHTS e passagem de fds",
+      "Inflight counting e GC",
+      "MSG_PEEK race"
+    ]
+  },
+  "sections": [
+    "Overview of in-the-wild CVE-2021-0920 exploits",
+    "Introduction",
+    "What is SCM_RIGHTS?",
+    "Sending",
+    "Receiving",
+    "Reference Counting and Inflight Counting",
+    "Garbage Collection",
+    "CVE-2021-0920 Root Cause Analysis",
+    "recvmsg without MSG_PEEK flag",
+    "recvmsg with MSG_PEEK flag",
+    "recvmsg Examples",
+    "UAF Scenario",
+    "Patch Analysis",
+    "CVE-2021-0920 was found in 2016",
+    "Patch in 2021",
+    "BUG_ON Added in 2017",
+    "New Garbage Collection Discovered in 2021",
+    "Part I Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "pz",
+      "label": "CVE 2021 0920",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild//0day-RCAs/2021/CVE-2021-0920.html"
+    }
+  ],
+  "cites": [
+    192
+  ]
+}

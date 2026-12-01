@@ -1,0 +1,80 @@
+{
+  "id": 249,
+  "file": "249-2026-01-sound-barrier-2",
+  "title": "Breaking the Sound Barrier, Part II: Exploiting CVE-2024-54529",
+  "title_pt": "Breaking the Sound Barrier II: explorando CVE-2024-54529",
+  "date": "2026-01-30",
+  "author": "Dillon Franke, Google Information Security Engineering, 20% time on Project Zero",
+  "words": 2887,
+  "url": "https://projectzero.google/2026/01/sound-barrier-2.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "macos"
+  ],
+  "components": [
+    "ipc",
+    "media",
+    "os-services"
+  ],
+  "bug_classes": [
+    "type-confusion",
+    "uninitialized-memory"
+  ],
+  "techniques": [
+    "heap-grooming",
+    "rop",
+    "sandbox-escape"
+  ],
+  "keywords": [
+    "coreaudiod",
+    "corefoundation",
+    "cfstring",
+    "plists",
+    "sound-barrier"
+  ],
+  "cves": [
+    "CVE-2024-54529",
+    "CVE-2025-31235"
+  ],
+  "summary": {
+    "en": "Exploiting the type confusion in coreaudiod: forcing OOB reads, uninitialized memory and heap feng shui with property lists.",
+    "pt": "Exploração da type confusion no coreaudiod: forçar OOB reads, memória não inicializada e heap feng shui com property lists."
+  },
+  "topics": {
+    "en": [
+      "Type confusion in CoreFoundation",
+      "Heap feng shui with plists",
+      "Exploitation tooling on macOS"
+    ],
+    "pt": [
+      "Type confusion em CoreFoundation",
+      "Heap feng shui com plists",
+      "Ferramentas de exploração no macOS"
+    ]
+  },
+  "sections": [
+    "The Vulnerability: A Quick Recap",
+    "Understanding the Objective",
+    "Initial Exploitation Attempts and the CFString Hurdle",
+    "Tools of the Trade",
+    "Forcing Out-of-Bounds Reads on the Heap",
+    "A Glimmer of Hope: Uninitialized Memory in the ngne Object",
+    "The Tricky Constraint",
+    "A New Exploitation Strategy",
+    "Heap Feng Shui with Property Lists",
+    "Freeing the Data",
+    "Reusing the Freed Data in an ngne Object",
+    "A New Hope: Startup ngne Objects",
+    "Loading Into Memory on Startup",
+    "Updated Exploitation Strategy",
+    "Validating the Approach",
+    "Building the ROP Chain",
+    "Demo",
+    "Conclusion"
+  ],
+  "references": [],
+  "cites": [
+    234
+  ]
+}

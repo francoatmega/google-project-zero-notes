@@ -1,26 +1,49 @@
-# The Windows Registry Adventure #3: Learning resources
+# 222 · The Windows Registry Adventure #3: Learning resources
 
-> **Windows Registry Adventure #3: recursos de estudo**
+🇧🇷 [Leia em português](222-2024-06-the-windows-registry-adventure-3.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 222 |
-| Data | 2024-06-27 |
-| Autor | Mateusz Jurczyk |
-| Tamanho | ~9387 palavras (~41 min de leitura) |
-| Tags | `Windows`, `registry`, `referências` |
-| Link | https://projectzero.google/2024/06/the-windows-registry-adventure-3.html |
+| **Date** | 2024-06-27 |
+| **Author** | Mateusz Jurczyk |
+| **Reading time** | ~29 min (6668 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel) |
+| **Techniques** | [Reverse engineering](../../TOPICS.md#techniques-reverse-engineering) |
+| **Keywords** | `registry`, `learning-resources`, `pdb-symbols`, `windows-registry-adventure` |
+| **CVEs** | [CVE-2016-0070](https://www.cve.org/CVERecord?id=CVE-2016-0070) |
+| **Series** | [The Windows Registry Adventure](../../README.md#series-windows-registry-adventure) — part 3 of 8 · ← [previous part](../../posts/2024/219-2024-04-the-windows-registry-adventure-2.md) · [next part](../../posts/2024/224-2024-10-the-windows-registry-adventure-4-hives.md) → |
+| **Original post** | https://projectzero.google/2024/06/the-windows-registry-adventure-3.html |
 
-## Resumo
+## Summary
 
-Lista exaustiva de fontes sobre o Registro: docs, blogs, papers, software open-source, headers, livros, patentes e símbolos PDB.
+An exhaustive list of sources about the Registry: docs, blogs, papers, open-source software, headers, books, patents and PDB symbols.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Como pesquisar alvos closed-source
-- [ ] Fontes de documentação
+- [ ] How to research closed-source targets
+- [ ] Documentation sources
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+- [Connor McGarr's blog](https://connormcgarr.github.io/) — Deep posts on modern Windows kernel and browser exploitation (CFG, CET, HVCI, kCFG, VBS). <sub>reading · advanced</sub>
+- [HackSys Extreme Vulnerable Driver (HEVD)](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver) — Intentionally vulnerable Windows driver with stack/pool overflows, UAF, type confusion, double fetch and more. <sub>lab · intermediate</sub>
+
+## Read first
+
+- [🟢 219 The Windows Registry Adventure #2: A brief history of the feature](../../posts/2024/219-2024-04-the-windows-registry-adventure-2.md "The Windows Registry Adventure #2: A brief history of the feature")
+
+## Read next (later posts that cite this one)
+
+- [🟡 224 The Windows Registry Adventure #4: Hives and the registry layout](../../posts/2024/224-2024-10-the-windows-registry-adventure-4-hives.md "The Windows Registry Adventure #4: Hives and the registry layout")
+- [🟡 229 The Windows Registry Adventure #5: The regf file format](../../posts/2024/229-2024-12-the-windows-registry-adventure-5-regf.md "The Windows Registry Adventure #5: The regf file format")
+
+<details><summary>Sections of the original post</summary>
 
 - Microsoft Learn
 - Blogs and online resources
@@ -41,7 +64,7 @@ Lista exaustiva de fontes sobre o Registro: docs, blogs, papers, software open-s
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
@@ -50,12 +73,12 @@ Lista exaustiva de fontes sobre o Registro: docs, blogs, papers, software open-s
 - [The Windows NT Registry File Format](http://www.sentinelchicken.com/data/TheWindowsNTRegistryFileFormat.pdf)
 - [Windows Kernel Internals: NT Registry Implementation](https://www.i.u-tokyo.ac.jp/edu/training/ss/lecture/new-documents/Lectures/09-Registry/Registry.pdf)
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [Reversing Without Reversing](https://www.youtube.com/watch?v=2D9ExVc0G10)
 - [Case study of recent Windows vulnerabilities](https://j00ru.vexillium.org/slides/2010/confidence.pdf)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Inside the Windows NT Registry](https://www.itprotoday.com/windows-78/inside-windows-nt-registry)
 - [Push the Red Button](https://moyix.blogspot.com/search/label/registry)
@@ -103,10 +126,5 @@ Lista exaustiva de fontes sobre o Registro: docs, blogs, papers, software open-s
 - [Recovering deleted data from the Windows registry](http://sentinelchicken.com/research/registry_recovery/)
 - [Microsoft Kernel Integer Overflow Vulnerability](https://www.fortinet.com/blog/threat-research/microsoft-kernel-integer-overflow-vulnerability)
 
-
-## Posts do Project Zero citados neste post
-
-- [219 — The Windows Registry Adventure #2: A brief history of the feature](219-2024-04-the-windows-registry-adventure-2.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2024/221-2024-06-project-naptime.md) · [Next post →](../../posts/2024/223-2024-10-effective-fuzzing-dav1d-case-study.md)

@@ -1,27 +1,48 @@
-# Testing race conditions with memory access tracing and stack-based delay injection
+# 254 · Testing race conditions with memory access tracing and stack-based delay injection
 
-> **Testando race conditions com tracing e injeção de atraso**
+🇧🇷 [Leia em português](254-2026-09-maccconc-race-condition.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 254 |
-| Data | 2026-09-08 |
-| Autor | Jann Horn |
-| Tamanho | ~3626 palavras (~16 min de leitura) |
-| Tags | `race conditions`, `kernel`, `testing`, `TSAN` |
-| Link | https://projectzero.google/2026/09/maccconc-race-condition.html |
+| **Date** | 2026-09-08 |
+| **Author** | Jann Horn |
+| **Reading time** | ~16 min (3626 words) |
+| **Type** | Fuzzing & tooling |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Linux](../../TOPICS.md#platforms-linux) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel) |
+| **Bug classes** | [Race condition / TOCTOU](../../TOPICS.md#bug_classes-race-condition) |
+| **Techniques** | [Winning races](../../TOPICS.md#techniques-race-winning) |
+| **Keywords** | `delay-injection`, `asan`, `tsan`, `kcov`, `regression-tests` |
+| **Original post** | https://projectzero.google/2026/09/maccconc-race-condition.html |
 
-## Resumo
+## Summary
 
-Jann Horn propõe técnica para confirmar/testar races: rastrear acessos a memória (ASAN/TSAN/KCOV) e injetar atrasos baseados em stack para forçar ordens de execução.
+Jann Horn proposes a technique to confirm/test races: tracing memory accesses (ASAN/TSAN/KCOV) and injecting stack-based delays to force execution orders.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Instrumentação de acessos
+- [ ] Memory access instrumentation
 - [ ] Delay injection
-- [ ] Regression tests para races
+- [ ] Regression tests for races
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [PAWNYABLE: Linux kernel exploitation](https://pawnyable.cafe/linux-kernel/) — Step-by-step Linux kernel exploitation course with QEMU images: stack/heap overflows, UAF, races, SMEP/SMAP/KPTI bypass. <sub>course · intermediate</sub>
+- [Google kernelCTF](https://google.github.io/security-research/kernelctf/rules.html) — Google's live Linux kernel exploitation program; the submitted exploits in google/security-research are excellent study material. <sub>CTF / wargame · advanced</sub>
+- [pwnable.kr](http://pwnable.kr/) — Always-on wargame with pwn challenges from toddler's bottle to hacker's secret. <sub>CTF / wargame · intermediate</sub>
+
+**Project Zero tools used in this post:**
+
+- [googleprojectzero/MAccConc](https://github.com/googleprojectzero/MAccConc) — Memory access tracing and delay injection to test race conditions.
+
+## Read first
+
+- [🟡 180 Designing sockfuzzer, a network syscall fuzzer for XNU](../../posts/2021/180-2021-04-designing-sockfuzzer-network-syscall.md "Designing sockfuzzer, a network syscall fuzzer for XNU")
+
+<details><summary>Sections of the original post</summary>
 
 - Summary
 - Prior work
@@ -45,22 +66,17 @@ Jann Horn propõe técnica para confirmar/testar races: rastrear acessos a memó
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
 - [Snowboard](https://dl.acm.org/doi/10.1145/3477132.3483549)
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [Catch me if you can](https://github.com/googleprojectzero/SockFuzzer/blob/main/third_party/concurrence/presentations/catch_me_if_you_can.pdf)
 - [recording (YouTube)](https://www.youtube.com/watch?v=OpQvXGJcH4s)
 - [SKI](https://www.usenix.org/conference/osdi14/technical-sessions/presentation/fonseca)
 
-
-## Posts do Project Zero citados neste post
-
-- [180 — Designing sockfuzzer, a network syscall fuzzer for XNU](../2021/180-2021-04-designing-sockfuzzer-network-syscall.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2026/253-2026-05-pixel-10-exploit.md) · [Next post →](../../posts/2026/255-2026-09-windows-dangling-com.md)

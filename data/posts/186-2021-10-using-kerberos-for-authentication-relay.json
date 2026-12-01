@@ -1,0 +1,109 @@
+{
+  "id": 186,
+  "file": "186-2021-10-using-kerberos-for-authentication-relay",
+  "title": "Using Kerberos for Authentication Relay Attacks",
+  "title_pt": "Kerberos para ataques de relay de autenticação",
+  "date": "2021-10-20",
+  "author": "James Forshaw",
+  "words": 11417,
+  "url": "https://projectzero.google/2021/10/using-kerberos-for-authentication-relay.html",
+  "kind": "research",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "network",
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "auth-relay"
+  ],
+  "keywords": [
+    "kerberos",
+    "ap-req",
+    "spn",
+    "channel-binding",
+    "dcom",
+    "active-directory"
+  ],
+  "cves": [
+    "CVE-2021-36942"
+  ],
+  "summary": {
+    "en": "Forshaw shows that Kerberos relay is possible over several protocols (DCOM, HTTP, MSRPC), discussing requirements, SPNs and mitigations.",
+    "pt": "Forshaw mostra que relay de Kerberos é possível em vários protocolos (DCOM, HTTP, MSRPC), discutindo requisitos, SPNs e mitigações."
+  },
+  "topics": {
+    "en": [
+      "Kerberos and AP-REQ",
+      "Relay attacks (NTLM vs. Kerberos)",
+      "SPNs and channel binding"
+    ],
+    "pt": [
+      "Kerberos e AP-REQ",
+      "Relay attacks (NTLM vs Kerberos)",
+      "SPNs e channel binding"
+    ]
+  },
+  "sections": [
+    "Background",
+    "Why are there no Kerberos Relay Attacks?",
+    "Kerberos Relay Requirements",
+    "Sniffing and Proxying Traffic",
+    "IPSec and AuthIP",
+    "MSRPC",
+    "DCOM",
+    "HTTP",
+    "WinINET (Internet Explorer 11)",
+    "WinHTTP (WebDAV WebClient)",
+    "Chromium M93",
+    "Firefox 91",
+    ".NET Framework 4.8",
+    ".NET 5.0",
+    ".NET 6.0",
+    "HTTP Overview",
+    "LDAP",
+    "SMB",
+    "Marshaled Target Information SPN",
+    "Microsoft's Response to the Research",
+    "Available Mitigations",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Active Directory Certificate Services web enrollment service",
+      "url": "https://specterops.io/assets/resources/Certified_Pre-Owned.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Shmat securecomm10",
+      "url": "https://www.cs.cornell.edu/~shmat/shmat_securecomm10.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Sagi Sheinfeld Eyal Karni Yaron Zinar Using Machine in the Middle to Attack Active Directory Authentication Schemes",
+      "url": "https://media.defcon.org/DEF%20CON%2029/DEF%20CON%2029%20presentations/Sagi%20Sheinfeld%20Eyal%20Karni%20Yaron%20Zinar%20-%20Using%20Machine-in-the-Middle%20to%20Attack%20Active%20Directory%20Authentication%20Schemes.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Extended Protection for Authentication (EPA)",
+      "url": "https://msrc-blog.microsoft.com/2009/12/08/extended-protection-for-authentication/"
+    },
+    {
+      "kind": "blog",
+      "label": "Krbrelayx unconstrained delegation abuse toolkit",
+      "url": "https://dirkjanm.io/krbrelayx-unconstrained-delegation-abuse-toolkit/"
+    },
+    {
+      "kind": "blog",
+      "label": "Exploiting adidns",
+      "url": "https://www.netspi.com/blog/technical/network-penetration-testing/exploiting-adidns/"
+    }
+  ],
+  "cites": []
+}

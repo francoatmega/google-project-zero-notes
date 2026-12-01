@@ -1,0 +1,92 @@
+{
+  "id": 180,
+  "file": "180-2021-04-designing-sockfuzzer-network-syscall",
+  "title": "Designing sockfuzzer, a network syscall fuzzer for XNU",
+  "title_pt": "Projetando sockfuzzer: fuzzer de syscalls de rede do XNU",
+  "date": "2021-04-22",
+  "author": "Ned Williamson",
+  "words": 10030,
+  "url": "https://projectzero.google/2021/04/designing-sockfuzzer-network-syscall.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "macos",
+    "ios"
+  ],
+  "components": [
+    "kernel",
+    "network"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "sockfuzzer",
+    "xnu",
+    "libfuzzer",
+    "protobuf",
+    "userland-port"
+  ],
+  "cves": [
+    "CVE-2019-8605"
+  ],
+  "summary": {
+    "en": "Ned Williamson compiles XNU's networking code in userspace to fuzz it with libFuzzer: boot, allocation, user memory access, threads, randomness and packet delivery.",
+    "pt": "Ned Williamson compila o código de rede do XNU em userspace para fuzzing com libFuzzer: boot, alocação, acesso à memória do usuário, threads, aleatoriedade e entrega de pacotes."
+  },
+  "topics": {
+    "en": [
+      "Porting a kernel to userland for fuzzing",
+      "Stubbing subsystems",
+      "Structured fuzzing (protobuf)"
+    ],
+    "pt": [
+      "Portar kernel para userland para fuzzing",
+      "Stubbing de subsistemas",
+      "Fuzzing estruturado (protobuf)"
+    ]
+  },
+  "sections": [
+    "Choosing Networking",
+    "Booting Up",
+    "Dynamic Memory Allocation",
+    "Accessing User Memory",
+    "Synchronization and Threads",
+    "Randomness",
+    "Authentication",
+    "Packet Delivery"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "in the bind syscall (YouTube)",
+      "url": "https://youtu.be/8cOx7vfszZU?t=366"
+    },
+    {
+      "kind": "blog",
+      "label": "The mbuf API is the stuff of nightmares",
+      "url": "https://securitylab.github.com/research/apple-xnu-icmp-error-CVE-2018-4407"
+    },
+    {
+      "kind": "blog",
+      "label": "Pulling jpegs out of thin air",
+      "url": "https://lcamtuf.blogspot.com/2014/11/pulling-jpegs-out-of-thin-air.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Return of the ios sandbox escape lightspeeds back in the race",
+      "url": "https://www.synacktiv.com/en/publications/return-of-the-ios-sandbox-escape-lightspeeds-back-in-the-race.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Apple reopens security flaw ios iphone",
+      "url": "https://www.theguardian.com/technology/2019/aug/20/apple-reopens-security-flaw-ios-iphone"
+    }
+  ],
+  "cites": [
+    128
+  ]
+}

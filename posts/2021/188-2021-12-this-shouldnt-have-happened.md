@@ -1,27 +1,41 @@
-# This shouldn't have happened: A vulnerability postmortem
+# 188 · This shouldn't have happened: A vulnerability postmortem
 
-> **This shouldn't have happened: postmortem de vulnerabilidade (NSS)**
+🇧🇷 [Leia em português](188-2021-12-this-shouldnt-have-happened.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 188 |
-| Data | 2021-12-01 |
-| Autor | Tavis Ormandy |
-| Tamanho | ~2099 palavras (~9 min de leitura) |
-| Tags | `NSS`, `fuzzing`, `postmortem` |
-| Link | https://projectzero.google/2021/12/this-shouldnt-have-happened.html |
+| **Date** | 2021-12-01 |
+| **Author** | Tavis Ormandy |
+| **Reading time** | ~8 min (1916 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Components** | [Libraries, compilers & AI tooling](../../TOPICS.md#components-toolchain) |
+| **Bug classes** | [Heap overflow](../../TOPICS.md#bug_classes-heap-overflow) |
+| **Techniques** | [Fuzzing](../../TOPICS.md#techniques-fuzzing) |
+| **Keywords** | `nss`, `signature-verification`, `postmortem` |
+| **CVEs** | [CVE-2021-43527](https://www.cve.org/CVERecord?id=CVE-2021-43527) |
+| **Original post** | https://projectzero.google/2021/12/this-shouldnt-have-happened.html |
 
-## Resumo
+## Summary
 
-Tavis encontra overflow trivial em verificação de assinatura no NSS e analisa por que fuzzing e revisão não o encontraram: limites arbitrários, falta de testes end-to-end.
+Tavis finds a trivial overflow in NSS signature verification and analyses why fuzzing and review missed it: arbitrary limits and missing end-to-end tests.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Lacunas de fuzzing
-- [ ] Limites arbitrários de tamanho
-- [ ] Lições de engenharia
+- [ ] Fuzzing gaps
+- [ ] Arbitrary size limits
+- [ ] Engineering lessons
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Fuzzing101 (Antonio Morales)](https://github.com/antonio-morales/Fuzzing101) — Ten exercises that reproduce real CVEs with AFL++ (libraries, parsers, the kernel), each with a solution. <sub>lab · beginner</sub>
+- [libFuzzer tutorial (google/fuzzing)](https://github.com/google/fuzzing/blob/master/tutorial/libFuzzerTutorial.md) — Short hands-on tutorial for writing in-process fuzz targets with libFuzzer and sanitizers. <sub>lab · beginner</sub>
+- [OSS-Fuzz](https://google.github.io/oss-fuzz/) — Continuous fuzzing for open-source projects; reading its fuzz targets is a great way to learn harness design. <sub>tool · intermediate</sub>
+
+<details><summary>Sections of the original post</summary>
 
 - Introduction
 - Analysis
@@ -42,13 +56,12 @@ Tavis encontra overflow trivial em verificação de assinatura no NSS e analisa 
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Memory safety](https://research.mozilla.org/rust/)
 - [Nss fuzzing corpus](https://github.com/mozilla/nss-fuzzing-corpus)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2021/187-2021-10-windows-exploitation-tricks-relaying.md) · [Next post →](../../posts/2021/189-2021-12-a-deep-dive-into-nso-zero-click.md)

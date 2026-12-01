@@ -1,0 +1,69 @@
+{
+  "id": 11,
+  "file": "011-2014-12-internet-explorer-epm-sandbox-escape",
+  "title": "Internet Explorer EPM Sandbox Escape CVE-2014-6350",
+  "title_pt": "Sandbox escape do IE EPM (CVE-2014-6350)",
+  "date": "2014-12-01",
+  "author": "James Forshaw",
+  "words": 3737,
+  "url": "https://projectzero.google/2014/12/internet-explorer-epm-sandbox-escape.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "sandbox",
+    "browser",
+    "ipc"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "com-abuse",
+    "sandbox-escape"
+  ],
+  "keywords": [
+    "internet-explorer",
+    "epm",
+    "com",
+    "marshaling",
+    "ftm"
+  ],
+  "cves": [
+    "CVE-2014-6350"
+  ],
+  "summary": {
+    "en": "Forshaw explains an Internet Explorer Enhanced Protected Mode sandbox escape that abuses COM: interface marshaling, the free-threaded marshaler and building a fake vtable to get code execution in the broker.",
+    "pt": "Forshaw explica um sandbox escape do Internet Explorer Enhanced Protected Mode que abusa de COM: marshaling de interfaces, free-threaded marshaler e construção de uma vtable falsa para obter execução de código no broker."
+  },
+  "topics": {
+    "en": [
+      "COM threading models, apartments and marshaling",
+      "Free-Threaded Marshaler (FTM)",
+      "IE broker/sandbox architecture",
+      "Leaking a per-process secret and a fake vtable"
+    ],
+    "pt": [
+      "Modelos de threading do COM, apartments e marshaling",
+      "Free-Threaded Marshaler (FTM)",
+      "Arquitetura broker/sandbox do IE",
+      "Vazamento de segredo por processo e vtable falsa"
+    ]
+  },
+  "sections": [
+    "Posted by James Forshaw",
+    "What Was the Vulnerability?",
+    "Exploiting the Vulnerability",
+    "COM Threading Models, Apartments and Interface Marshaling",
+    "The Free-Threaded Marshaler",
+    "Escaping the Sandbox",
+    "Extract Per-Process Secret",
+    "Constructing a Fake V-Table",
+    "Marshaling an Object into Broker",
+    "Wrapping it Up"
+  ],
+  "references": [],
+  "cites": []
+}

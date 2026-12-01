@@ -1,0 +1,87 @@
+{
+  "id": 207,
+  "file": "207-2023-01-der-entitlements-brief-return-of",
+  "title": "DER Entitlements: The (Brief) Return of the Psychic Paper",
+  "title_pt": "DER Entitlements: o breve retorno do Psychic Paper",
+  "date": "2023-01-12",
+  "author": "Ivan Fratric",
+  "words": 4481,
+  "url": "https://projectzero.google/2023/01/der-entitlements-brief-return-of.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "ios",
+    "macos"
+  ],
+  "components": [
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "parser-differential"
+  ],
+  "keywords": [
+    "entitlements",
+    "der",
+    "code-signing",
+    "psychic-paper"
+  ],
+  "cves": [
+    "CVE-2022-42855"
+  ],
+  "summary": {
+    "en": "A bug in DER entitlement parsing (libCoreEntitlements) that allowed having different entitlements for different verifiers.",
+    "pt": "Bug no parsing de entitlements DER (libCoreEntitlements) que permitia ter entitlements diferentes para diferentes verificadores."
+  },
+  "topics": {
+    "en": [
+      "Entitlements and code signing",
+      "Parser differentials",
+      "DER encoding"
+    ],
+    "pt": [
+      "Entitlements e code signing",
+      "Parser differentials",
+      "DER encoding"
+    ]
+  },
+  "sections": [
+    "DER Entitlements",
+    "How entitlements are checked",
+    "libCoreEntitlements",
+    "Interlude: SHA1 Collisions",
+    "The actual bug",
+    "Exploitation",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "X.690 standard",
+      "url": "https://www.itu.int/ITU-T/studygroups/com17/languages/X.690-0207.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "SHA-1 is a Shambles",
+      "url": "https://eprint.iacr.org/2020/014.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Here",
+      "url": "https://www.blackhat.com/us-22/briefings/schedule/index.html#xmpp-stanza-smuggling-or-how-i-hacked-zoom-26618"
+    },
+    {
+      "kind": "talk",
+      "label": "here (YouTube)",
+      "url": "https://www.youtube.com/watch?v=ERaRNsvCBrw"
+    },
+    {
+      "kind": "blog",
+      "label": "Psychic Paper",
+      "url": "https://blog.siguza.net/psychicpaper/"
+    }
+  ],
+  "cites": []
+}

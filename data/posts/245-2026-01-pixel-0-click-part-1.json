@@ -1,0 +1,92 @@
+{
+  "id": 245,
+  "file": "245-2026-01-pixel-0-click-part-1",
+  "title": "A 0-click exploit chain for the Pixel 9 Part 1: Decoding Dolby",
+  "title_pt": "Cadeia 0-click no Pixel 9, parte 1: Dolby",
+  "date": "2026-01-14",
+  "author": "Natalie Silvanovich",
+  "words": 10673,
+  "url": "https://projectzero.google/2026/01/pixel-0-click-part-1.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "media"
+  ],
+  "bug_classes": [
+    "out-of-bounds",
+    "integer-overflow"
+  ],
+  "techniques": [
+    "zero-click",
+    "rop"
+  ],
+  "keywords": [
+    "pixel-9",
+    "dolby",
+    "udc",
+    "e-ac-3",
+    "mediacodec",
+    "audio-transcription"
+  ],
+  "cves": [
+    "CVE-2025-36934",
+    "CVE-2025-49415",
+    "CVE-2025-54957"
+  ],
+  "summary": {
+    "en": "Automatic audio transcription makes the Dolby Unified Decoder a 0-click surface; Natalie exploits a bug (CVE-2025-54957) up to PC control in mediacodec.",
+    "pt": "Transcrição automática de áudio torna o Dolby Unified Decoder superfície 0-click; Natalie explora bug (CVE-2025-54957) até controlar PC no mediacodec."
+  },
+  "topics": {
+    "en": [
+      "0-click surface from AI features",
+      "Dolby UDC / E-AC-3",
+      "Write-what-where and PC control"
+    ],
+    "pt": [
+      "Superfície 0-click por recursos de IA",
+      "Dolby UDC / E-AC-3",
+      "Write-what-where e controle de PC"
+    ]
+  },
+  "sections": [
+    "The Dolby Unified Decoder",
+    "The Bug",
+    "Decoder Memory Layout",
+    "Write what where?",
+    "Extending the evo heap",
+    "Controlling PC",
+    "Non-contiguous Overwrites",
+    "Overwriting payload_extra",
+    "Calling Controllable Functions",
+    "What’s the plan, (Seth and) Jann?",
+    "The Exploit",
+    "longmem",
+    "1_adjust_write_heap",
+    "2_adjust_write_heap_special",
+    "3_adjust_write_heap",
+    "4_adjust_write_heap_special",
+    "5_do_heap_write",
+    "6_write_pc",
+    "7_garbage",
+    "8_write_str_str",
+    "10_write_x0",
+    "12_write_x1",
+    "14_write_fopen",
+    "16_garbage to 23_garbage",
+    "24_write_str_str"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Ts 102366v010401p",
+      "url": "https://www.etsi.org/deliver/etsi_ts/102300_102399/102366/01.04.01_60/ts_102366v010401p.pdf"
+    }
+  ],
+  "cites": [
+    246
+  ]
+}

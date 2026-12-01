@@ -1,0 +1,74 @@
+{
+  "id": 225,
+  "file": "225-2024-11-from-naptime-to-big-sleep",
+  "title": "From Naptime to Big Sleep: Using Large Language Models To Catch Vulnerabilities In Real-World Code",
+  "title_pt": "Do Naptime ao Big Sleep: LLM acha bug real",
+  "date": "2024-11-01",
+  "author": "the Big Sleep team",
+  "words": 2454,
+  "url": "https://projectzero.google/2024/10/from-naptime-to-big-sleep.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "toolchain"
+  ],
+  "bug_classes": [
+    "stack-overflow"
+  ],
+  "techniques": [
+    "ai-assisted",
+    "variant-analysis"
+  ],
+  "keywords": [
+    "big-sleep",
+    "llm",
+    "sqlite",
+    "deepmind"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Big Sleep (PZ + DeepMind) finds an exploitable stack buffer underflow in SQLite before release, the first real unknown bug found by an AI agent.",
+    "pt": "O Big Sleep (PZ + DeepMind) encontra um stack buffer underflow explorável no SQLite antes do release, primeiro bug real desconhecido achado por agente de IA."
+  },
+  "topics": {
+    "en": [
+      "Variant analysis with LLMs",
+      "SQLite and the bug found",
+      "Comparison with fuzzing"
+    ],
+    "pt": [
+      "Variant analysis com LLM",
+      "SQLite e bug encontrado",
+      "Comparação com fuzzing"
+    ]
+  },
+  "sections": [
+    "Trajectory Highlights",
+    "What about Fuzzing?",
+    "Conclusion",
+    "The Big Sleep Team"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Post asc sqlite",
+      "url": "https://team-atlanta.github.io/blog/post-asc-sqlite/"
+    },
+    {
+      "kind": "blog",
+      "label": "0 days exploited wild 2022",
+      "url": "https://blog.google/threat-analysis-group/0-days-exploited-wild-2022/%23:~:text=Over%252040%2525%2520of%2520the%25200%252Ddays%2520discovered%2520were%2520variants%2520of%2520previously%2520reported%2520vulnerabilities"
+    },
+    {
+      "kind": "blog",
+      "label": "Michal Zalewski’s blog post on fuzzing SQLite",
+      "url": "https://lcamtuf.blogspot.com/2015/04/finding-bugs-in-sqlite-easy-way.html"
+    }
+  ],
+  "cites": [
+    221
+  ]
+}

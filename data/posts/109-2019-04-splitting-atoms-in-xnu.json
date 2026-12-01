@@ -1,0 +1,87 @@
+{
+  "id": 109,
+  "file": "109-2019-04-splitting-atoms-in-xnu",
+  "title": "Splitting atoms in XNU",
+  "title_pt": "Splitting atoms in XNU",
+  "date": "2019-04-01",
+  "author": "Ian Beer",
+  "words": 7084,
+  "url": "https://projectzero.google/2019/04/splitting-atoms-in-xnu.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "macos",
+    "ios"
+  ],
+  "components": [
+    "kernel",
+    "ipc",
+    "sandbox"
+  ],
+  "bug_classes": [
+    "race-condition",
+    "heap-overflow"
+  ],
+  "techniques": [
+    "sandbox-escape",
+    "pac-bypass"
+  ],
+  "keywords": [
+    "xnu",
+    "vm-map-copy",
+    "double-fetch",
+    "xpc",
+    "toctou"
+  ],
+  "cves": [
+    "CVE-2017-2456",
+    "CVE-2019-6213"
+  ],
+  "summary": {
+    "en": "A locking bug in XNU's virtual memory subsystem creates unexpected shared memory, yielding a TOCTOU that turns into a heap overflow in XPC, used to escape the sandbox; includes a discussion of PAC.",
+    "pt": "Bug de locking no subsistema de memória virtual do XNU cria memória compartilhada inesperada, gerando um TOCTOU que vira heap overflow no XPC, usado para escapar do sandbox; inclui discussão de PAC."
+  },
+  "topics": {
+    "en": [
+      "XNU virtual memory and vm_map_copy",
+      "Double fetch / TOCTOU",
+      "XPC parsing",
+      "Userspace PAC primitives"
+    ],
+    "pt": [
+      "Memória virtual do XNU e vm_map_copy",
+      "Double fetch / TOCTOU",
+      "XPC parsing",
+      "PAC primitives em userspace"
+    ]
+  },
+  "sections": [
+    "TL;DR",
+    "Part I: A virtual memory bug",
+    "What's in your space?",
+    "Copyin'",
+    "Only mostly atomic...",
+    "Overlap",
+    "build-your-own-bug with virtual memory issues",
+    "Part II: Escaping userspace sandboxes with PAC",
+    "unPACking Pointer Authentication Codes",
+    "PAC primitives",
+    "Necessary compromises...",
+    "Exploiting memory corruption in the presence of PAC",
+    "goto 10",
+    "Gadget Collection",
+    "Stealing sock(et)s",
+    "remote space introspection",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "BeVX 2018 Crashing to root",
+      "url": "https://bazad.github.io/presentations/beVX-2018-Crashing-to-root.pdf"
+    }
+  ],
+  "cites": [
+    105
+  ]
+}

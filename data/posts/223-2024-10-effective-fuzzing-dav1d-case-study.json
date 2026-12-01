@@ -1,0 +1,61 @@
+{
+  "id": 223,
+  "file": "223-2024-10-effective-fuzzing-dav1d-case-study",
+  "title": "Effective Fuzzing: A Dav1d Case Study",
+  "title_pt": "Fuzzing efetivo: estudo de caso Dav1d",
+  "date": "2024-10-03",
+  "author": "Nick Galloway",
+  "words": 1770,
+  "url": "https://projectzero.google/2024/10/effective-fuzzing-dav1d-case-study.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "media"
+  ],
+  "bug_classes": [
+    "integer-overflow",
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "dav1d",
+    "av1",
+    "oss-fuzz",
+    "fuzzing-space"
+  ],
+  "cves": [
+    "CVE-2024-1580"
+  ],
+  "summary": {
+    "en": "An integer overflow in the dav1d AV1 decoder (CVE-2024-1580) that OSS-Fuzz did not find; explains defining the fuzzing space and the modified fuzzer.",
+    "pt": "Integer overflow no decodificador AV1 dav1d (CVE-2024-1580) que o OSS-Fuzz não achou; explica a definição do espaço de fuzzing e o fuzzer modificado."
+  },
+  "topics": {
+    "en": [
+      "Limitations of existing fuzzers",
+      "Defining the input space",
+      "Integer overflow to OOB write"
+    ],
+    "pt": [
+      "Limitações de fuzzers existentes",
+      "Definição do espaço de entradas",
+      "Integer overflow → OOB write"
+    ]
+  },
+  "sections": [
+    "Background",
+    "Dav1d",
+    "The integer overflow",
+    "Fuzzing Space Definition",
+    "Modified Dav1d Fuzzer",
+    "Conclusion",
+    "P.S.: OSS-Fuzz Bughunters Reward Program"
+  ],
+  "references": [],
+  "cites": []
+}

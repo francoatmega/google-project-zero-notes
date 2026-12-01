@@ -1,0 +1,72 @@
+{
+  "id": 183,
+  "file": "183-2021-08-understanding-network-access-windows-app",
+  "title": "Understanding Network Access in Windows AppContainers",
+  "title_pt": "Acesso à rede em AppContainers Windows",
+  "date": "2021-08-19",
+  "author": "James Forshaw",
+  "words": 8076,
+  "url": "https://projectzero.google/2021/08/understanding-network-access-windows-app.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "network",
+    "sandbox"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "sandbox-escape",
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "wfp",
+    "windows-filtering-platform",
+    "appcontainer",
+    "firewall",
+    "capabilities"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "The architecture of the Windows Filtering Platform (layers, filters, callout drivers) and how capabilities restrict networking in AppContainers, with bugs found.",
+    "pt": "Arquitetura do Windows Filtering Platform (layers, filters, callout drivers) e como capabilities restringem rede em AppContainers, com bugs encontrados."
+  },
+  "topics": {
+    "en": [
+      "Windows Filtering Platform",
+      "AppContainer capabilities",
+      "Inspecting firewall configuration"
+    ],
+    "pt": [
+      "Windows Filtering Platform",
+      "AppContainer capabilities",
+      "Inspeção de configuração de firewall"
+    ]
+  },
+  "sections": [
+    "Windows Firewall Architecture Primer",
+    "Layers, Sublayers and Filters",
+    "Filter Conditions",
+    "Inspecting the Firewall Configuration",
+    "Layer Configuration",
+    "Filter Configuration",
+    "Callout Drivers",
+    "AppContainer Network Restrictions",
+    "Client Capabilities",
+    "Server Capabilities",
+    "Localhost Access",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Find wfp callouts",
+      "url": "https://codemachine.com/articles/find_wfp_callouts.html"
+    }
+  ],
+  "cites": []
+}

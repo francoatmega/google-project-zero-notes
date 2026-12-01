@@ -1,0 +1,55 @@
+{
+  "id": 93,
+  "file": "093-2018-10-deja-xnu",
+  "title": "Deja-XNU",
+  "title_pt": "Deja-XNU",
+  "date": "2018-10-18",
+  "author": "Ian Beer",
+  "words": 4035,
+  "url": "https://projectzero.google/2018/10/deja-xnu.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [
+    "integer-overflow",
+    "logic-bug"
+  ],
+  "techniques": [
+    "exploit-reliability"
+  ],
+  "keywords": [
+    "xnu",
+    "pangu",
+    "ios-7"
+  ],
+  "cves": [
+    "CVE-2014-4388",
+    "CVE-2014-4389",
+    "CVE-2014-4418",
+    "CVE-2014-4461"
+  ],
+  "summary": {
+    "en": "Ian Beer revisits an old Pangu bug and a similar new one to build a \"perfect\" exploit for iOS 7.1.2, reflecting on how the state of the art has evolved.",
+    "pt": "Ian Beer revisita um bug antigo do Pangu e um bug novo similar para construir um exploit \"perfeito\" para iOS 7.1.2, refletindo sobre a evolução do estado da arte."
+  },
+  "topics": {
+    "en": [
+      "Revisiting old bugs with new knowledge",
+      "XNU kernel exploitation",
+      "Exploit reliability"
+    ],
+    "pt": [
+      "Revisitar bugs antigos com conhecimento novo",
+      "Exploração do kernel XNU",
+      "Confiabilidade de exploits"
+    ]
+  },
+  "sections": [],
+  "references": [],
+  "cites": []
+}

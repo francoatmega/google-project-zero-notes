@@ -1,27 +1,45 @@
-# TFW you-get-really-excited-you-patch-diffed-a-0day-used-in-the-wild-but-then-find-out-it-is-the-wrong-vuln
+# 139 · TFW you-get-really-excited-you-patch-diffed-a-0day-used-in-the-wild-but-then-find-out-it-is-the-wrong-vuln
 
-> **Patch diff de 0-day ITW... do bug errado**
+🇧🇷 [Leia em português](139-2020-04-tfw-you-get-really-excited-you-patch.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 139 |
-| Data | 2020-04-02 |
-| Autor | Maddie Stone |
-| Tamanho | ~5360 palavras (~23 min de leitura) |
-| Tags | `Windows`, `win32k`, `patch diffing`, `ITW` |
-| Link | https://projectzero.google/2020/04/tfw-you-get-really-excited-you-patch.html |
+| **Date** | 2020-04-02 |
+| **Author** | Maddie Stone |
+| **Reading time** | ~23 min (5360 words) |
+| **Type** | In-the-wild analysis |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel) |
+| **Bug classes** | [Use-after-free](../../TOPICS.md#bug_classes-use-after-free) |
+| **Techniques** | [Patch diffing / analysis](../../TOPICS.md#techniques-patch-analysis), [Reverse engineering](../../TOPICS.md#techniques-reverse-engineering) |
+| **Keywords** | `win32k`, `windows-7`, `xxxnextwindow`, `root-cause-analysis` |
+| **CVEs** | [CVE-2016-7255](https://www.cve.org/CVERecord?id=CVE-2016-7255), [CVE-2019-1362](https://www.cve.org/CVERecord?id=CVE-2019-1362), [CVE-2019-13720](https://www.cve.org/CVERecord?id=CVE-2019-13720), [CVE-2019-1433](https://www.cve.org/CVERecord?id=CVE-2019-1433), [CVE-2019-1458](https://www.cve.org/CVERecord?id=CVE-2019-1458), [CVE-2019-1468](https://www.cve.org/CVERecord?id=CVE-2019-1468) |
+| **Original post** | https://projectzero.google/2020/04/tfw-you-get-really-excited-you-patch.html |
 
-## Resumo
+## Summary
 
-Maddie Stone faz patch diff do win32k para CVE-2019-1458 e descobre que achou outra vulnerabilidade; documenta o processo e a causa raiz.
+Maddie Stone patch-diffs win32k for CVE-2019-1458 and discovers she found a different vulnerability; documents the process and root cause.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Patch diffing no Windows 7
+- [ ] Patch diffing on Windows 7
 - [ ] win32k xxxNextWindow
 - [ ] Root cause analysis
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [0days In-the-Wild root cause analyses (Project Zero)](https://googleprojectzero.github.io/0days-in-the-wild/) — Project Zero's tracker and RCAs of every detected ITW 0-day — perfect for practising root cause and variant analysis. <sub>reading · intermediate</sub>
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+- [HackSys Extreme Vulnerable Driver (HEVD)](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver) — Intentionally vulnerable Windows driver with stack/pool overflows, UAF, type confusion, double fetch and more. <sub>lab · intermediate</sub>
+
+## Read first
+
+- [🔴 127 Bad Binder: Android In-The-Wild Exploit](../../posts/2019/127-2019-11-bad-binder-android-in-wild-exploit.md "Bad Binder: Android In-The-Wild Exploit")
+
+<details><summary>Sections of the original post</summary>
 
 - INTRODUCTION
 - MY PROCESS
@@ -48,9 +66,9 @@ Maddie Stone faz patch diff do win32k para CVE-2019-1458 e descobre que achou ou
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [Maddie Stone Whatsup with WhatsApp A Detailed Walk Through of Reverse Engineering CVE 2019 3568](https://thecyberwire.com/stories/Maddie-Stone-Whatsup-with-WhatsApp-A-Detailed-Walk-Through-of-Reverse-Engineering-CVE-2019-3568.html)
 - [Slides](https://github.com/maddiestone/ConPresentations/raw/master/Jailbreak2019.WhatsUpWithWhatsApp.pdf)
@@ -58,16 +76,11 @@ Maddie Stone faz patch diff do win32k para CVE-2019-1458 e descobre que achou ou
 - [Slides](https://j00ru.vexillium.org/slides/2012/zeronights.pdf)
 - [Kernel Attacks through User-Mode Callbacks](https://media.blackhat.com/bh-us-11/Mandt/BH_US_11_Mandt_win32k_WP.pdf)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Cve 2019 1458 POC](https://github.com/piotrflorczyk/cve-2019-1458_POC)
 - [One bit rule system analyzing cve 2016 7255 exploit wild](https://blog.trendmicro.com/trendlabs-security-intelligence/one-bit-rule-system-analyzing-cve-2016-7255-exploit-wild/)
 - [Kernel exploitation r0 to r3 transitions via keusermodecallback](https://j00ru.vexillium.org/2010/09/kernel-exploitation-r0-to-r3-transitions-via-keusermodecallback/)
 
-
-## Posts do Project Zero citados neste post
-
-- [127 — Bad Binder: Android In-The-Wild Exploit](../2019/127-2019-11-bad-binder-android-in-wild-exploit.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2020/138-2020-02-escaping-chrome-sandbox-with-ridl.md) · [Next post →](../../posts/2020/140-2020-04-you-wont-believe-what-this-one-line.md)

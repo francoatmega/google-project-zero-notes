@@ -1,0 +1,78 @@
+{
+  "id": 62,
+  "file": "062-2017-02-lifting-hyper-visor-bypassing-samsungs",
+  "title": "Lifting the (Hyper) Visor: Bypassing Samsung’s Real-Time Kernel Protection",
+  "title_pt": "Lifting the (Hyper) Visor: bypass do RKP da Samsung",
+  "date": "2017-02-08",
+  "author": "Gal Beniamini",
+  "words": 5658,
+  "url": "https://projectzero.google/2017/02/lifting-hyper-visor-bypassing-samsungs.html",
+  "kind": "mitigation",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "hypervisor",
+    "kernel"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "kaslr-bypass",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "samsung",
+    "rkp",
+    "el2",
+    "stage-2",
+    "kernel-integrity"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Gal Beniamini analyses Samsung's Real-Time Kernel Protection (an EL2 hypervisor) and shows how to bypass each mitigation: KASLR, loading arbitrary kernel code, EL1 memory protections and stage 2 memory access.",
+    "pt": "Gal Beniamini analisa o Real-Time Kernel Protection da Samsung (hypervisor EL2) e mostra como contornar cada mitigação: KASLR, carregar código de kernel arbitrário, proteções de memória EL1 e acesso a memória stage 2."
+  },
+  "topics": {
+    "en": [
+      "ARM exception levels (EL1/EL2) and hypervisors",
+      "Kernel integrity monitoring",
+      "Stage 2 translation",
+      "Bypasses and design improvements"
+    ],
+    "pt": [
+      "ARM exception levels (EL1/EL2) e hipervisores",
+      "Kernel integrity monitoring",
+      "Stage 2 translation",
+      "Bypasses e melhorias de design"
+    ]
+  },
+  "sections": [
+    "HYP 101",
+    "Mitigation #1 - KASLR",
+    "Mitigation #2 - Loading Arbitrary Kernel Code",
+    "Mitigation #3 - Bypassing EL1 Memory Controls",
+    "Mitigation #4 - Accessing Stage 2 Unmapped Memory",
+    "Design Improvements to RKP"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Us 16 Fogh Using Undocumented CPU Behaviour To See Into Kernel Mode And Break KASLR In The Process",
+      "url": "https://www.blackhat.com/docs/us-16/materials/us-16-Fogh-Using-Undocumented-CPU-Behaviour-To-See-Into-Kernel-Mode-And-Break-KASLR-In-The-Process.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Us 16 Jang Breaking Kernel Address Space Layout Randomization KASLR With Intel TSX wp",
+      "url": "https://www.blackhat.com/docs/us-16/materials/us-16-Jang-Breaking-Kernel-Address-Space-Layout-Randomization-KASLR-With-Intel-TSX-wp.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "RKP documentation",
+      "url": "https://www2.samsungknox.com/en/blog/real-time-kernel-protection-rkp"
+    }
+  ],
+  "cites": [
+    60
+  ]
+}

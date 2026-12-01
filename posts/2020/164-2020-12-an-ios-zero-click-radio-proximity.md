@@ -1,30 +1,56 @@
-# An iOS zero-click radio proximity exploit odyssey
+# 164 · An iOS zero-click radio proximity exploit odyssey
 
-> **Odisseia de exploit iOS zero-click por proximidade de rádio (AWDL)**
+🇧🇷 [Leia em português](164-2020-12-an-ios-zero-click-radio-proximity.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 164 |
-| Data | 2020-12-01 |
-| Autor | Ian Beer |
-| Tamanho | ~30215 palavras (~131 min de leitura) |
-| Tags | `iOS`, `AWDL`, `Wi-Fi`, `zero-click`, `kernel` |
-| Link | https://projectzero.google/2020/12/an-ios-zero-click-radio-proximity.html |
+| **Date** | 2020-12-01 |
+| **Author** | Ian Beer |
+| **Reading time** | ~130 min (29913 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [iOS](../../TOPICS.md#platforms-ios) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel), [Wi-Fi & radio](../../TOPICS.md#components-wireless) |
+| **Bug classes** | [Heap overflow](../../TOPICS.md#bug_classes-heap-overflow) |
+| **Techniques** | [Zero-click / remote](../../TOPICS.md#techniques-zero-click), [Heap grooming / feng shui](../../TOPICS.md#techniques-heap-grooming), [PAC bypass](../../TOPICS.md#techniques-pac-bypass), [Reverse engineering](../../TOPICS.md#techniques-reverse-engineering) |
+| **Keywords** | `awdl`, `wifi`, `io80211`, `radio-proximity`, `wormable`, `implant` |
+| **CVEs** | [CVE-2020-3843](https://www.cve.org/CVERecord?id=CVE-2020-3843), [CVE-2020-9906](https://www.cve.org/CVERecord?id=CVE-2020-9906) |
+| **Original post** | https://projectzero.google/2020/12/an-ios-zero-click-radio-proximity.html |
 
-## Resumo
+## Summary
 
-Post monumental (~30k palavras) de Ian Beer: bug de memory corruption no kernel (IO80211AWDLPeer::parseAwdlSyncTreeTLV) alcançável via AWDL por rádio, e todo o processo até exploit wormable de kernel sem interação no iPhone 11 Pro.
+Ian Beer's monumental post (~30k words): a kernel memory corruption bug (IO80211AWDLPeer::parseAwdlSyncTreeTLV) reachable over the radio via AWDL, and the whole journey to a wormable, interaction-less kernel exploit on the iPhone 11 Pro.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] AWDL (Apple Wireless Direct Link) e frames 802.11
-- [ ] Reverse engineering de kext com IDA
-- [ ] Injeção de frames com hardware próprio
-- [ ] Heap grooming remoto no kernel
-- [ ] Bypass de PAC/mitigações
-- [ ] Implante demonstrativo
+- [ ] AWDL (Apple Wireless Direct Link) and 802.11 frames
+- [ ] Reverse engineering a kext with IDA
+- [ ] Frame injection with custom hardware
+- [ ] Remote kernel heap grooming
+- [ ] Bypassing PAC/mitigations
+- [ ] Demonstration implant
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+- [Nexmon (Broadcom Wi-Fi firmware patching)](https://github.com/seemoo-lab/nexmon) — C-based firmware patching framework for Broadcom Wi-Fi chips — hands-on with the firmware attacked in Over The Air. <sub>tool · advanced</sub>
+
+## Read first
+
+- [🔴 065 Over The Air: Exploiting Broadcom’s Wi-Fi Stack (Part 1)](../../posts/2017/065-2017-04-over-air-exploiting-broadcoms-wi-fi.md "Over The Air: Exploiting Broadcom’s Wi-Fi Stack (Part 1)")
+- [🔴 105 Examining Pointer Authentication on the iPhone XS](../../posts/2019/105-2019-02-examining-pointer-authentication-on.md "Examining Pointer Authentication on the iPhone XS")
+- [🟡 117 Implant Teardown](../../posts/2019/117-2019-08-implant-teardown.md "Implant Teardown")
+- [🟢 125 The story of Adobe Reader symbols](../../posts/2019/125-2019-10-the-story-of-adobe-reader-symbols.md "The story of Adobe Reader symbols")
+- [🔴 126 KTRW: The journey to build a debuggable iPhone](../../posts/2019/126-2019-10-ktrw-journey-to-build-debuggable-iphone.md "KTRW: The journey to build a debuggable iPhone")
+- [🔴 147 MMS Exploit Part 3: Constructing the Memory Corruption Primitives](../../posts/2020/147-2020-07-mms-exploit-part-3-constructing-primitives.md "MMS Exploit Part 3: Constructing the Memory Corruption Primitives")
+- [🔴 151 The core of Apple is PPL: Breaking the XNU kernel's kernel](../../posts/2020/151-2020-07-the-core-of-apple-is-ppl-breaking-xnu.md "The core of Apple is PPL: Breaking the XNU kernel's kernel")
+- [🔴 154 Exploiting Android Messengers with WebRTC: Part 2](../../posts/2020/154-2020-08-exploiting-android-messengers-part-2.md "Exploiting Android Messengers with WebRTC: Part 2")
+- [🔴 160 Attacking the Qualcomm Adreno GPU](../../posts/2020/160-2020-09-attacking-qualcomm-adreno-gpu.md "Attacking the Qualcomm Adreno GPU")
+
+<details><summary>Sections of the original post</summary>
 
 - In this demo I remotely trigger an unauthenticated kernel memory corruption vulnerability which causes all iOS devices in radio-proximity to reboot, with no user interaction. Over the next 30'000 words I'll cover the entire process to go from this basic demo to successfully exploiting this vulnerability in order to run arbitrary code on any nearby iOS device and steal all the user data
 - Introduction
@@ -54,7 +80,7 @@ Post monumental (~30k palavras) de Ian Beer: bug de memory corruption no kernel 
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
@@ -65,13 +91,13 @@ Post monumental (~30k palavras) de Ian Beer: bug de memory corruption no kernel 
 - [Platform_profile sandbox](http://newosxbook.com/files/HITSB.pdf)
 - [Microsoft, who published a detailed analysis of the tradeoffs](https://github.com/microsoft/MSRC-Security-Research/blob/master/papers/2020/Security%20analysis%20of%20memory%20tagging.pdf)
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [1YcBqgccBcdn5 v80OX8NTYdu qRmrwfejlEx6eq 4E](https://docs.google.com/presentation/d/1YcBqgccBcdn5-v80OX8NTYdu_-qRmrwfejlEx6eq-4E/edit#slide=id.g7dd52a5bec_0_842)
 - [Eu 19 Wang Thinking Outside The JIT Compiler Understanding And Bypassing StructureID Randomization With Generic And Old School Methods](https://i.blackhat.com/eu-19/Thursday/eu-19-Wang-Thinking-Outside-The-JIT-Compiler-Understanding-And-Bypassing-StructureID-Randomization-With-Generic-And-Old-School-Methods.pdf)
 - [McCall Bougacha arm64e](https://llvm.org/devmtg/2019-10/slides/McCall-Bougacha-arm64e.pdf)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Make a Cantenna](https://www.wikihow.com/Make-a-Cantenna)
 - [This Vice article from 2018](https://www.vice.com/en_us/article/8xdayg/iphone-zero-days-inside-azimuth-security)
@@ -92,18 +118,5 @@ Post monumental (~30k palavras) de Ian Beer: bug de memory corruption no kernel 
 - [AppleScript in this StackOverflow answer](https://apple.stackexchange.com/questions/61632/script-to-create-iphone-contacts)
 - [Arm a profile architecture 2018 developments armv85a](https://community.arm.com/developer/ip-products/processors/b/processors-ip-blog/posts/arm-a-profile-architecture-2018-developments-armv85a)
 
-
-## Posts do Project Zero citados neste post
-
-- [065 — Over The Air: Exploiting Broadcom’s Wi-Fi Stack (Part 1)](../2017/065-2017-04-over-air-exploiting-broadcoms-wi-fi.md)
-- [105 — Examining Pointer Authentication on the iPhone XS](../2019/105-2019-02-examining-pointer-authentication-on.md)
-- [117 — Implant Teardown](../2019/117-2019-08-implant-teardown.md)
-- [125 — The story of Adobe Reader symbols](../2019/125-2019-10-the-story-of-adobe-reader-symbols.md)
-- [126 — KTRW: The journey to build a debuggable iPhone](../2019/126-2019-10-ktrw-journey-to-build-debuggable-iphone.md)
-- [147 — MMS Exploit Part 3: Constructing the Memory Corruption Primitives](147-2020-07-mms-exploit-part-3-constructing-primitives.md)
-- [151 — The core of Apple is PPL: Breaking the XNU kernel's kernel](151-2020-07-the-core-of-apple-is-ppl-breaking-xnu.md)
-- [154 — Exploiting Android Messengers with WebRTC: Part 2](154-2020-08-exploiting-android-messengers-part-2.md)
-- [160 — Attacking the Qualcomm Adreno GPU](160-2020-09-attacking-qualcomm-adreno-gpu.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2020/163-2020-11-oops-i-missed-it-again.md) · [Next post →](../../posts/2020/165-2020-12-an-ios-hacker-tries-android.md)

@@ -1,0 +1,98 @@
+{
+  "id": 241,
+  "file": "241-2025-12-android-itw-dng",
+  "title": "A look at an Android ITW DNG exploit",
+  "title_pt": "Exploit Android ITW via DNG",
+  "date": "2025-12-12",
+  "author": "Benoît Sevens, Google Threat Intelligence Group",
+  "words": 8045,
+  "url": "https://projectzero.google/2025/12/android-itw-dng.html",
+  "kind": "itw",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "media",
+    "messaging"
+  ],
+  "bug_classes": [
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "heap-grooming",
+    "zero-click"
+  ],
+  "keywords": [
+    "samsung",
+    "quram",
+    "dng",
+    "tiff",
+    "scudo",
+    "landfall"
+  ],
+  "cves": [
+    "CVE-2025-21042"
+  ],
+  "summary": {
+    "en": "Analysis of an ITW exploit in a DNG file against Samsung's Quram library (LANDFALL spyware): the bug, heap shaping with Scudo and the exploitation flow.",
+    "pt": "Análise de exploit ITW em arquivo DNG contra a biblioteca Quram da Samsung (spyware LANDFALL): bug, heap shaping com Scudo e fluxo de exploração."
+  },
+  "topics": {
+    "en": [
+      "DNG/TIFF format",
+      "The Quram library",
+      "The Scudo allocator"
+    ],
+    "pt": [
+      "Formato DNG/TIFF",
+      "Biblioteca Quram",
+      "Alocador Scudo"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Attack vector",
+    "A curious image",
+    "Some DNG format basics",
+    "Quram",
+    "Analysis setup",
+    "The bug",
+    "Exploit flow",
+    "Heap shaping strategy",
+    "Scudo",
+    "Quram’s heap allocations",
+    "Final heap layout",
+    "The initial corruption",
+    "Extending the primitives",
+    "Crafting a bogus MapTable opcode",
+    "Leaking interesting pointers",
+    "Preparing the payload",
+    "Triggering the JOP chain",
+    "Payload",
+    "Fix",
+    "Mitigations",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Landfall is new commercial grade android spyware",
+      "url": "https://unit42.paloaltonetworks.com/landfall-is-new-commercial-grade-android-spyware/"
+    },
+    {
+      "kind": "blog",
+      "label": "Behind the shield unmasking scudos defenses",
+      "url": "https://www.synacktiv.com/en/publications/behind-the-shield-unmasking-scudos-defenses"
+    },
+    {
+      "kind": "blog",
+      "label": "Reporting transparency",
+      "url": "https://googleprojectzero.blogspot.com/p/reporting-transparency.html"
+    }
+  ],
+  "cites": [
+    145,
+    189
+  ]
+}

@@ -1,28 +1,42 @@
-# OATmeal on the Universal Cereal Bus: Exploiting Android phones over USB
+# 089 · OATmeal on the Universal Cereal Bus: Exploiting Android phones over USB
 
-> **OATmeal na USB: explorando Android via USB**
+🇧🇷 [Leia em português](089-2018-09-oatmeal-on-universal-cereal-bus.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 089 |
-| Data | 2018-09-10 |
-| Autor | Jann Horn |
-| Tamanho | ~4364 palavras (~19 min de leitura) |
-| Tags | `Android`, `USB`, `vold`, `físico` |
-| Link | https://projectzero.google/2018/09/oatmeal-on-universal-cereal-bus.html |
+| **Date** | 2018-09-10 |
+| **Author** | Jann Horn |
+| **Reading time** | ~19 min (4364 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [Android](../../TOPICS.md#platforms-android) |
+| **Components** | [OS services & daemons](../../TOPICS.md#components-os-services), [Filesystem](../../TOPICS.md#components-filesystem), [Kernel](../../TOPICS.md#components-kernel) |
+| **Bug classes** | [Logic bug](../../TOPICS.md#bug_classes-logic-bug) |
+| **Techniques** | [Full exploit chain](../../TOPICS.md#techniques-exploit-chain), [Privilege escalation](../../TOPICS.md#techniques-privesc) |
+| **Keywords** | `usb`, `vold`, `vfat`, `selinux`, `physical-access`, `zygote` |
+| **CVEs** | [CVE-2018-9445](https://www.cve.org/CVERecord?id=CVE-2018-9445), [CVE-2018-9488](https://www.cve.org/CVERecord?id=CVE-2018-9488) |
+| **Original post** | https://projectzero.google/2018/09/oatmeal-on-universal-cereal-bus.html |
 
-## Resumo
+## Summary
 
-Ataque físico via USB contra Pixel 2 bloqueado: bug em vold ao montar storage USB (vfat), seguido de cadeia por zygote → vold → init → kernel, lidando com SELinux.
+Physical attack over USB against a locked Pixel 2: a bug in vold when mounting USB storage (vfat), followed by a zygote, vold, init, kernel chain, while dealing with SELinux.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Superfície de USB em telefones bloqueados
-- [ ] Dispositivo USB "camaleão" (mass storage)
-- [ ] Cadeia de privilégios no Android
-- [ ] SELinux e contextos
+- [ ] USB attack surface on locked phones
+- [ ] A "chameleonic" USB mass storage device
+- [ ] Privilege chain on Android
+- [ ] SELinux and contexts
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [google/security-research (PoCs & kernelCTF exploits)](https://github.com/google/security-research) — Google's public advisories and full exploits, including every kernelCTF and v8CTF submission. <sub>reading · advanced</sub>
+- [Android Kernel Exploitation workshop (cloudfuzz)](https://github.com/cloudfuzz/android-kernel-exploitation) — Hands-on workshop that rebuilds the Bad Binder exploit (CVE-2019-2215) on an emulator, step by step. <sub>lab · intermediate</sub>
+- [PAWNYABLE: Linux kernel exploitation](https://pawnyable.cafe/linux-kernel/) — Step-by-step Linux kernel exploitation course with QEMU images: stack/heap overflows, UAF, races, SMEP/SMAP/KPTI bypass. <sub>course · intermediate</sub>
+
+<details><summary>Sections of the original post</summary>
 
 - The attack surface
 - The bug (part 1): Determining partition attributes
@@ -38,12 +52,11 @@ Ataque físico via USB contra Pixel 2 bloqueado: bug em vold ao montar storage U
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [Andrzej Pietrasiewicz's talk Make your own USB gadget](https://events.static.linuxfound.org/sites/events/files/slides/LinuxConNA-Make-your-own-USB-gadget-Andrzej.Pietrasiewicz.pdf)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2018/088-2018-08-the-problems-and-promise-of-webassembly.md) · [Next post →](../../posts/2018/090-2018-09-a-cache-invalidation-bug-in-linux.md)

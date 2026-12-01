@@ -1,27 +1,47 @@
-# JITSploitation II: Getting Read/Write
+# 159 · JITSploitation II: Getting Read/Write
 
-> **JITSploitation II: obtendo R/W**
+🇧🇷 [Leia em português](159-2020-09-jitsploitation-two.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 159 |
-| Data | 2020-09-01 |
-| Autor | Samuel Groß |
-| Tamanho | ~4651 palavras (~20 min de leitura) |
-| Tags | `Safari`, `JSC`, `Gigacage`, `StructureID` |
-| Link | https://projectzero.google/2020/09/jitsploitation-two.html |
+| **Date** | 2020-09-01 |
+| **Author** | Samuel Groß |
+| **Reading time** | ~20 min (4651 words) |
+| **Type** | Exploit write-up |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [macOS](../../TOPICS.md#platforms-macos), [iOS](../../TOPICS.md#platforms-ios) |
+| **Components** | [JavaScript engine / JIT](../../TOPICS.md#components-js-engine), [Browser](../../TOPICS.md#components-browser) |
+| **Bug classes** | [JIT compiler bug](../../TOPICS.md#bug_classes-jit-bug), [Type confusion](../../TOPICS.md#bug_classes-type-confusion) |
+| **Techniques** | [Arbitrary read/write primitive](../../TOPICS.md#techniques-arbitrary-rw), [Mitigation bypass](../../TOPICS.md#techniques-mitigation-bypass) |
+| **Keywords** | `javascriptcore`, `structureid`, `gigacage`, `typedarrays`, `jitsploitation` |
+| **CVEs** | [CVE-2020-9802](https://www.cve.org/CVERecord?id=CVE-2020-9802), [CVE-2020-9870](https://www.cve.org/CVERecord?id=CVE-2020-9870), [CVE-2020-9910](https://www.cve.org/CVERecord?id=CVE-2020-9910) |
+| **Series** | [JITSploitation](../../README.md#series-jitsploitation) — part 2 of 3 · ← [previous part](../../posts/2020/157-2020-09-jitsploitation-one.md) · [next part](../../posts/2020/158-2020-09-jitsploitation-three.md) → |
+| **Original post** | https://projectzero.google/2020/09/jitsploitation-two.html |
 
-## Resumo
+## Summary
 
-De addrof/fakeobj a R/W arbitrário: StructureID randomization, Gigacage e TypedArrays no DFG.
+From addrof/fakeobj to arbitrary R/W: StructureID randomisation, Gigacage and TypedArrays in the DFG.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Faking objects no JSC
-- [ ] StructureID randomization
+- [ ] Faking objects in JSC
+- [ ] StructureID randomisation
 - [ ] Gigacage bypass
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Chrome Browser Exploitation series (Jack Halon)](https://jhalon.github.io/chrome-browser-exploitation-1/) — Three-part introduction to V8 internals, TurboFan and exploiting a real JIT bug. <sub>reading · intermediate</sub>
+- [Google v8CTF](https://google.github.io/security-research/v8ctf/rules.html) — Google's live V8 exploitation program; past submissions are real-world JIT/renderer exploits to study. <sub>CTF / wargame · advanced</sub>
+- [Attacking JavaScript Engines (Phrack 70)](https://phrack.org/issues/70/3.html) — saelo's foundational paper on JavaScriptCore internals and the addrof/fakeobj exploitation pattern. <sub>reading · intermediate</sub>
+
+## Read first
+
+- [🔴 157 JITSploitation I: A JIT Bug](../../posts/2020/157-2020-09-jitsploitation-one.md "JITSploitation I: A JIT Bug")
+- [🔴 158 JITSploitation III: Subverting Control Flow](../../posts/2020/158-2020-09-jitsploitation-three.md "JITSploitation III: Subverting Control Flow")
+
+<details><summary>Sections of the original post</summary>
 
 - ==========
 - Overview
@@ -39,26 +59,20 @@ De addrof/fakeobj a R/W arbitrário: StructureID randomization, Gigacage e Typed
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
 - [Attacking javascript engines](http://www.phrack.org/papers/attacking_javascript_engines.html)
 - [Public exploits have worked around the Gigacage in the past](https://iokit.racing/jsctales.pdf)
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [Eu 19 Wang Thinking Outside The JIT Compiler Understanding And Bypassing StructureID Randomization With Generic And Old School Methods](https://i.blackhat.com/eu-19/Thursday/eu-19-Wang-Thinking-Outside-The-JIT-Compiler-Understanding-And-Bypassing-StructureID-Randomization-With-Generic-And-Old-School-Methods.pdf)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [The butterfly of jsobject browser 0x02](https://liveoverflow.com/the-butterfly-of-jsobject-browser-0x02/)
 
-
-## Posts do Project Zero citados neste post
-
-- [157 — JITSploitation I: A JIT Bug](157-2020-09-jitsploitation-one.md)
-- [158 — JITSploitation III: Subverting Control Flow](158-2020-09-jitsploitation-three.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2020/158-2020-09-jitsploitation-three.md) · [Next post →](../../posts/2020/160-2020-09-attacking-qualcomm-adreno-gpu.md)

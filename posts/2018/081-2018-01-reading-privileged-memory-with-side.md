@@ -1,29 +1,43 @@
-# Reading privileged memory with a side-channel
+# 081 · Reading privileged memory with a side-channel
 
-> **Lendo memória privilegiada com side-channel (Spectre/Meltdown)**
+🇧🇷 [Leia em português](081-2018-01-reading-privileged-memory-with-side.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 081 |
-| Data | 2018-01-03 |
-| Autor | Jann Horn |
-| Tamanho | ~8448 palavras (~37 min de leitura) |
-| Tags | `CPU`, `Spectre`, `Meltdown`, `side-channel` |
-| Link | https://projectzero.google/2018/01/reading-privileged-memory-with-side.html |
+| **Date** | 2018-01-03 |
+| **Author** | Jann Horn |
+| **Reading time** | ~37 min (8448 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi), [Hardware / CPU](../../TOPICS.md#platforms-hardware) |
+| **Components** | [CPU microarchitecture](../../TOPICS.md#components-cpu), [Kernel](../../TOPICS.md#components-kernel), [Hypervisor / VM](../../TOPICS.md#components-hypervisor) |
+| **Bug classes** | [Side channel / hardware bug](../../TOPICS.md#bug_classes-side-channel) |
+| **Techniques** | [Speculative execution](../../TOPICS.md#techniques-speculative-execution) |
+| **Keywords** | `spectre`, `meltdown`, `cache-timing`, `branch-predictor`, `kvm` |
+| **CVEs** | [CVE-2017-5715](https://www.cve.org/CVERecord?id=CVE-2017-5715), [CVE-2017-5753](https://www.cve.org/CVERecord?id=CVE-2017-5753), [CVE-2017-5754](https://www.cve.org/CVERecord?id=CVE-2017-5754) |
+| **Original post** | https://projectzero.google/2018/01/reading-privileged-memory-with-side.html |
 
-## Resumo
+## Summary
 
-Post de divulgação de Spectre (v1 bounds check bypass, v2 branch target injection) e Meltdown (v3, rogue data cache load) por Jann Horn, com detalhes de microarquitetura e exploits contra kernel/KVM.
+Jann Horn's disclosure post for Spectre (v1 bounds check bypass, v2 branch target injection) and Meltdown (v3, rogue data cache load), with microarchitectural details and exploits against the kernel/KVM.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Execução especulativa e cache timing
-- [ ] Variante 1: bounds check bypass
-- [ ] Variante 2: branch target injection / BTB
-- [ ] Variante 3: leitura de kernel (Meltdown)
-- [ ] Internals do branch predictor Haswell
+- [ ] Speculative execution and cache timing
+- [ ] Variant 1: bounds check bypass
+- [ ] Variant 2: branch target injection / BTB
+- [ ] Variant 3: reading the kernel (Meltdown)
+- [ ] Haswell branch predictor internals
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [SafeSide (Google)](https://github.com/google/safeside) — Small, runnable demonstrations of Spectre-style speculative execution leaks. <sub>lab · intermediate</sub>
+- [Meltdown and Spectre (papers & site)](https://meltdownattack.com/) — The original Meltdown and Spectre papers, FAQ and links to PoCs. <sub>reading · advanced</sub>
+- [rowhammer-test (Google)](https://github.com/google/rowhammer-test) — The original program used to test machines for rowhammer bit flips. <sub>lab · intermediate</sub>
+
+<details><summary>Sections of the original post</summary>
 
 - Tested Processors
 - Glossary
@@ -53,7 +67,7 @@ Post de divulgação de Spectre (v1 bounds check bypass, v2 branch target inject
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
 **Paper / PDF**
 
@@ -68,7 +82,7 @@ Post de divulgação de Spectre (v1 bounds check bypass, v2 branch target inject
 - [gruss.cc/files/kaiser.pdf](https://gruss.cc/files/kaiser.pdf)
 - [palms.ee.princeton.edu/system/files/SP_vfinal.pdf](http://palms.ee.princeton.edu/system/files/SP_vfinal.pdf)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Negative result reading kernel memory from user mode](https://cyber.wtf/2017/07/28/negative-result-reading-kernel-memory-from-user-mode/)
 - [Bpu part one](https://xania.org/201602/bpu-part-one)
@@ -76,6 +90,5 @@ Post de divulgação de Spectre (v1 bounds check bypass, v2 branch target inject
 - [Linux image 4.9.0 3 amd64 4.9.30 2 deb9u2 amd64.deb](http://snapshot.debian.org/archive/debian/20170701T224614Z/pool/main/l/linux/linux-image-4.9.0-3-amd64_4.9.30-2%2Bdeb9u2_amd64.deb)
 - [Avoiding and identifying false sharing among threads](https://software.intel.com/en-us/articles/avoiding-and-identifying-false-sharing-among-threads)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2017/080-2017-12-apacolypse-now-exploiting-windows-10-in.md) · [Next post →](../../posts/2018/082-2018-04-windows-exploitation-tricks-exploiting.md)

@@ -1,0 +1,60 @@
+{
+  "id": 252,
+  "file": "252-2026-03-mutational-grammar-fuzzing",
+  "title": "On the Effectiveness of Mutational Grammar Fuzzing",
+  "title_pt": "Eficácia do fuzzing gramatical mutacional",
+  "date": "2026-03-05",
+  "author": "Ivan Fratric",
+  "words": 1943,
+  "url": "https://projectzero.google/2026/03/mutational-grammar-fuzzing.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "js-engine"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "grammar-fuzzing",
+    "coverage",
+    "corpus-diversity"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "More coverage does not mean more bugs, and grammar fuzzing tends to produce large, similar samples; proposes a simple solution.",
+    "pt": "Mais cobertura não significa mais bugs, e fuzzing gramatical tende a gerar amostras grandes; propõe solução simples."
+  },
+  "topics": {
+    "en": [
+      "Coverage-guided grammar fuzzing",
+      "Corpus problems",
+      "Practical improvements"
+    ],
+    "pt": [
+      "Coverage-guided grammar fuzzing",
+      "Problemas de corpus",
+      "Melhorias práticas"
+    ]
+  },
+  "sections": [
+    "Issue #1: More coverage does not mean more bugs",
+    "Issue #2: Mutational grammar fuzzing tends to produce samples that are very similar",
+    "A simple solution?",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "XSLT implementations in web browsers",
+      "url": "https://www.youtube.com/watch?v=U1kc7fcF5Ao"
+    }
+  ],
+  "cites": [
+    184
+  ]
+}

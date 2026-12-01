@@ -1,0 +1,76 @@
+{
+  "id": 184,
+  "file": "184-2021-09-fuzzing-closed-source-javascript",
+  "title": "Fuzzing Closed-Source JavaScript Engines with Coverage Feedback",
+  "title_pt": "Fuzzing de engines JS fechados com feedback de cobertura",
+  "date": "2021-09-14",
+  "author": "Ivan Fratric",
+  "words": 2978,
+  "url": "https://projectzero.google/2021/09/fuzzing-closed-source-javascript.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "js-engine"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "fuzzilli",
+    "tinyinst",
+    "jackalope",
+    "jscript9",
+    "closed-source-fuzzing"
+  ],
+  "cves": [
+    "CVE-2021-26419",
+    "CVE-2021-31959",
+    "CVE-2021-34480"
+  ],
+  "summary": {
+    "en": "Ivan Fratric combines Fuzzilli + TinyInst and coverage-guided grammar fuzzing to fuzz closed-source engines (jscript9), with results.",
+    "pt": "Ivan Fratric combina Fuzzilli + TinyInst e fuzzing por gramática com cobertura para fuzzar engines fechados (jscript9), com resultados."
+  },
+  "topics": {
+    "en": [
+      "Binary instrumentation (TinyInst)",
+      "Fuzzilli with closed-source targets",
+      "Grammar-based mutation"
+    ],
+    "pt": [
+      "Instrumentação binária (TinyInst)",
+      "Fuzzilli com alvos closed-source",
+      "Grammar-based mutation"
+    ]
+  },
+  "sections": [
+    "Introduction or “when you can’t beat them, join them”",
+    "Approach 1: Fuzzilli + TinyInst",
+    "Approach 2: Grammar-based mutation fuzzing with Jackalope",
+    "Results",
+    "Limitations and improvement ideas",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "OffensiveCon talk",
+      "url": "https://www.youtube.com/watch?v=OHjq9Y66yfc"
+    },
+    {
+      "kind": "blog",
+      "label": "The future of internet explorer on windows 10 is in microsoft edge",
+      "url": "https://blogs.windows.com/windowsexperience/2021/05/19/the-future-of-internet-explorer-on-windows-10-is-in-microsoft-edge/"
+    },
+    {
+      "kind": "blog",
+      "label": "Swift cmake examples",
+      "url": "https://github.com/compnerd/swift-cmake-examples"
+    }
+  ],
+  "cites": []
+}

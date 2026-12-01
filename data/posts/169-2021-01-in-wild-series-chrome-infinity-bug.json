@@ -1,0 +1,79 @@
+{
+  "id": 169,
+  "file": "169-2021-01-in-wild-series-chrome-infinity-bug",
+  "title": "In-the-Wild Series: Chrome Infinity Bug",
+  "title_pt": "Série ITW: Chrome \"Infinity Bug\"",
+  "date": "2021-01-12",
+  "author": "Sergei Glazunov",
+  "words": 4256,
+  "url": "https://projectzero.google/2021/01/in-wild-series-chrome-infinity-bug.html",
+  "kind": "itw",
+  "difficulty": "advanced",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "js-engine",
+    "browser"
+  ],
+  "bug_classes": [
+    "jit-bug",
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "variant-analysis",
+    "patch-analysis"
+  ],
+  "keywords": [
+    "v8",
+    "turbofan",
+    "induction-variable",
+    "infinity",
+    "in-the-wild-series"
+  ],
+  "cves": [
+    "CVE-2019-13764"
+  ],
+  "summary": {
+    "en": "An induction variable analysis bug in TurboFan involving Infinity, with three successive patches and the variants they allowed.",
+    "pt": "Bug de análise de induction variable no TurboFan envolvendo Infinity, com três patches sucessivos e as variantes que eles permitiram."
+  },
+  "topics": {
+    "en": [
+      "Typer and range analysis",
+      "Loop induction variables",
+      "Incomplete patches"
+    ],
+    "pt": [
+      "Typer e análise de range",
+      "Induction variables em loops",
+      "Patches incompletos"
+    ]
+  },
+  "sections": [
+    "Brief introduction to typer bugs",
+    "Induction variable analysis",
+    "Exploitation",
+    "Patch 1",
+    "Patch 2",
+    "Patch 3",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "CTFs",
+      "url": "https://www.jaybosamiya.com/blog/2019/01/02/krautflare/"
+    },
+    {
+      "kind": "blog",
+      "label": "Circumventing chromes hardening of typer bugs",
+      "url": "https://doar-e.github.io/blog/2019/05/09/circumventing-chromes-hardening-of-typer-bugs/"
+    }
+  ],
+  "cites": [
+    110,
+    168,
+    171
+  ]
+}

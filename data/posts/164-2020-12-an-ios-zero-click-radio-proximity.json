@@ -1,0 +1,237 @@
+{
+  "id": 164,
+  "file": "164-2020-12-an-ios-zero-click-radio-proximity",
+  "title": "An iOS zero-click radio proximity exploit odyssey",
+  "title_pt": "Odisseia de exploit iOS zero-click por proximidade de rádio (AWDL)",
+  "date": "2020-12-01",
+  "author": "Ian Beer",
+  "words": 29913,
+  "url": "https://projectzero.google/2020/12/an-ios-zero-click-radio-proximity.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "kernel",
+    "wireless"
+  ],
+  "bug_classes": [
+    "heap-overflow"
+  ],
+  "techniques": [
+    "zero-click",
+    "heap-grooming",
+    "pac-bypass",
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "awdl",
+    "wifi",
+    "io80211",
+    "radio-proximity",
+    "wormable",
+    "implant"
+  ],
+  "cves": [
+    "CVE-2020-3843",
+    "CVE-2020-9906"
+  ],
+  "summary": {
+    "en": "Ian Beer's monumental post (~30k words): a kernel memory corruption bug (IO80211AWDLPeer::parseAwdlSyncTreeTLV) reachable over the radio via AWDL, and the whole journey to a wormable, interaction-less kernel exploit on the iPhone 11 Pro.",
+    "pt": "Post monumental (~30k palavras) de Ian Beer: bug de memory corruption no kernel (IO80211AWDLPeer::parseAwdlSyncTreeTLV) alcançável via AWDL por rádio, e todo o processo até exploit wormable de kernel sem interação no iPhone 11 Pro."
+  },
+  "topics": {
+    "en": [
+      "AWDL (Apple Wireless Direct Link) and 802.11 frames",
+      "Reverse engineering a kext with IDA",
+      "Frame injection with custom hardware",
+      "Remote kernel heap grooming",
+      "Bypassing PAC/mitigations",
+      "Demonstration implant"
+    ],
+    "pt": [
+      "AWDL (Apple Wireless Direct Link) e frames 802.11",
+      "Reverse engineering de kext com IDA",
+      "Injeção de frames com hardware próprio",
+      "Heap grooming remoto no kernel",
+      "Bypass de PAC/mitigações",
+      "Implante demonstrativo"
+    ]
+  },
+  "sections": [
+    "In this demo I remotely trigger an unauthenticated kernel memory corruption vulnerability which causes all iOS devices in radio-proximity to reboot, with no user interaction. Over the next 30'000 words I'll cover the entire process to go from this basic demo to successfully exploiting this vulnerability in order to run arbitrary code on any nearby iOS device and steal all the user data",
+    "Introduction",
+    "This tweet from @mdowd on May 27th 2020 mentioned a double free in BSS reachable via AWDL",
+    "Vulnerability discovery",
+    "IDA Pro's cross references window shows a large number of calls to memmove. A callsite in IO80211AWDLPeer::parseAwdlSyncTreeTLV is highlighted",
+    "IO80211AWDLPeer::parseAwdlSyncTreeTLV",
+    "__int64 __fastcall IO80211AWDLPeer::parseAwdlSyncTreeTLV(__int64 this, __int64 buf)",
+    "{",
+    "const void *v3; // x20",
+    "_DWORD *v4; // x21",
+    "int v5; // w8",
+    "unsigned __int16 v6; // w25",
+    "unsigned __int64 some_u16; // x24",
+    "int v8; // w21",
+    "__int64 v9; // x8",
+    "__int64 v10; // x9",
+    "unsigned __int8 *v11; // x21",
+    "v3 = (const void *)(buf + 3);",
+    "v4 = (_DWORD *)(this + 1203);",
+    "v5 = *(_DWORD *)(this + 1203);",
+    "if ( ((v5 + 1) & 0xFFFFu) <= 0xA )",
+    "v6 = v5 + 1;",
+    "else",
+    "v6 = 10;",
+    "some_u16 = *(unsigned __int16 *)(buf + 1) / 6uLL;"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Thomas Dullien's weird machines paper",
+      "url": "https://ieeexplore.ieee.org/document/8226852"
+    },
+    {
+      "kind": "paper",
+      "label": "One Billion Apples’ Secret Sauce: Recipe for the Apple Wireless Direct Link Ad hoc Protocol",
+      "url": "https://arxiv.org/pdf/1808.03156.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "A Billion Open Interfaces for Eve and Mallory: MitM, DoS, and Tracking Attacks on iOS and macOS Through Apple Wireless D",
+      "url": "https://www.usenix.org/system/files/sec19fall_stute_prepub.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Freescale KL26",
+      "url": "https://www.nxp.com/docs/en/data-sheet/KL26P121M48SF4.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Platform_profile sandbox",
+      "url": "http://newosxbook.com/files/HITSB.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Microsoft, who published a detailed analysis of the tradeoffs",
+      "url": "https://github.com/microsoft/MSRC-Security-Research/blob/master/papers/2020/Security%20analysis%20of%20memory%20tagging.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "1YcBqgccBcdn5 v80OX8NTYdu qRmrwfejlEx6eq 4E",
+      "url": "https://docs.google.com/presentation/d/1YcBqgccBcdn5-v80OX8NTYdu_-qRmrwfejlEx6eq-4E/edit#slide=id.g7dd52a5bec_0_842"
+    },
+    {
+      "kind": "talk",
+      "label": "Eu 19 Wang Thinking Outside The JIT Compiler Understanding And Bypassing StructureID Randomization With Generic And Old School Methods",
+      "url": "https://i.blackhat.com/eu-19/Thursday/eu-19-Wang-Thinking-Outside-The-JIT-Compiler-Understanding-And-Bypassing-StructureID-Randomization-With-Generic-And-Old-School-Methods.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "McCall Bougacha arm64e",
+      "url": "https://llvm.org/devmtg/2019-10/slides/McCall-Bougacha-arm64e.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Make a Cantenna",
+      "url": "https://www.wikihow.com/Make-a-Cantenna"
+    },
+    {
+      "kind": "blog",
+      "label": "This Vice article from 2018",
+      "url": "https://www.vice.com/en_us/article/8xdayg/iphone-zero-days-inside-azimuth-security"
+    },
+    {
+      "kind": "blog",
+      "label": "The prototype dev fused iphones that hackers use to research apple zero days",
+      "url": "https://www.vice.com/en/article/gyakgw/the-prototype-dev-fused-iphones-that-hackers-use-to-research-apple-zero-days"
+    },
+    {
+      "kind": "blog",
+      "label": "Action frames",
+      "url": "https://mrncciew.com/2014/10/09/802-11-mgmt-action-frames/"
+    },
+    {
+      "kind": "blog",
+      "label": "Why the 802 11k and neighbor report are important",
+      "url": "https://blogs.cisco.com/networking/why-the-802-11k-and-neighbor-report-are-important"
+    },
+    {
+      "kind": "blog",
+      "label": "Au dwarf debug format",
+      "url": "https://developer.ibm.com/technologies/systems/articles/au-dwarf-debug-format/"
+    },
+    {
+      "kind": "blog",
+      "label": "The mbuf API is the stuff of nightmares",
+      "url": "https://securitylab.github.com/research/apple-xnu-icmp-error-CVE-2018-4407"
+    },
+    {
+      "kind": "blog",
+      "label": "Raspberry Pi 4B",
+      "url": "https://www.raspberrypi.org/products/raspberry-pi-4-model-b/"
+    },
+    {
+      "kind": "blog",
+      "label": "An overview of macos kernel debugging",
+      "url": "https://blog.quarkslab.com/an-overview-of-macos-kernel-debugging.html"
+    },
+    {
+      "kind": "blog",
+      "label": "DTrace",
+      "url": "http://dtrace.org/blogs/about/"
+    },
+    {
+      "kind": "blog",
+      "label": "Why do 802 11 acknowledgement frames have no source mac",
+      "url": "https://stackoverflow.com/questions/37040303/why-do-802-11-acknowledgement-frames-have-no-source-mac"
+    },
+    {
+      "kind": "blog",
+      "label": "Pthread cond timedwait",
+      "url": "https://pubs.opengroup.org/onlinepubs/009695399/functions/pthread_cond_timedwait.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Armv8 a architecture 2016 additions",
+      "url": "https://community.arm.com/developer/ip-products/processors/b/processors-ip-blog/posts/armv8-a-architecture-2016-additions"
+    },
+    {
+      "kind": "blog",
+      "label": "Safe unlinking in the kernel pool",
+      "url": "https://msrc-blog.microsoft.com/2009/05/26/safe-unlinking-in-the-kernel-pool/"
+    },
+    {
+      "kind": "blog",
+      "label": "Ble advertising primer",
+      "url": "https://www.argenox.com/library/bluetooth-low-energy/ble-advertising-primer/"
+    },
+    {
+      "kind": "blog",
+      "label": "Can have some fun consequences if you live in a country with localized mobile phone numbers",
+      "url": "https://hexway.io/research/apple-bleee/"
+    },
+    {
+      "kind": "blog",
+      "label": "AppleScript in this StackOverflow answer",
+      "url": "https://apple.stackexchange.com/questions/61632/script-to-create-iphone-contacts"
+    },
+    {
+      "kind": "blog",
+      "label": "Arm a profile architecture 2018 developments armv85a",
+      "url": "https://community.arm.com/developer/ip-products/processors/b/processors-ip-blog/posts/arm-a-profile-architecture-2018-developments-armv85a"
+    }
+  ],
+  "cites": [
+    65,
+    105,
+    117,
+    125,
+    126,
+    147,
+    151,
+    154,
+    160
+  ]
+}

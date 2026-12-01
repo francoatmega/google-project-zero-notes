@@ -1,0 +1,70 @@
+{
+  "id": 135,
+  "file": "135-2020-02-several-months-in-life-of-part1",
+  "title": "A day^W^W Several months in the life of Project Zero - Part 1: The Chrome bug of suffering",
+  "title_pt": "Vários meses na vida do PZ - parte 1: o bug do Chrome",
+  "date": "2020-02-11",
+  "author": "Sergei Glazunov and Mark Brand",
+  "words": 3199,
+  "url": "https://projectzero.google/2020/02/several-months-in-life-of-part1.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "browser",
+    "network"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "chrome",
+    "httpcache",
+    "root-cause-analysis",
+    "flaky-crash"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Investigating a rare Chrome Android crash in HttpCache::Transaction until the root cause is found.",
+    "pt": "A investigação de um crash raro do Chrome Android no HttpCache::Transaction até achar a causa raiz."
+  },
+  "topics": {
+    "en": [
+      "Reproducing intermittent crashes",
+      "Chrome's HttpCache",
+      "Root cause analysis"
+    ],
+    "pt": [
+      "Reproduzir crashes intermitentes",
+      "HttpCache do Chrome",
+      "Análise de causa raiz"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Chapter 1: The Test-case",
+    "Chapter 2: HttpCache::Transaction",
+    "Chapter 3: It lives!",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Chrome’s tracing",
+      "url": "https://www.chromium.org/developers/how-tos/trace-event-profiling-tool"
+    },
+    {
+      "kind": "blog",
+      "label": "Part1 anim1.png",
+      "url": "https://1.bp.blogspot.com/-RoSYTFnTrrI/XkMWbFWrmCI/AAAAAAAAC_A/a_vGTwjB3iYiJjSGpb_cBE29zDVf_jUWgCEwYBhgL/s1600/part1_anim1.png"
+    }
+  ],
+  "cites": [
+    136
+  ]
+}

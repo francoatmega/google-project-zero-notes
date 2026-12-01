@@ -1,0 +1,81 @@
+{
+  "id": 178,
+  "file": "178-2021-04-who-contains-containers",
+  "title": "Who Contains the Containers?",
+  "title_pt": "Who Contains the Containers? (Windows containers)",
+  "date": "2021-04-01",
+  "author": "James Forshaw",
+  "words": 4926,
+  "url": "https://projectzero.google/2021/04/who-contains-containers.html",
+  "kind": "research",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel",
+    "sandbox"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "symlink-abuse",
+    "reverse-engineering",
+    "exploit-chain"
+  ],
+  "keywords": [
+    "server-silos",
+    "windows-containers",
+    "container-escape"
+  ],
+  "cves": [
+    "CVE-2021-24096",
+    "CVE-2021-26864",
+    "CVE-2021-26865",
+    "CVE-2021-26891"
+  ],
+  "summary": {
+    "en": "Forshaw researches Windows Server Containers (silo) escapes and chains bugs to break out of the container, plus the process of getting them fixed.",
+    "pt": "Forshaw pesquisa escapes de Windows Server Containers (silos) e encadeia bugs para fugir do contêiner, além do processo para corrigir."
+  },
+  "topics": {
+    "en": [
+      "Server Silos and isolation",
+      "Kernel reverse engineering",
+      "Container escape"
+    ],
+    "pt": [
+      "Server Silos e isolamento",
+      "Engenharia reversa do kernel",
+      "Container escape"
+    ]
+  },
+  "sections": [
+    "Windows Containers Background",
+    "Origins of the Research",
+    "Research Process",
+    "A Little Bit of Reverse Engineering",
+    "Chaining the Exploits",
+    "Getting the Issues Fixed",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Windows Security Service Criteria",
+      "url": "https://www.microsoft.com/en-us/msrc/windows-security-servicing-criteria"
+    },
+    {
+      "kind": "blog",
+      "label": "What i learned from reverse engineering windows containers",
+      "url": "https://unit42.paloaltonetworks.com/what-i-learned-from-reverse-engineering-windows-containers/"
+    },
+    {
+      "kind": "blog",
+      "label": "Windows server containers vulnerabilities",
+      "url": "https://unit42.paloaltonetworks.com/windows-server-containers-vulnerabilities/"
+    }
+  ],
+  "cites": []
+}

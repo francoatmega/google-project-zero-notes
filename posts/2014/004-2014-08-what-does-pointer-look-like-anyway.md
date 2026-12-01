@@ -1,26 +1,38 @@
-# What does a pointer look like, anyway?
+# 004 · What does a pointer look like, anyway?
 
-> **Como um ponteiro "se parece" (leak via imagem no Flash)**
+🇧🇷 [Leia em português](004-2014-08-what-does-pointer-look-like-anyway.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 004 |
-| Data | 2014-08-21 |
-| Autor | Chris Evans |
-| Tamanho | ~731 palavras (~3 min de leitura) |
-| Tags | `Flash`, `info leak`, `ASLR` |
-| Link | https://projectzero.google/2014/08/what-does-pointer-look-like-anyway.html |
+| **Date** | 2014-08-21 |
+| **Author** | Chris Evans |
+| **Reading time** | ~3 min (731 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Cross-platform](../../TOPICS.md#platforms-multi) |
+| **Components** | [Plugins (Flash, Reader)](../../TOPICS.md#components-plugin), [Media & image parsing](../../TOPICS.md#components-media) |
+| **Bug classes** | [Uninitialized memory](../../TOPICS.md#bug_classes-uninitialized-memory), [Information leak](../../TOPICS.md#bug_classes-info-leak) |
+| **Techniques** | [ASLR bypass](../../TOPICS.md#techniques-aslr-bypass) |
+| **Keywords** | `flash`, `actionscript`, `image-decoding` |
+| **CVEs** | [CVE-2014-0540](https://www.cve.org/CVERecord?id=CVE-2014-0540), [CVE-2014-0542](https://www.cve.org/CVERecord?id=CVE-2014-0542), [CVE-2014-0543](https://www.cve.org/CVERecord?id=CVE-2014-0543), [CVE-2014-0544](https://www.cve.org/CVERecord?id=CVE-2014-0544), [CVE-2014-0545](https://www.cve.org/CVERecord?id=CVE-2014-0545) |
+| **Original post** | https://projectzero.google/2014/08/what-does-pointer-look-like-anyway.html |
 
-## Resumo
+## Summary
 
-Mostra bugs de pixels não inicializados em decodificadores de imagem do Flash que vazam memória, e como visualizar a memória vazada como imagem para reconhecer ponteiros e defeitar ASLR.
+Shows uninitialized-pixel bugs in Flash image decoders that leak memory, and how to visualise the leaked memory as an image to recognise pointers and defeat ASLR.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Uninitialized memory em decodificação de imagem
-- [ ] Memory disclosure para bypass de ASLR
-- [ ] Reconhecimento visual de padrões de ponteiros
-- [ ] APIs ActionScript para ler pixels de canvas
+- [ ] Uninitialized memory in image decoding
+- [ ] Memory disclosure to bypass ASLR
+- [ ] Visually recognising pointer patterns
+- [ ] ActionScript APIs to read canvas pixels
+
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [RPISEC Modern Binary Exploitation](https://github.com/RPISEC/MBE) — University course (slides + labs) covering memory corruption, ROP, heap and kernel basics. <sub>course · beginner</sub>
 
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2014/003-2014-07-mac-os-x-and-iphone-sandbox-escapes.md) · [Next post →](../../posts/2014/005-2014-08-the-poisoned-nul-byte-2014-edition.md)

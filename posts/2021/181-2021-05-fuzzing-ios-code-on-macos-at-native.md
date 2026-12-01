@@ -1,27 +1,38 @@
-# Fuzzing iOS code on macOS at native speed
+# 181 · Fuzzing iOS code on macOS at native speed
 
-> **Fuzzing de código iOS no macOS em velocidade nativa**
+🇧🇷 [Leia em português](181-2021-05-fuzzing-ios-code-on-macos-at-native.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 181 |
-| Data | 2021-05-20 |
-| Autor | Samuel Groß |
-| Tamanho | ~2870 palavras (~12 min de leitura) |
-| Tags | `iOS`, `macOS`, `M1`, `fuzzing` |
-| Link | https://projectzero.google/2021/05/fuzzing-ios-code-on-macos-at-native.html |
+| **Date** | 2021-05-20 |
+| **Author** | Samuel Groß |
+| **Reading time** | ~12 min (2693 words) |
+| **Type** | Fuzzing & tooling |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [iOS](../../TOPICS.md#platforms-ios), [macOS](../../TOPICS.md#platforms-macos) |
+| **Techniques** | [Fuzzing](../../TOPICS.md#techniques-fuzzing) |
+| **Keywords** | `m1`, `apple-silicon`, `interposition`, `no-jailbreak` |
+| **Original post** | https://projectzero.google/2021/05/fuzzing-ios-code-on-macos-at-native.html |
 
-## Resumo
+## Summary
 
-Em Macs M1, binários iOS podem rodar nativamente; o post mostra como carregar e fuzzar bibliotecas iOS no macOS (runner/interpose).
+On M1 Macs, iOS binaries can run natively; the post shows how to load and fuzz iOS libraries on macOS (runner/interpose).
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Rodar código iOS no macOS ARM
-- [ ] Interposição de funções
-- [ ] Fuzzing sem jailbreak
+- [ ] Running iOS code on ARM macOS
+- [ ] Function interposition
+- [ ] Fuzzing without a jailbreak
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [AFL++](https://github.com/AFLplusplus/AFLplusplus) — The standard coverage-guided fuzzer; supports QEMU, Frida and Unicorn modes for closed-source targets. <sub>tool · intermediate</sub>
+- [The Fuzzing Book](https://www.fuzzingbook.org/) — Interactive book on grammar-based, coverage-guided and search-based fuzzing — the theory behind Domato and Fuzzilli. <sub>course · intermediate</sub>
+- [OSS-Fuzz](https://google.github.io/oss-fuzz/) — Continuous fuzzing for open-source projects; reading its fuzz targets is a great way to learn harness design. <sub>tool · intermediate</sub>
+
+<details><summary>Sections of the original post</summary>
 
 - The Goal
 - The Kernel
@@ -33,12 +44,11 @@ Em Macs M1, binários iOS podem rodar nativamente; o post mostra como carregar e
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Mac app store sandbox escape](https://saagarjha.com/blog/2020/05/20/mac-app-store-sandbox-escape/)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2021/180-2021-04-designing-sockfuzzer-network-syscall.md) · [Next post →](../../posts/2021/182-2021-06-an-epyc-escape-case-study-of-kvm.md)

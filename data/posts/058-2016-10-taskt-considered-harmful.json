@@ -1,0 +1,88 @@
+{
+  "id": 58,
+  "file": "058-2016-10-taskt-considered-harmful",
+  "title": "task_t considered harmful",
+  "title_pt": "task_t considered harmful",
+  "date": "2016-10-25",
+  "author": "Ian Beer",
+  "words": 4187,
+  "url": "https://projectzero.google/2016/10/taskt-considered-harmful.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "macos",
+    "ios"
+  ],
+  "components": [
+    "kernel",
+    "ipc"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "logic-bug"
+  ],
+  "techniques": [
+    "privesc",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "xnu",
+    "task-t",
+    "mach-ports",
+    "iokit",
+    "setuid",
+    "design-flaw"
+  ],
+  "cves": [
+    "CVE-2016-1757"
+  ],
+  "summary": {
+    "en": "A design problem at the core of XNU: task_t pointers can dangle after execve of a privileged binary. Ian Beer shows exploits, Apple's mitigations and how to bypass them until the iOS 10.1 refactor.",
+    "pt": "Problema de design no núcleo do XNU: ponteiros task_t podem ficar pendentes após execve de binário privilegiado. Ian Beer mostra exploits, as mitigações da Apple e como contorná-las até o refactor do iOS 10.1."
+  },
+  "topics": {
+    "en": [
+      "Mach ports and task_t",
+      "IOKit and task references",
+      "Dangling task pointers after exec",
+      "Iterative mitigations and bypasses"
+    ],
+    "pt": [
+      "Mach ports e task_t",
+      "IOKit e referências a tasks",
+      "Dangling task pointers após exec",
+      "Mitigações iterativas e bypasses"
+    ]
+  },
+  "sections": [
+    "Some background on mach ports",
+    "A low-level look at IOKit",
+    "Checking the docs",
+    "Creating a dangling task_t",
+    "A first exploit",
+    "Putting the exploit together",
+    "Stepping back",
+    "XNU’s Neither Unix Nor Mach",
+    "Every task_t pointer is a potential security bug",
+    "On the heap: rewriting the IOSurface exploit",
+    "On the stack: exploiting task_threads",
+    "Mitigations round 2",
+    "Exploiting the 2nd round mitigations",
+    "The final fix"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Changes to xnu mach ipc",
+      "url": "https://robert.sesek.com/2014/1/changes_to_xnu_mach_ipc.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Interprocess communication on ios with mach messages",
+      "url": "http://ddeville.me/2015/02/interprocess-communication-on-ios-with-mach-messages"
+    }
+  ],
+  "cites": [
+    49
+  ]
+}

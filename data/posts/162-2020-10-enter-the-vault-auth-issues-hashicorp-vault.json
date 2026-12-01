@@ -1,0 +1,68 @@
+{
+  "id": 162,
+  "file": "162-2020-10-enter-the-vault-auth-issues-hashicorp-vault",
+  "title": "Enter the Vault: Authentication Issues in HashiCorp Vault",
+  "title_pt": "Enter the Vault: autenticação no HashiCorp Vault",
+  "date": "2020-10-06",
+  "author": "Felix Wilhelm",
+  "words": 3947,
+  "url": "https://projectzero.google/2020/10/enter-the-vault-auth-issues-hashicorp-vault.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "cloud"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "auth-bypass"
+  ],
+  "keywords": [
+    "hashicorp-vault",
+    "aws",
+    "gcp",
+    "sts",
+    "go"
+  ],
+  "cves": [
+    "CVE-2020-16250"
+  ],
+  "summary": {
+    "en": "Felix Wilhelm shows two authentication bypasses in Vault (the aws and gcp methods): abusing sts:GetCallerIdentity and identity confusion, illustrating bugs in \"cloud-native\" software.",
+    "pt": "Felix Wilhelm mostra dois bypasses de autenticação no Vault (métodos aws e gcp): abuso de sts:GetCallerIdentity e confusão de identidade, ilustrando bugs em software \"cloud-native\"."
+  },
+  "topics": {
+    "en": [
+      "Vault authentication methods",
+      "AWS STS GetCallerIdentity",
+      "Identity request forgery",
+      "Logic bugs in Go/cloud code"
+    ],
+    "pt": [
+      "Métodos de autenticação do Vault",
+      "AWS STS GetCallerIdentity",
+      "Server-side request forgery de identidade",
+      "Bugs lógicos em Go/cloud"
+    ]
+  },
+  "sections": [
+    "Introduction",
+    "Authenticating to Vault",
+    "sts:GetCallerIdentity",
+    "STS (Caller) Identity Theft",
+    "Exploiting Vault-on-GCP",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Jwt json web token security",
+      "url": "https://research.securitum.com/jwt-json-web-token-security/"
+    }
+  ],
+  "cites": []
+}

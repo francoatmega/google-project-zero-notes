@@ -1,30 +1,46 @@
-# Mac OS X and iPhone sandbox escapes
+# 003 · Mac OS X and iPhone sandbox escapes
 
-> **Sandbox escapes no OS X/iOS**
+🇧🇷 [Leia em português](003-2014-07-mac-os-x-and-iphone-sandbox-escapes.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 003 |
-| Data | 2014-07-30 |
-| Autor | Chris Evans |
-| Tamanho | ~361 palavras (~2 min de leitura) |
-| Tags | `macOS`, `iOS`, `sandbox`, `disclosure` |
-| Link | https://projectzero.google/2014/07/mac-os-x-and-iphone-sandbox-escapes.html |
+| **Date** | 2014-07-30 |
+| **Author** | Chris Evans |
+| **Reading time** | ~2 min (361 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [macOS](../../TOPICS.md#platforms-macos), [iOS](../../TOPICS.md#platforms-ios) |
+| **Components** | [Sandbox](../../TOPICS.md#components-sandbox), [Kernel](../../TOPICS.md#components-kernel), [IPC (COM, Mach, Binder, Mojo...)](../../TOPICS.md#components-ipc) |
+| **Techniques** | [Sandbox escape](../../TOPICS.md#techniques-sandbox-escape), [Code review / auditing](../../TOPICS.md#techniques-code-review) |
+| **Keywords** | `iokit`, `bug-tracker`, `poc` |
+| **Original post** | https://projectzero.google/2014/07/mac-os-x-and-iphone-sandbox-escapes.html |
 
-## Resumo
+## Summary
 
-Post curto que explica o processo do Project Zero para tornar bugs públicos após o patch, usando como exemplo uma leva de sandbox escapes e bugs de kernel no OS X e iOS corrigidos pela Apple. Aponta as issues no tracker com PoCs.
+Short post explaining Project Zero's process for making bugs public after the patch, using as an example a batch of OS X and iOS sandbox escapes and kernel bugs fixed by Apple. Points to tracker issues with PoCs.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Processo de publicação de bugs após o patch
-- [ ] Sandbox escapes no OS X/iOS via serviços privilegiados
-- [ ] Bugs de kernel (IOKit) acessíveis a partir do sandbox
-- [ ] Ler PoCs no bug tracker como material de estudo
+- [ ] How bugs are published after the patch
+- [ ] OS X/iOS sandbox escapes via privileged services
+- [ ] Kernel bugs (IOKit) reachable from the sandbox
+- [ ] Reading PoCs on the bug tracker as study material
 
-## Posts do Project Zero citados neste post
+## Hands-on practice
 
-- [001 — Announcing Project Zero](001-2014-07-announcing-project-zero.md)
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [*OS Internals (Jonathan Levin)](https://newosxbook.com/) — The reference books and tools (jtool) on macOS/iOS internals and security. <sub>reading · intermediate</sub>
+- [XNU source code (apple-oss-distributions)](https://github.com/apple-oss-distributions/xnu) — Apple's open-source kernel: read the Mach, IOKit and VM code discussed in the posts. <sub>reading · advanced</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+
+## Read first
+
+- [🟢 001 Announcing Project Zero](../../posts/2014/001-2014-07-announcing-project-zero.md "Announcing Project Zero")
+
+## Read next (later posts that cite this one)
+
+- [🟡 012 Finding and exploiting ntpd vulnerabilities](../../posts/2015/012-2015-01-finding-and-exploiting-ntpd.md "Finding and exploiting ntpd vulnerabilities")
 
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2014/002-2014-07-pwn4fun-spring-2014-safari-part-i.md) · [Next post →](../../posts/2014/004-2014-08-what-does-pointer-look-like-anyway.md)

@@ -1,0 +1,66 @@
+{
+  "id": 96,
+  "file": "096-2018-12-adventures-in-video-conferencing-part-1",
+  "title": "Adventures in Video Conferencing Part 1: The Wild World of WebRTC",
+  "title_pt": "Videoconferência Parte 1: WebRTC",
+  "date": "2018-12-04",
+  "author": "Natalie Silvanovich",
+  "words": 1867,
+  "url": "https://projectzero.google/2018/12/adventures-in-video-conferencing-part-1.html",
+  "kind": "tooling",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "messaging",
+    "media",
+    "network"
+  ],
+  "bug_classes": [
+    "out-of-bounds"
+  ],
+  "techniques": [
+    "fuzzing"
+  ],
+  "keywords": [
+    "webrtc",
+    "rtp",
+    "rtcp",
+    "signalling",
+    "video-conferencing"
+  ],
+  "cves": [
+    "CVE-2018-16071",
+    "CVE-2018-16083",
+    "CVE-2018-6129",
+    "CVE-2018-6130",
+    "CVE-2018-6155",
+    "CVE-2018-6156",
+    "CVE-2018-6157"
+  ],
+  "summary": {
+    "en": "Start of the video conferencing attack surface series: architecture, signalling and RTP fuzzing in WebRTC.",
+    "pt": "Início da série sobre a superfície de ataque de videoconferência: arquitetura, signalling e fuzzing de RTP no WebRTC."
+  },
+  "topics": {
+    "en": [
+      "Video conferencing architecture",
+      "Signalling vs. media (RTP/RTCP)",
+      "RTP fuzzing"
+    ],
+    "pt": [
+      "Arquitetura de videoconferência",
+      "Signalling vs. mídia (RTP/RTCP)",
+      "Fuzzing de RTP"
+    ]
+  },
+  "sections": [
+    "Typical Video Conferencing Architecture",
+    "WebRTC",
+    "WebRTC Signalling",
+    "RTP Fuzzing"
+  ],
+  "references": [],
+  "cites": []
+}

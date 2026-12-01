@@ -1,0 +1,72 @@
+{
+  "id": 88,
+  "file": "088-2018-08-the-problems-and-promise-of-webassembly",
+  "title": "The Problems and Promise of WebAssembly",
+  "title_pt": "Problemas e promessas do WebAssembly",
+  "date": "2018-08-16",
+  "author": "Natalie Silvanovich",
+  "words": 2610,
+  "url": "https://projectzero.google/2018/08/the-problems-and-promise-of-webassembly.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "js-engine",
+    "browser"
+  ],
+  "bug_classes": [
+    "out-of-bounds",
+    "integer-overflow"
+  ],
+  "techniques": [
+    "code-review"
+  ],
+  "keywords": [
+    "webassembly",
+    "wasm"
+  ],
+  "cves": [
+    "CVE-2018-4121",
+    "CVE-2018-4222",
+    "CVE-2018-5093",
+    "CVE-2018-6092"
+  ],
+  "summary": {
+    "en": "Overview of WebAssembly (modules, instances, execution) and its attack surface, with three vulnerabilities found in browser implementations.",
+    "pt": "Visão geral do WebAssembly (módulos, instâncias, execução) e da superfície de ataque, com três vulnerabilidades encontradas nas implementações dos browsers."
+  },
+  "topics": {
+    "en": [
+      "WebAssembly format and pipeline",
+      "Attack surface in JS engines",
+      "Implementation bugs"
+    ],
+    "pt": [
+      "Formato e pipeline do WebAssembly",
+      "Superfície de ataque em engines JS",
+      "Bugs de implementação"
+    ]
+  },
+  "sections": [
+    "Building WebAssembly",
+    "WebAssembly Modules",
+    "WebAssembly Instances",
+    "Execution",
+    "The Future"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Apple safari wasm section vuln write up 2018 04 16",
+      "url": "https://labs.mwrinfosecurity.com/assets/BlogFiles/apple-safari-wasm-section-vuln-write-up-2018-04-16.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "High level goals",
+      "url": "http://webassembly.org/docs/high-level-goals/"
+    }
+  ],
+  "cites": []
+}

@@ -1,0 +1,63 @@
+{
+  "id": 37,
+  "file": "037-2015-09-stagefrightened",
+  "title": "Stagefrightened?",
+  "title_pt": "Stagefrightened? - Explorando libstagefright",
+  "date": "2015-09-16",
+  "author": "Mark Brand",
+  "words": 4398,
+  "url": "https://projectzero.google/2015/09/stagefrightened.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "android"
+  ],
+  "components": [
+    "media"
+  ],
+  "bug_classes": [
+    "integer-overflow",
+    "heap-overflow"
+  ],
+  "techniques": [
+    "aslr-bypass",
+    "rop"
+  ],
+  "keywords": [
+    "stagefright",
+    "libstagefright",
+    "mp4",
+    "mediaserver",
+    "incomplete-patch"
+  ],
+  "cves": [
+    "CVE-2015-3864"
+  ],
+  "summary": {
+    "en": "Mark Brand demonstrates an exploit for CVE-2015-3864 (an incomplete patch of a Stagefright bug) working on Android 5+ (Nexus 5), discussing remote exploitability with ASLR.",
+    "pt": "Mark Brand demonstra exploit para CVE-2015-3864 (patch incompleto de bug do Stagefright) funcionando em Android 5+ (Nexus 5), discutindo a explorabilidade remota com ASLR."
+  },
+  "topics": {
+    "en": [
+      "MP4 parsing in libstagefright",
+      "Heap overflow in mediaserver",
+      "ASLR on Android and brute force",
+      "Incomplete patches"
+    ],
+    "pt": [
+      "Parsing de MP4 no libstagefright",
+      "Heap overflow em mediaserver",
+      "ASLR no Android e brute force",
+      "Patches incompletos"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Exodus Intel",
+      "url": "https://blog.exodusintel.com/2015/08/13/stagefright-mission-accomplished/"
+    }
+  ],
+  "cites": []
+}

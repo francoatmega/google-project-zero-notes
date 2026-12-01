@@ -1,0 +1,66 @@
+{
+  "id": 38,
+  "file": "038-2015-09-kaspersky-mo-unpackers-mo-problems",
+  "title": "Kaspersky: Mo Unpackers, Mo Problems.",
+  "title_pt": "Kaspersky: Mo Unpackers, Mo Problems",
+  "date": "2015-09-22",
+  "author": "the notorious Tavis Ormandy",
+  "words": 1508,
+  "url": "https://projectzero.google/2015/09/kaspersky-mo-unpackers-mo-problems.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "antivirus",
+    "network"
+  ],
+  "bug_classes": [
+    "heap-overflow"
+  ],
+  "techniques": [
+    "fuzzing",
+    "code-review"
+  ],
+  "keywords": [
+    "kaspersky",
+    "unpackers",
+    "ssl-interception"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Tavis applies fuzzing at scale and design review to Kaspersky Antivirus, finding serious flaws in unpackers, the network IDS, SSL interception and file scanning.",
+    "pt": "Tavis aplica fuzzing em escala e auditoria de design ao Kaspersky Antivirus, encontrando falhas sérias em unpackers, IDS de rede, interceptação SSL e escaneamento de arquivos."
+  },
+  "topics": {
+    "en": [
+      "Antivirus as a privileged attack surface",
+      "Fuzzing at scale",
+      "Unpackers and format parsers",
+      "Insecure SSL interception"
+    ],
+    "pt": [
+      "Antivírus como superfície de ataque privilegiada",
+      "Fuzzing em escala",
+      "Unpackers e parsers de formatos",
+      "Interceptação SSL insegura"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Sophos",
+      "url": "https://lock.cmpxchg8b.com/sophailv2.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Fuzzing at scale",
+      "url": "http://googleonlinesecurity.blogspot.com/2011/08/fuzzing-at-scale.html"
+    }
+  ],
+  "cites": [
+    23
+  ]
+}

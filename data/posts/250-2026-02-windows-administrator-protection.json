@@ -1,0 +1,80 @@
+{
+  "id": 250,
+  "file": "250-2026-02-windows-administrator-protection",
+  "title": "Bypassing Administrator Protection by Abusing UI Access",
+  "title_pt": "Bypass do Administrator Protection via UI Access",
+  "date": "2026-02-12",
+  "author": "James Forshaw",
+  "words": 4111,
+  "url": "https://projectzero.google/2026/02/windows-administrator-protection.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "privesc",
+    "token-abuse",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "administrator-protection",
+    "ui-access",
+    "uipi",
+    "secure-directories"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Root cause of 5 of the 9 Administrator Protection bypasses: the UI Access implementation, secure directories, shared profiles and token theft.",
+    "pt": "Causa raiz de 5 dos 9 bypasses do Administrator Protection: implementação de UI Access, diretórios seguros, perfis compartilhados e roubo de token."
+  },
+  "topics": {
+    "en": [
+      "UI Access and UIPI",
+      "Secure application directories",
+      "Token stealing"
+    ],
+    "pt": [
+      "UI Access e UIPI",
+      "Secure application directories",
+      "Token stealing"
+    ]
+  },
+  "sections": [
+    "A Question of Accessibility",
+    "Achieving Arbitrary UI Access Execution",
+    "Bypassing the Secure Application Directory Check",
+    "Repurposing an Existing Secure UI Access Executable",
+    "Shared Profile and Environment",
+    "Exploit RAiLaunchAdminProcess",
+    "Access Token Stealing",
+    "Silently Bypass Windows Administrator Protection",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "QuickAssist UAC Bypass",
+      "url": "https://github.com/R41N3RZUF477/QuickAssist_UAC_Bypass"
+    },
+    {
+      "kind": "blog",
+      "label": "Accessing access tokens for uiaccess",
+      "url": "https://www.tiraniddo.dev/2019/02/accessing-access-tokens-for-uiaccess.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Exploiting environment variables in",
+      "url": "https://www.tiraniddo.dev/2017/05/exploiting-environment-variables-in.html"
+    }
+  ],
+  "cites": [
+    129
+  ]
+}

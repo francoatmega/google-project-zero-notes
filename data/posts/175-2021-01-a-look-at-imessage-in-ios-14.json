@@ -1,0 +1,80 @@
+{
+  "id": 175,
+  "file": "175-2021-01-a-look-at-imessage-in-ios-14",
+  "title": "A Look at iMessage in iOS 14",
+  "title_pt": "Um olhar no iMessage do iOS 14 (BlastDoor)",
+  "date": "2021-01-28",
+  "author": "Samuel Groß",
+  "words": 4926,
+  "url": "https://projectzero.google/2021/01/a-look-at-imessage-in-ios-14.html",
+  "kind": "mitigation",
+  "difficulty": "intermediate",
+  "platforms": [
+    "ios"
+  ],
+  "components": [
+    "messaging",
+    "sandbox"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "sandboxing"
+  ],
+  "keywords": [
+    "imessage",
+    "blastdoor",
+    "dyld-shared-cache",
+    "throttling",
+    "isa-pac"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Analysis of iMessage's new defences in iOS 14: the sandboxed BlastDoor parsing service, shared cache re-randomisation and exponential throttling against brute force.",
+    "pt": "Análise das novas defesas do iMessage no iOS 14: serviço BlastDoor sandboxed para parsing, re-randomização do shared cache e throttling exponencial contra ataques de força bruta."
+  },
+  "topics": {
+    "en": [
+      "BlastDoor and parsing isolation",
+      "dyld shared cache reslide",
+      "Throttling against crash oracles",
+      "ISA PAC in Objective-C"
+    ],
+    "pt": [
+      "BlastDoor e isolamento de parsing",
+      "Reslide do dyld shared cache",
+      "Throttling contra crash oracles",
+      "ISA PAC no Objective-C"
+    ]
+  },
+  "sections": [
+    "Overview",
+    "1. The BlastDoor Service",
+    "2. Re-randomization of the Dyld Shared Cache Region",
+    "3. Exponential Throttling to Slow Down Brute Force Attacks",
+    "The BlastDoor Service",
+    "Sandboxing",
+    "Crash Monitoring?",
+    "Shared Cache Resliding",
+    "Exponential Throttling",
+    "(Upcoming?) ObjectiveC ISA PAC",
+    "Conclusion",
+    "Attachment 1: blastdoor.sb"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "The Great iPwn",
+      "url": "https://citizenlab.ca/2020/12/the-great-ipwn-journalists-hacked-with-suspected-nso-group-imessage-zero-click-exploit/"
+    },
+    {
+      "kind": "blog",
+      "label": "Dyld shared cache",
+      "url": "https://iphonedevwiki.net/index.php/Dyld_shared_cache"
+    }
+  ],
+  "cites": [
+    113,
+    131,
+    132
+  ]
+}

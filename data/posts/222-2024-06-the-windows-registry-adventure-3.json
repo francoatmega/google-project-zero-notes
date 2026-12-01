@@ -1,0 +1,323 @@
+{
+  "id": 222,
+  "file": "222-2024-06-the-windows-registry-adventure-3",
+  "title": "The Windows Registry Adventure #3: Learning resources",
+  "title_pt": "Windows Registry Adventure #3: recursos de estudo",
+  "date": "2024-06-27",
+  "author": "Mateusz Jurczyk",
+  "words": 6668,
+  "url": "https://projectzero.google/2024/06/the-windows-registry-adventure-3.html",
+  "kind": "research",
+  "difficulty": "beginner",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "registry",
+    "learning-resources",
+    "pdb-symbols",
+    "windows-registry-adventure"
+  ],
+  "cves": [
+    "CVE-2016-0070"
+  ],
+  "summary": {
+    "en": "An exhaustive list of sources about the Registry: docs, blogs, papers, open-source software, headers, books, patents and PDB symbols.",
+    "pt": "Lista exaustiva de fontes sobre o Registro: docs, blogs, papers, software open-source, headers, livros, patentes e símbolos PDB."
+  },
+  "topics": {
+    "en": [
+      "How to research closed-source targets",
+      "Documentation sources"
+    ],
+    "pt": [
+      "Como pesquisar alvos closed-source",
+      "Fontes de documentação"
+    ]
+  },
+  "sections": [
+    "Microsoft Learn",
+    "Blogs and online resources",
+    "Academic papers and presentations",
+    "Open-source software",
+    "SDK Headers",
+    "Security research",
+    "Books",
+    "Patents",
+    "Manual analysis",
+    "🔑 Public symbols (PDB)",
+    "Debug/Checked builds of Windows",
+    "Debugging and experimentation",
+    "Extended Regedit alternatives",
+    "Process Monitor",
+    "🔑 WinDbg and the !reg extension",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Forensic analysis of unallocated space in Windows registry hive files",
+      "url": "http://sentinelchicken.com/data/JolantaThomassenDISSERTATION.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "The internal structure of the Windows Registry",
+      "url": "https://web.archive.org/web/20090529202753/http://amnesia.gtisc.gatech.edu/~moyix/suzibandit.ltd.uk/MSc/Registry%20Structure%20-%20Main%20V4.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "The Windows NT Registry File Format",
+      "url": "http://www.sentinelchicken.com/data/TheWindowsNTRegistryFileFormat.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Windows Kernel Internals: NT Registry Implementation",
+      "url": "https://www.i.u-tokyo.ac.jp/edu/training/ss/lecture/new-documents/Lectures/09-Registry/Registry.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "Reversing Without Reversing",
+      "url": "https://www.youtube.com/watch?v=2D9ExVc0G10"
+    },
+    {
+      "kind": "talk",
+      "label": "Case study of recent Windows vulnerabilities",
+      "url": "https://j00ru.vexillium.org/slides/2010/confidence.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Inside the Windows NT Registry",
+      "url": "https://www.itprotoday.com/windows-78/inside-windows-nt-registry"
+    },
+    {
+      "kind": "blog",
+      "label": "Push the Red Button",
+      "url": "https://moyix.blogspot.com/search/label/registry"
+    },
+    {
+      "kind": "blog",
+      "label": "Windows Incident Response",
+      "url": "https://windowsir.blogspot.com/search/label/Registry"
+    },
+    {
+      "kind": "blog",
+      "label": "Containerized registry hives in Windows",
+      "url": "https://dfir.ru/2020/08/15/containerized-registry-hives-in-windows/"
+    },
+    {
+      "kind": "blog",
+      "label": "Digging Up the Past: Windows Registry Forensics Revisited",
+      "url": "https://www.mandiant.com/resources/blog/digging-up-the-past-windows-registry-forensics-revisited"
+    },
+    {
+      "kind": "blog",
+      "label": "Creating Registry Links",
+      "url": "https://scorpiosoftware.net/2020/07/17/creating-registry-links/"
+    },
+    {
+      "kind": "blog",
+      "label": "Mysteries of the Registry",
+      "url": "https://scorpiosoftware.net/2022/04/15/mysteries-of-the-registry/"
+    },
+    {
+      "kind": "blog",
+      "label": "The Old New Thing",
+      "url": "https://devblogs.microsoft.com/oldnewthing/"
+    },
+    {
+      "kind": "blog",
+      "label": "Why is a registry file called a hive?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20030808-00/?p=42943"
+    },
+    {
+      "kind": "blog",
+      "label": "The long and sad story of the Shell Folders key",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20031103-00/?p=41973"
+    },
+    {
+      "kind": "blog",
+      "label": "Beware of non-null-terminated registry strings",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20040824-00/?p=38063"
+    },
+    {
+      "kind": "blog",
+      "label": "The performance cost of reading a registry key",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20060222-11/?p=32193"
+    },
+    {
+      "kind": "blog",
+      "label": "The .Default user is not the default user",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20070302-00/?p=27783"
+    },
+    {
+      "kind": "blog",
+      "label": "Why are INI files deprecated in favor of the registry?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20071126-00/?p=24383"
+    },
+    {
+      "kind": "blog",
+      "label": "How did registry keys work in 16-bit Windows?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20080117-00/?p=23783"
+    },
+    {
+      "kind": "blog",
+      "label": "Why do registry keys have a default value?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20080118-00/?p=23773"
+    },
+    {
+      "kind": "blog",
+      "label": "Why can’t you apply ACLs to registry values?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20090123-00/?p=19403"
+    },
+    {
+      "kind": "blog",
+      "label": "What is the terminology for describing the various parts of the registry?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20090204-00/?p=19263"
+    },
+    {
+      "kind": "blog",
+      "label": "What the various registry data types mean is different from how they are handled",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20090205-00/?p=19243"
+    },
+    {
+      "kind": "blog",
+      "label": "The inability to lock someone out of the registry is a feature, not a bug",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20090326-00/?p=18703"
+    },
+    {
+      "kind": "blog",
+      "label": "Why is there the message '!Do not use this registry key' in the registry?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20110322-00/?p=11163"
+    },
+    {
+      "kind": "blog",
+      "label": "Why is the registry a hierarchical database instead of a relational one?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20110907-00/?p=9713"
+    },
+    {
+      "kind": "blog",
+      "label": "Cheap amusement: Searching for spelling errors in the registry",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20120510-00/?p=7663"
+    },
+    {
+      "kind": "blog",
+      "label": "What was the registry like in 16-bit Windows?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20120521-00/?p=7573"
+    },
+    {
+      "kind": "blog",
+      "label": "Why does RegOpenKey sometimes (but not always) fail if I use two backslashes instead of one?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20121004-00/?p=6413"
+    },
+    {
+      "kind": "blog",
+      "label": "Why do I get notified for changes to HKEY_CLASSES_ROOT when nobody is writing to HKEY_CLASSES_ROOT?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20121205-00/?p=5913"
+    },
+    {
+      "kind": "blog",
+      "label": "RegNotifyChangeKeyValue sucks less",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20150226-00/?p=44583"
+    },
+    {
+      "kind": "blog",
+      "label": "So how bad is it that I’m calling RegOpenKey instead of RegOpenKeyEx?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20160120-00/?p=92892"
+    },
+    {
+      "kind": "blog",
+      "label": "How can I change a registry key from within the debugger?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20160908-00/?p=94275"
+    },
+    {
+      "kind": "blog",
+      "label": "If I simply want to create a registry key but don’t intend to do anything else with it, what security access mask should",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20161128-00/?p=94815"
+    },
+    {
+      "kind": "blog",
+      "label": "Diagnosing why you cannot create a stable subkey under a volatile parent key",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20170525-00/?p=96225"
+    },
+    {
+      "kind": "blog",
+      "label": "How can I programmatically inspect and manipulate a registry hive file without mounting it?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20181015-00/?p=99975"
+    },
+    {
+      "kind": "blog",
+      "label": "It rather involved being on the other side of this airtight hatchway: Messing with somebody’s registry",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20190109-00/?p=100665"
+    },
+    {
+      "kind": "blog",
+      "label": "Why doesn’t RegSetKeySecurity propagate inheritable ACEs, but SetSecurityInfo does?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20200102-00/?p=103287"
+    },
+    {
+      "kind": "blog",
+      "label": "The sad but short story of the SM_AccessoriesName registry value",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20200310-00/?p=103549"
+    },
+    {
+      "kind": "blog",
+      "label": "Why does Reg­Notify­Change­Key­Value stop notifying once the key is deleted?",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20200507-00/?p=103733"
+    },
+    {
+      "kind": "blog",
+      "label": "How can I emulate the REG_NOTIFY_THREAD_AGNOSTIC flag on systems that don’t support it? part 1",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20201221-00/?p=104574"
+    },
+    {
+      "kind": "blog",
+      "label": "How can I emulate the REG_NOTIFY_THREAD_AGNOSTIC flag on systems that don’t support it? part 2",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20201222-00/?p=104582"
+    },
+    {
+      "kind": "blog",
+      "label": "How can I emulate the REG_NOTIFY_THREAD_AGNOSTIC flag on systems that don’t support it? part 3",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20201223-00/?p=104584"
+    },
+    {
+      "kind": "blog",
+      "label": "How can I emulate the REG_NOTIFY_THREAD_AGNOSTIC flag on systems that don’t support it? part 4",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20201224-00/?p=104599"
+    },
+    {
+      "kind": "blog",
+      "label": "How can I emulate the REG_NOTIFY_THREAD_AGNOSTIC flag on systems that don’t support it? part 5",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20201225-00/?p=104602"
+    },
+    {
+      "kind": "blog",
+      "label": "The history of passing a null pointer as the key name to Reg­Open­Key­Ex",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20210723-00/?p=105479"
+    },
+    {
+      "kind": "blog",
+      "label": "On the failed unrealized promise of Reg­Override­Predef­Key",
+      "url": "https://devblogs.microsoft.com/oldnewthing/20231020-00/?p=108911"
+    },
+    {
+      "kind": "blog",
+      "label": "Recovering deleted data from the Windows registry",
+      "url": "http://sentinelchicken.com/research/registry_recovery/"
+    },
+    {
+      "kind": "blog",
+      "label": "Microsoft Kernel Integer Overflow Vulnerability",
+      "url": "https://www.fortinet.com/blog/threat-research/microsoft-kernel-integer-overflow-vulnerability"
+    }
+  ],
+  "cites": [
+    219
+  ]
+}

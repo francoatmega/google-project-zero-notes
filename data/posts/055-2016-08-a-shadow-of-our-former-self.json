@@ -1,0 +1,70 @@
+{
+  "id": 55,
+  "file": "055-2016-08-a-shadow-of-our-former-self",
+  "title": "A Shadow of our Former Self",
+  "title_pt": "A Shadow of our Former Self (shadow object directories)",
+  "date": "2016-08-16",
+  "author": "James Forshaw",
+  "words": 1829,
+  "url": "https://projectzero.google/2016/08/a-shadow-of-our-former-self.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel",
+    "sandbox"
+  ],
+  "bug_classes": [
+    "logic-bug",
+    "race-condition"
+  ],
+  "techniques": [
+    "symlink-abuse",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "object-manager",
+    "shadow-directories",
+    "resource-planting"
+  ],
+  "cves": [
+    "CVE-2016-3219"
+  ],
+  "summary": {
+    "en": "After the symlink mitigations, Forshaw shows an alternative: Object Manager shadow object directories, which allow redirecting object lookups and keep resource-planting bugs exploitable.",
+    "pt": "Após as mitigações de symlinks, Forshaw mostra uma alternativa: shadow object directories no Object Manager, que permitem redirecionar lookups de objetos e continuar explorando bugs de resource planting."
+  },
+  "topics": {
+    "en": [
+      "Shadow object directories",
+      "Bypassing symbolic link mitigations",
+      "Name lookup in the Object Manager"
+    ],
+    "pt": [
+      "Shadow object directories",
+      "Contornar mitigações de symbolic links",
+      "Lookup de nomes no Object Manager"
+    ]
+  },
+  "sections": [
+    "Shadow Object Directories",
+    "Double Trouble",
+    "Behavioural Changes"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "presentation (Vimeo)",
+      "url": "https://vimeo.com/album/3416096/video/133002251"
+    }
+  ],
+  "cites": [
+    29,
+    31,
+    34,
+    35,
+    40
+  ]
+}

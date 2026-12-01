@@ -1,0 +1,80 @@
+{
+  "id": 92,
+  "file": "092-2018-10-injecting-code-into-windows-protected",
+  "title": "Injecting Code into Windows Protected Processes using COM - Part 1",
+  "title_pt": "Injetando código em Protected Processes via COM - Parte 1",
+  "date": "2018-10-16",
+  "author": "James Forshaw",
+  "words": 4881,
+  "url": "https://projectzero.google/2018/10/injecting-code-into-windows-protected.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "os-services",
+    "ipc"
+  ],
+  "bug_classes": [
+    "type-confusion",
+    "logic-bug"
+  ],
+  "techniques": [
+    "com-abuse",
+    "mitigation-bypass"
+  ],
+  "keywords": [
+    "ppl",
+    "protected-processes",
+    "ngen",
+    "knowndlls",
+    "code-integrity"
+  ],
+  "cves": [
+    "CVE-2018-8449"
+  ],
+  "summary": {
+    "en": "Technique that combines several bugs to inject arbitrary code into a PPL-WindowsTCB process, involving NGEN and KnownDlls.",
+    "pt": "Técnica que combina vários bugs para injetar código arbitrário em processo PPL-WindowsTCB, envolvendo NGEN e KnownDlls."
+  },
+  "topics": {
+    "en": [
+      "Protected Processes / PPL",
+      "Code Integrity and signatures",
+      "KnownDlls and section objects",
+      "NGEN as a target"
+    ],
+    "pt": [
+      "Protected Processes / PPL",
+      "Code Integrity e assinaturas",
+      "KnownDlls e section objects",
+      "NGEN como alvo"
+    ]
+  },
+  "sections": [
+    "Background on Windows Protected Processes",
+    "Finding New Targets",
+    "Injecting Arbitrary Code Into NGEN",
+    "KnownDlls and Protected Processes.",
+    "Elevating to PPL-Windows TCB",
+    "Conclusions"
+  ],
+  "references": [
+    {
+      "kind": "talk",
+      "label": "Recon Montreal 2018",
+      "url": "https://recon.cx/2018/montreal/"
+    },
+    {
+      "kind": "blog",
+      "label": "Windows Security Service Criteria",
+      "url": "https://www.microsoft.com/en-us/msrc/windows-security-servicing-criteria"
+    }
+  ],
+  "cites": [
+    70,
+    74,
+    87
+  ]
+}

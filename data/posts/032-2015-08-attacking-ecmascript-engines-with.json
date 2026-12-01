@@ -1,0 +1,93 @@
+{
+  "id": 32,
+  "file": "032-2015-08-attacking-ecmascript-engines-with",
+  "title": "Attacking ECMAScript Engines with Redefinition",
+  "title_pt": "Atacando engines ECMAScript com redefinição",
+  "date": "2015-08-17",
+  "author": "Natalie Silvanovich",
+  "words": 2075,
+  "url": "https://projectzero.google/2015/08/attacking-ecmascript-engines-with.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "js-engine",
+    "plugin"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "type-confusion"
+  ],
+  "techniques": [
+    "code-review",
+    "variant-analysis"
+  ],
+  "keywords": [
+    "ecmascript",
+    "redefinition",
+    "valueof",
+    "proxies",
+    "flash",
+    "bug-class"
+  ],
+  "cves": [
+    "CVE-2013-0765",
+    "CVE-2015-0305",
+    "CVE-2015-0327",
+    "CVE-2015-3039",
+    "CVE-2015-3077",
+    "CVE-2015-3119",
+    "CVE-2015-3120",
+    "CVE-2015-5119"
+  ],
+  "summary": {
+    "en": "Describes the \"redefinition\" bug class in ECMAScript: native code assumes functions/properties behave a certain way, but the attacker can redefine them (valueOf, toString, proxies, watches, subclassing). 24 bugs in Flash.",
+    "pt": "Descreve a classe de bugs de \"redefinição\" em ECMAScript: código nativo assume que funções/propriedades se comportam de um jeito, mas o atacante pode redefini-las (valueOf, toString, proxies, watches, subclassing). 24 bugs no Flash."
+  },
+  "topics": {
+    "en": [
+      "User callbacks during native code",
+      "Conversion operators (valueOf/toString)",
+      "Proxy objects and watches",
+      "Use-after-free from side effects"
+    ],
+    "pt": [
+      "Callbacks de usuário durante código nativo",
+      "Conversion operators (valueOf/toString)",
+      "Proxy objects e watches",
+      "Use-after-free por side effects"
+    ]
+  },
+  "sections": [
+    "ECMAScript Redefinition",
+    "Past Redefinition Bugs",
+    "Equality Operator",
+    "CVE-2015-3077",
+    "CVE-2015-0305",
+    "Proxy Objects",
+    "CVE-2015-0327",
+    "Conversion Operators",
+    "CVE-2015-3039",
+    "Watches",
+    "CVE-2015-3120",
+    "CVE-2015-3119",
+    "Subclassing",
+    "Resolution Methods",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "R7 2015 04 disclosure mozilla firefox proxy prototype rce cve 2014 8636",
+      "url": "https://community.rapid7.com/community/metasploit/blog/2015/03/23/r7-2015-04-disclosure-mozilla-firefox-proxy-prototype-rce-cve-2014-8636"
+    },
+    {
+      "kind": "blog",
+      "label": "CVE-2015-0349",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-15-134/"
+    }
+  ],
+  "cites": []
+}

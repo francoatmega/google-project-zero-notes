@@ -1,0 +1,81 @@
+{
+  "id": 171,
+  "file": "171-2021-01-introducing-in-wild-series",
+  "title": "Introducing the In-the-Wild Series",
+  "title_pt": "Introdução à série In-the-Wild",
+  "date": "2021-01-12",
+  "author": "Project Zero",
+  "words": 823,
+  "url": "https://projectzero.google/2021/01/introducing-in-wild-series.html",
+  "kind": "itw",
+  "difficulty": "beginner",
+  "platforms": [
+    "multi"
+  ],
+  "components": [],
+  "bug_classes": [],
+  "techniques": [
+    "exploit-chain"
+  ],
+  "keywords": [
+    "watering-hole",
+    "tag",
+    "in-the-wild-series"
+  ],
+  "cves": [
+    "CVE-2020-0938",
+    "CVE-2020-1020",
+    "CVE-2020-1027",
+    "CVE-2020-6418"
+  ],
+  "summary": {
+    "en": "Introduces the 6-post series about a 2020 watering hole discovered with TAG, using Chrome, Windows and Android 0-days in sophisticated chains.",
+    "pt": "Apresenta a série de 6 posts sobre um watering hole de 2020 descoberto com o TAG, usando 0-days de Chrome, Windows e Android em cadeias sofisticadas."
+  },
+  "topics": {
+    "en": [
+      "Campaign context",
+      "Series structure"
+    ],
+    "pt": [
+      "Contexto da campanha",
+      "Estrutura da série"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "pz",
+      "label": "CVE-2020-6418",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-6418.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2020-0938",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-0938.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2020-1020",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-1020.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2020-1027",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/0day-RCAs/2020/CVE-2020-1027.html"
+    },
+    {
+      "kind": "pz",
+      "label": "0-Day Exploit Root Cause Analyses",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/rca.html"
+    }
+  ],
+  "cites": [
+    148,
+    166,
+    167,
+    168,
+    169,
+    170
+  ]
+}

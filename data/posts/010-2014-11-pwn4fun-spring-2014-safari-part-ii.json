@@ -1,0 +1,137 @@
+{
+  "id": 10,
+  "file": "010-2014-11-pwn4fun-spring-2014-safari-part-ii",
+  "title": "pwn4fun Spring 2014 - Safari - Part II",
+  "title_pt": "pwn4fun 2014 Safari - Parte II (kernel/sandbox)",
+  "date": "2014-11-24",
+  "author": "Ian Beer",
+  "words": 5285,
+  "url": "https://projectzero.google/2014/11/pwn4fun-spring-2014-safari-part-ii.html",
+  "kind": "exploit",
+  "difficulty": "advanced",
+  "platforms": [
+    "macos"
+  ],
+  "components": [
+    "kernel",
+    "sandbox",
+    "ipc",
+    "gpu"
+  ],
+  "bug_classes": [
+    "type-confusion"
+  ],
+  "techniques": [
+    "kaslr-bypass",
+    "rop",
+    "sandbox-escape",
+    "exploit-chain"
+  ],
+  "keywords": [
+    "iokit",
+    "mach",
+    "mig",
+    "sandbox-kext",
+    "macf",
+    "pwn4fun"
+  ],
+  "cves": [
+    "CVE-2014-1372",
+    "CVE-2014-1373",
+    "CVE-2014-1376",
+    "CVE-2014-1377",
+    "CVE-2014-1379",
+    "CVE-2014-4394",
+    "CVE-2014-4395",
+    "CVE-2014-4398"
+  ],
+  "summary": {
+    "en": "Second part of the Safari exploit: explains the OS X process and sandbox model, Mach/IOKit/BSD fundamentals, and exploits a GPU driver that trusted a user-supplied C++ object pointer, using IOKit registry pointers to break KASLR and a kernel ROP chain that runs Calculator as root.",
+    "pt": "Continuação do exploit do Safari: explica o modelo de processos e sandbox do OS X, fundamentos de Mach/IOKit/BSD, e explora um driver de GPU que confiava num ponteiro de objeto C++ vindo do usuário, usando ponteiros do registro IOKit para quebrar KASLR e um ROP de kernel que roda Calculator como root."
+  },
+  "topics": {
+    "en": [
+      "Sandbox.kext and sandbox policies (MACF)",
+      "Mach IPC: ports, messages, MIG",
+      "IOKit: user clients, external methods",
+      "User-controlled vtable pointer in the kernel",
+      "KASLR bypass via the IOKit registry",
+      "Kernel ROP"
+    ],
+    "pt": [
+      "Sandbox.kext e políticas de sandbox (MACF)",
+      "Mach IPC: portas, mensagens, MIG",
+      "IOKit: user clients, external methods",
+      "Ponteiro de vtable controlado pelo usuário no kernel",
+      "KASLR bypass via registro IOKit",
+      "Kernel ROP"
+    ]
+  },
+  "sections": [
+    "TL;DR",
+    "Overview of part I",
+    "Safari process model",
+    "OS X sandboxing primitives",
+    "Sandbox.kext and the OS X sandbox policy_ops",
+    "Enumerating the attack surface of a sandboxed process",
+    "Broadly speaking there are two aspects to consider when enumerating the attack surface reachable from within a particular sandbox on OS X:",
+    "OS X kernel fundamentals",
+    "BSD",
+    "Mach",
+    "IOKit",
+    "Mach IPC",
+    "Messages, ports and queues",
+    "Mach messages",
+    "Out-of-line memory",
+    "Bi-directional messages",
+    "Bootstrapping Mach IPC",
+    "Launchd",
+    "MIG",
+    "IOKit",
+    "Putting all that together",
+    "Writing an IOKit fuzzer",
+    "DYLD interposing",
+    "IntelAccelerator bug",
+    "SMEP/SMAP"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "The Apple Sandbox BHDC2011 Paper",
+      "url": "http://reverse.put.as/wp-content/uploads/2011/06/The-Apple-Sandbox-BHDC2011-Paper.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Meder Kydyraliev Mining Mach Services within OS X Sandbox",
+      "url": "http://2013.zeronights.org/includes/docs/Meder_Kydyraliev_-_Mining_Mach_Services_within_OS_X_Sandbox.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "Apple Sandbox Guide v1.0",
+      "url": "http://reverse.put.as/wp-content/uploads/2011/09/Apple-Sandbox-Guide-v1.0.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "KUNCExecute",
+      "url": "http://phrack.org/issues/66/16.html"
+    },
+    {
+      "kind": "talk",
+      "label": "Find your own ios kernel bug",
+      "url": "http://www.slideshare.net/inggmartinez/find-your-own-ios-kernel-bug"
+    },
+    {
+      "kind": "blog",
+      "label": "Smep what is it and how to beat it on linux",
+      "url": "http://vulnfactory.org/blog/2011/06/05/smep-what-is-it-and-how-to-beat-it-on-linux/"
+    },
+    {
+      "kind": "blog",
+      "label": "Disarming the ios kernel",
+      "url": "http://winocm.com/technical/2014/05/30/disarming-the-ios-kernel/"
+    }
+  ],
+  "cites": [
+    2
+  ]
+}

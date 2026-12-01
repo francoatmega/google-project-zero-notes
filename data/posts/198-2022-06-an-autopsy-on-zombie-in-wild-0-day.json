@@ -1,0 +1,70 @@
+{
+  "id": 198,
+  "file": "198-2022-06-an-autopsy-on-zombie-in-wild-0-day",
+  "title": "An Autopsy on a Zombie In-the-Wild 0-day",
+  "title_pt": "Autópsia de um 0-day zumbi",
+  "date": "2022-06-14",
+  "author": "Maddie Stone",
+  "words": 2449,
+  "url": "https://projectzero.google/2022/06/an-autopsy-on-zombie-in-wild-0-day.html",
+  "kind": "itw",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "browser"
+  ],
+  "bug_classes": [
+    "use-after-free"
+  ],
+  "techniques": [
+    "variant-analysis",
+    "patch-analysis"
+  ],
+  "keywords": [
+    "webkit",
+    "regression",
+    "zombie-bug"
+  ],
+  "cves": [
+    "CVE-2022-22600",
+    "CVE-2022-22620"
+  ],
+  "summary": {
+    "en": "Analysis of an ITW 0-day whose bug was a reverted/incomplete patch of an earlier vulnerability.",
+    "pt": "Análise de um 0-day ITW cujo bug era um patch revertido/incompleto de vulnerabilidade anterior."
+  },
+  "topics": {
+    "en": [
+      "Regressions",
+      "Root cause and variant analysis"
+    ],
+    "pt": [
+      "Regressões",
+      "Root cause e variant analysis"
+    ]
+  },
+  "sections": [
+    "Getting Started",
+    "The Previous Life",
+    "The Autopsy",
+    "The Zombie",
+    "Conclusion"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Blink rendering engine for chromium",
+      "url": "https://blog.chromium.org/2013/04/blink-rendering-engine-for-chromium.html"
+    },
+    {
+      "kind": "pz",
+      "label": "CVE-2022-22620",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild//0day-RCAs/2022/CVE-2022-22620.html"
+    }
+  ],
+  "cites": [
+    176
+  ]
+}

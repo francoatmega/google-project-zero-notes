@@ -1,0 +1,85 @@
+{
+  "id": 129,
+  "file": "129-2019-12-calling-local-windows-rpc-servers-from",
+  "title": "Calling Local Windows RPC Servers from .NET",
+  "title_pt": "Chamando servidores RPC locais do Windows via .NET",
+  "date": "2019-12-17",
+  "author": "James Forshaw",
+  "words": 3742,
+  "url": "https://projectzero.google/2019/12/calling-local-windows-rpc-servers-from.html",
+  "kind": "tooling",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "ipc",
+    "os-services"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "privesc",
+    "reverse-engineering"
+  ],
+  "keywords": [
+    "rpc",
+    "alpc",
+    "ndr",
+    "ntobjectmanager",
+    "powershell",
+    "uac-bypass"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Forshaw presents tools (NtObjectManager) that generate .NET RPC clients from local servers, with a UAC bypass example.",
+    "pt": "Forshaw apresenta ferramentas (NtObjectManager) para gerar clientes RPC em .NET a partir de servidores locais, com exemplo de UAC bypass."
+  },
+  "topics": {
+    "en": [
+      "Local ALPC/RPC",
+      "Parsing NDR interfaces",
+      "PowerShell for research",
+      "UAC bypass"
+    ],
+    "pt": [
+      "ALPC/RPC local",
+      "Parsing de interfaces NDR",
+      "PowerShell para pesquisa",
+      "UAC bypass"
+    ]
+  },
+  "sections": [
+    "Background",
+    "Has it Been Done Before?",
+    "RPC View",
+    "RPCForge",
+    "SMBLibrary",
+    "The Implementation",
+    "Worked Example - UAC Bypass",
+    "Overview",
+    "Using PowerShell to Exploit",
+    "Using RPC Clients from C#"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "Here",
+      "url": "http://www.powerofcommunity.net/poc2019/James.pdf"
+    },
+    {
+      "kind": "paper",
+      "label": "PacSec on Local RPC",
+      "url": "https://pacsec.jp/psj17/PSJ2017_Rouault_Imbert_alpc_rpc_pacsec.pdf"
+    },
+    {
+      "kind": "blog",
+      "label": "Sandbox attacksurface analysis tools",
+      "url": "https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools"
+    }
+  ],
+  "cites": [
+    111
+  ]
+}

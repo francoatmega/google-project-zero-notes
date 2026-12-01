@@ -1,0 +1,120 @@
+{
+  "id": 176,
+  "file": "176-2021-02-deja-vu-lnerability",
+  "title": "Déjà vu-lnerability",
+  "title_pt": "Déjà vu-lnerability",
+  "date": "2021-02-03",
+  "author": "Maddie Stone",
+  "words": 5197,
+  "url": "https://projectzero.google/2021/02/deja-vu-lnerability.html",
+  "kind": "itw",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "browser",
+    "js-engine",
+    "os-services"
+  ],
+  "bug_classes": [
+    "use-after-free",
+    "type-confusion"
+  ],
+  "techniques": [
+    "variant-analysis",
+    "patch-analysis"
+  ],
+  "keywords": [
+    "variants",
+    "incomplete-patches",
+    "jscript",
+    "splwow64"
+  ],
+  "cves": [
+    "CVE-2014-9665",
+    "CVE-2018-8653",
+    "CVE-2019-1367",
+    "CVE-2019-1429",
+    "CVE-2020-0674",
+    "CVE-2020-0986",
+    "CVE-2020-15999",
+    "CVE-2020-6820"
+  ],
+  "summary": {
+    "en": "Of the 2020 ITW 0-days, 25% were variants of already known bugs; analyses cases (JScript, Firefox, Chrome, splwow64) and argues for complete patches and variant analysis.",
+    "pt": "Dos 0-days ITW de 2020, 25% eram variantes de bugs já conhecidos; analisa casos (JScript, Firefox, Chrome, splwow64) e defende patches completos e variant analysis."
+  },
+  "topics": {
+    "en": [
+      "Vulnerability variants",
+      "Incomplete patches",
+      "Variant analysis as a defence"
+    ],
+    "pt": [
+      "Variantes de vulnerabilidades",
+      "Patches incompletos",
+      "Variant analysis como defesa"
+    ]
+  },
+  "sections": [
+    "This vulnerability looks familiar 🤔",
+    "Internet Explorer JScript CVE-2020-0674",
+    "CVE-2018-8653",
+    "CVE-2019-1367",
+    "CVE-2019-1429",
+    "CVE-2020-0674",
+    "CVE-2020-0968",
+    "Firefox CVE-2020-6820",
+    "Chrome for Android CVE-2020-6572",
+    "Windows splwow64 CVE-2020-0986",
+    "Freetype CVE-2020-15999",
+    "Apple Safari CVE-2020-27930",
+    "Exploited 0-days not properly fixed… 😭",
+    "Internet Explorer JScript CVE-2020-0674",
+    "Google Chrome CVE-2019-13674",
+    "Windows splwow64 CVE-2020-0986",
+    "Correct and comprehensive patches"
+  ],
+  "references": [
+    {
+      "kind": "paper",
+      "label": "TiYunZong: An Exploit Chain to Remotely Root Modern Android Devices",
+      "url": "https://github.com/secmob/TiYunZong-An-Exploit-Chain-to-Remotely-Root-Modern-Android-Devices/blob/master/us-20-Gong-TiYunZong-An-Exploit-Chain-to-Remotely-Root-Modern-Android-Devices-wp.pdf"
+    },
+    {
+      "kind": "talk",
+      "label": "my talk at BluehatIL 2020 (YouTube)",
+      "url": "https://www.youtube.com/watch?v=mC1Pwsdy814"
+    },
+    {
+      "kind": "talk",
+      "label": "Ki Chan Ahn at OffensiveCon 2020",
+      "url": "https://www.youtube.com/watch?v=fTNzylTMYks"
+    },
+    {
+      "kind": "blog",
+      "label": "Identifying vulnerabilities and protecting you phishing",
+      "url": "https://www.blog.google/threat-analysis-group/identifying-vulnerabilities-and-protecting-you-phishing/"
+    },
+    {
+      "kind": "blog",
+      "label": "Ie scripting flaw still a threat to unpatched systems analyzing cve 2018 8653",
+      "url": "https://www.mcafee.com/blogs/other-blogs/mcafee-labs/ie-scripting-flaw-still-a-threat-to-unpatched-systems-analyzing-cve-2018-8653/"
+    },
+    {
+      "kind": "blog",
+      "label": "Great write-up from ByteRaptors",
+      "url": "https://byteraptors.github.io/windows/exploitation/2020/05/24/sandboxescape.html"
+    },
+    {
+      "kind": "pz",
+      "label": "0-Day Exploit Root Cause Analyses",
+      "url": "https://googleprojectzero.github.io/0days-in-the-wild/rca.html"
+    }
+  ],
+  "cites": [
+    148,
+    169
+  ]
+}

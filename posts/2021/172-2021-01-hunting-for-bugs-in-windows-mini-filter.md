@@ -1,28 +1,51 @@
-# Hunting for Bugs in Windows Mini-Filter Drivers
+# 172 · Hunting for Bugs in Windows Mini-Filter Drivers
 
-> **Caçando bugs em mini-filter drivers do Windows**
+🇧🇷 [Leia em português](172-2021-01-hunting-for-bugs-in-windows-mini-filter.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 172 |
-| Data | 2021-01-14 |
-| Autor | James Forshaw |
-| Tamanho | ~8583 palavras (~37 min de leitura) |
-| Tags | `Windows`, `drivers`, `filesystem`, `mini-filter` |
-| Link | https://projectzero.google/2021/01/hunting-for-bugs-in-windows-mini-filter.html |
+| **Date** | 2021-01-14 |
+| **Author** | James Forshaw |
+| **Reading time** | ~37 min (8474 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Windows](../../TOPICS.md#platforms-windows) |
+| **Components** | [Kernel](../../TOPICS.md#components-kernel), [Filesystem](../../TOPICS.md#components-filesystem) |
+| **Bug classes** | [Logic bug](../../TOPICS.md#bug_classes-logic-bug), [Race condition / TOCTOU](../../TOPICS.md#bug_classes-race-condition) |
+| **Techniques** | [Code review / auditing](../../TOPICS.md#techniques-code-review), [Privilege escalation](../../TOPICS.md#techniques-privesc) |
+| **Keywords** | `filter-manager`, `mini-filters`, `altitudes`, `io-callbacks` |
+| **CVEs** | [CVE-2018-0877](https://www.cve.org/CVERecord?id=CVE-2018-0877), [CVE-2019-0836](https://www.cve.org/CVERecord?id=CVE-2019-0836), [CVE-2020-17103](https://www.cve.org/CVERecord?id=CVE-2020-17103), [CVE-2020-17134](https://www.cve.org/CVERecord?id=CVE-2020-17134), [CVE-2020-17136](https://www.cve.org/CVERecord?id=CVE-2020-17136), [CVE-2020-17139](https://www.cve.org/CVERecord?id=CVE-2020-17139) |
+| **Original post** | https://projectzero.google/2021/01/hunting-for-bugs-in-windows-mini-filter.html |
 
-## Resumo
+## Summary
 
-Guia de Forshaw sobre Filter Manager e mini-filters: registro, callbacks de IO, formas de tratar requisições e classes de bugs comuns, com exemplos.
+Forshaw's guide to the Filter Manager and mini-filters: registration, IO callbacks, how requests are handled and common bug classes, with examples.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Filter Manager e altitudes
-- [ ] Callbacks pre/post operation
-- [ ] Classes de bugs em filtros de FS
-- [ ] Ferramentas para enumerar filtros
+- [ ] Filter Manager and altitudes
+- [ ] Pre/post operation callbacks
+- [ ] Bug classes in filesystem filters
+- [ ] Tools to enumerate filters
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [HackSys Extreme Vulnerable Driver (HEVD)](https://github.com/hacksysteam/HackSysExtremeVulnerableDriver) — Intentionally vulnerable Windows driver with stack/pool overflows, UAF, type confusion, double fetch and more. <sub>lab · intermediate</sub>
+- [pwn.college](https://pwn.college/) — Free, structured course from memory errors to kernel exploitation, with hands-on challenges in a browser workspace. <sub>course · beginner</sub>
+- [sandbox-attacksurface-analysis-tools / NtObjectManager (Project Zero)](https://github.com/googleprojectzero/sandbox-attacksurface-analysis-tools) — PowerShell module and tools to inspect tokens, objects, RPC/COM servers and what a sandboxed process can reach. <sub>tool · intermediate</sub>
+
+## Read first
+
+- [🟡 073 Windows Exploitation Tricks: Arbitrary Directory Creation to Arbitrary File Read](../../posts/2017/073-2017-08-windows-exploitation-tricks-arbitrary.md "Windows Exploitation Tricks: Arbitrary Directory Creation to Arbitrary File Read")
+- [🟡 108 Windows Kernel Logic Bug Class: Access Mode Mismatch in IO Manager](../../posts/2019/108-2019-03-windows-kernel-logic-bug-class-access.md "Windows Kernel Logic Bug Class: Access Mode Mismatch in IO Manager")
+
+## Read next (later posts that cite this one)
+
+- [🟡 174 Windows Exploitation Tricks: Trapping Virtual Memory Access](../../posts/2021/174-2021-01-windows-exploitation-tricks-trapping.md "Windows Exploitation Tricks: Trapping Virtual Memory Access")
+
+<details><summary>Sections of the original post</summary>
 
 - Filter Driver Implementation
 - The Filter Manager and Mini-Filters
@@ -52,18 +75,12 @@ Guia de Forshaw sobre Filter Manager e mini-filters: registro, callbacks de IO, 
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Talk / Slides / Vídeo**
+**Talk / slides / video**
 
 - [video (YouTube)](https://www.youtube.com/watch?v=puNkbSTQtXY)
 - [Reverse Engineering and Bug Hunting On KMDF Drivers](https://ioactive.com/wp-content/uploads/2018/09/Reverse_Engineering_and_Bug_Hunting_On_KMDF_Drivers.pdf)
 
-
-## Posts do Project Zero citados neste post
-
-- [073 — Windows Exploitation Tricks: Arbitrary Directory Creation to Arbitrary File Read](../2017/073-2017-08-windows-exploitation-tricks-arbitrary.md)
-- [108 — Windows Kernel Logic Bug Class: Access Mode Mismatch in IO Manager](../2019/108-2019-03-windows-kernel-logic-bug-class-access.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2021/171-2021-01-introducing-in-wild-series.md) · [Next post →](../../posts/2021/173-2021-01-the-state-of-state-machines.md)

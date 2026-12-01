@@ -1,0 +1,73 @@
+{
+  "id": 59,
+  "file": "059-2016-11-breaking-chain",
+  "title": "Breaking the Chain",
+  "title_pt": "Breaking the Chain - mitigando Win32k no Chrome",
+  "date": "2016-11-29",
+  "author": "James Forshaw",
+  "words": 2756,
+  "url": "https://projectzero.google/2016/11/breaking-chain.html",
+  "kind": "mitigation",
+  "difficulty": "beginner",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "kernel",
+    "sandbox",
+    "browser",
+    "plugin"
+  ],
+  "bug_classes": [],
+  "techniques": [
+    "attack-surface-reduction"
+  ],
+  "keywords": [
+    "win32k-lockdown",
+    "chrome",
+    "flash",
+    "ppapi"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Forshaw describes the work to disable Win32k calls in Chrome processes (including Flash/PPAPI), reducing the kernel attack surface reachable from the sandbox.",
+    "pt": "Forshaw descreve o trabalho para desabilitar chamadas Win32k em processos do Chrome (incluindo Flash/PPAPI), reduzindo superfície de ataque do kernel acessível do sandbox."
+  },
+  "topics": {
+    "en": [
+      "Win32k lockdown (System Call Disable Policy)",
+      "Kernel surface from the renderer",
+      "Challenges with Flash and DRM"
+    ],
+    "pt": [
+      "Win32k lockdown (System Call Disable Policy)",
+      "Superfície do kernel a partir do renderer",
+      "Desafios com Flash e DRM"
+    ]
+  },
+  "sections": [
+    "The Problem with Win32k",
+    "The Problems with Flash in Chrome",
+    "Analysing the Problem",
+    "Doomed Rights Management",
+    "Avoiding #yolosec",
+    "Wrap Up",
+    "Thanks"
+  ],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Disclosing vulnerabilities to protect",
+      "url": "https://security.googleblog.com/2016/10/disclosing-vulnerabilities-to-protect.html"
+    },
+    {
+      "kind": "blog",
+      "label": "Trustworthy Computing Memo",
+      "url": "https://www.wired.com/2002/01/bill-gates-trustworthy-computing/"
+    }
+  ],
+  "cites": [
+    27,
+    35
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": 8,
+  "file": "008-2014-10-did-man-with-no-name-feel-insecure",
+  "title": "Did the “Man With No Name” Feel Insecure?",
+  "title_pt": "CVE-2014-3196 - objetos sem nome no Windows (Chrome)",
+  "date": "2014-10-20",
+  "author": "James Forshaw",
+  "words": 1611,
+  "url": "https://projectzero.google/2014/10/did-man-with-no-name-feel-insecure.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "windows"
+  ],
+  "components": [
+    "sandbox",
+    "kernel",
+    "browser"
+  ],
+  "bug_classes": [
+    "logic-bug"
+  ],
+  "techniques": [
+    "sandbox-escape"
+  ],
+  "keywords": [
+    "chrome",
+    "object-manager",
+    "security-descriptors",
+    "shared-memory"
+  ],
+  "cves": [
+    "CVE-2014-3196"
+  ],
+  "summary": {
+    "en": "James Forshaw analyses a Chrome-on-Windows bug involving unnamed shared memory sections and kernel object permissions, revealing a little-known Object Manager security detail that enabled part of a sandbox escape chain.",
+    "pt": "James Forshaw analisa um bug no Chrome para Windows ligado a seções de memória compartilhada sem nome e às permissões de objetos do kernel, revelando um detalhe pouco conhecido de segurança do Object Manager que permitia parte de uma cadeia de sandbox escape."
+  },
+  "topics": {
+    "en": [
+      "Windows Object Manager: named vs. unnamed objects",
+      "Security descriptors and duplicated handles",
+      "Chrome sandbox on Windows",
+      "First stage of a sandbox escape chain"
+    ],
+    "pt": [
+      "Object Manager do Windows e objetos nomeados vs. sem nome",
+      "Security descriptors e handles duplicados",
+      "Sandbox do Chrome no Windows",
+      "Primeira etapa de uma cadeia de sandbox escape"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Tale of two pwnies part 2",
+      "url": "http://blog.chromium.org/2012/06/tale-of-two-pwnies-part-2.html"
+    }
+  ],
+  "cites": []
+}

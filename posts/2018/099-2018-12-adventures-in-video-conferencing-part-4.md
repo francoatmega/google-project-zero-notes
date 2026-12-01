@@ -1,24 +1,43 @@
-# Adventures in Video Conferencing Part 4: What Didn't Work Out with WhatsApp
+# 099 · Adventures in Video Conferencing Part 4: What Didn't Work Out with WhatsApp
 
-> **Videoconferência Parte 4: o que não deu certo no WhatsApp**
+🇧🇷 [Leia em português](099-2018-12-adventures-in-video-conferencing-part-4.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 099 |
-| Data | 2018-12-12 |
-| Autor | Natalie Silvanovich |
-| Tamanho | ~2307 palavras (~10 min de leitura) |
-| Tags | `WhatsApp`, `signalling`, `metodologia` |
-| Link | https://projectzero.google/2018/12/adventures-in-video-conferencing-part-4.html |
+| **Date** | 2018-12-12 |
+| **Author** | Natalie Silvanovich |
+| **Reading time** | ~10 min (2307 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟢 Beginner |
+| **Platforms** | [Android](../../TOPICS.md#platforms-android), [iOS](../../TOPICS.md#platforms-ios) |
+| **Components** | [Messaging & video calls](../../TOPICS.md#components-messaging) |
+| **Techniques** | [Reverse engineering](../../TOPICS.md#techniques-reverse-engineering) |
+| **Keywords** | `whatsapp`, `signalling`, `negative-results` |
+| **Series** | [Adventures in Video Conferencing](../../README.md#series-video-conferencing) — part 4 of 5 · ← [previous part](../../posts/2018/098-2018-12-adventures-in-video-conferencing-part-3.md) · [next part](../../posts/2018/100-2018-12-adventures-in-video-conferencing-part-5.md) → |
+| **Original post** | https://projectzero.google/2018/12/adventures-in-video-conferencing-part-4.html |
 
-## Resumo
+## Summary
 
-Relato de pesquisa sem sucesso na sinalização do WhatsApp, compartilhado para poupar tempo de outros pesquisadores.
+Account of unsuccessful research into WhatsApp signalling, shared to save other researchers time.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Análise de signalling
-- [ ] Valor de publicar resultados negativos
+- [ ] Signalling analysis
+- [ ] The value of publishing negative results
+
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Nightmare (guyinatuxedo)](https://guyinatuxedo.github.io/) — An intro to binary exploitation/reversing built around solved CTF challenges, organised by technique. <sub>course · beginner</sub>
+
+## Read first
+
+- [🟡 098 Adventures in Video Conferencing Part 3: The Even Wilder World of WhatsApp](../../posts/2018/098-2018-12-adventures-in-video-conferencing-part-3.md "Adventures in Video Conferencing Part 3: The Even Wilder World of WhatsApp")
+
+## Read next (later posts that cite this one)
+
+- [🟢 107 Android Messaging: A Few Bugs Short of a Chain](../../posts/2019/107-2019-03-android-messaging-few-bugs-short-of.md "Android Messaging: A Few Bugs Short of a Chain")
 
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2018/098-2018-12-adventures-in-video-conferencing-part-3.md) · [Next post →](../../posts/2018/100-2018-12-adventures-in-video-conferencing-part-5.md)

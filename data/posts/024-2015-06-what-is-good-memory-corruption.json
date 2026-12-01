@@ -1,0 +1,74 @@
+{
+  "id": 24,
+  "file": "024-2015-06-what-is-good-memory-corruption",
+  "title": "What is a \"good\" memory corruption vulnerability?",
+  "title_pt": "O que é uma \"boa\" vulnerabilidade de memory corruption? (parte 1/4)",
+  "date": "2015-06-26",
+  "author": "Chris Evans",
+  "words": 2375,
+  "url": "https://projectzero.google/2015/06/what-is-good-memory-corruption.html",
+  "kind": "research",
+  "difficulty": "intermediate",
+  "platforms": [
+    "multi"
+  ],
+  "components": [
+    "plugin"
+  ],
+  "bug_classes": [
+    "heap-overflow",
+    "use-after-free",
+    "type-confusion"
+  ],
+  "techniques": [
+    "exploit-reliability"
+  ],
+  "keywords": [
+    "flash",
+    "theory",
+    "bug-quality"
+  ],
+  "cves": [],
+  "summary": {
+    "en": "Opens a series on which kinds of memory corruption allow 100% reliable exploits, using a Flash bug (bug 324) as an example of a traditional exploit that is never fully reliable.",
+    "pt": "Início de série sobre quais tipos de memory corruption permitem exploits 100% confiáveis, usando um bug do Flash (bug 324) como exemplo de exploit tradicional que nunca é totalmente confiável."
+  },
+  "topics": {
+    "en": [
+      "Exploit reliability",
+      "Bug classes and their \"value\" to an attacker",
+      "Linear heap overflow vs. other primitives",
+      "Sources of non-determinism"
+    ],
+    "pt": [
+      "Confiabilidade de exploits",
+      "Classes de bugs e seu \"valor\" para o atacante",
+      "Heap overflow linear vs. outras primitivas",
+      "Fatores de não-determinismo"
+    ]
+  },
+  "sections": [],
+  "references": [
+    {
+      "kind": "blog",
+      "label": "Exploiting 64 bit linux like boss",
+      "url": "http://scarybeastsecurity.blogspot.com/2013/02/exploiting-64-bit-linux-like-boss.html"
+    },
+    {
+      "kind": "blog",
+      "label": "MWR Infosecurity’s blog post",
+      "url": "https://labs.mwrinfosecurity.com/blog/2013/04/19/mwr-labs-pwn2own-2013-write-up---webkit-exploit/"
+    },
+    {
+      "kind": "blog",
+      "label": "Cve 2015 3105 flash up to 1700188 and",
+      "url": "http://malware.dontneedcoffee.com/2015/06/cve-2015-3105-flash-up-to-1700188-and.html"
+    }
+  ],
+  "cites": [
+    2,
+    5,
+    6,
+    15
+  ]
+}

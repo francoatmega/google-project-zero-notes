@@ -1,27 +1,51 @@
-# MTE As Implemented, Part 2: Mitigation Case Studies
+# 212 · MTE As Implemented, Part 2: Mitigation Case Studies
 
-> **MTE na prática, parte 2: estudos de caso de mitigação**
+🇧🇷 [Leia em português](212-2023-08-mte-as-implemented-part-2-mitigation.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 212 |
-| Data | 2023-08-02 |
-| Autor | Mark Brand |
-| Tamanho | ~1612 palavras (~7 min de leitura) |
-| Tags | `ARM`, `MTE`, `Chrome`, `Android` |
-| Link | https://projectzero.google/2023/08/mte-as-implemented-part-2-mitigation.html |
+| **Date** | 2023-08-02 |
+| **Author** | Mark Brand |
+| **Reading time** | ~6 min (1437 words) |
+| **Type** | Mitigation analysis |
+| **Difficulty** | 🔴 Advanced |
+| **Platforms** | [Android](../../TOPICS.md#platforms-android) |
+| **Components** | [Browser](../../TOPICS.md#components-browser), [IPC (COM, Mach, Binder, Mojo...)](../../TOPICS.md#components-ipc), [Messaging & video calls](../../TOPICS.md#components-messaging) |
+| **Bug classes** | [Use-after-free](../../TOPICS.md#bug_classes-use-after-free), [Type confusion](../../TOPICS.md#bug_classes-type-confusion) |
+| **Techniques** | [Memory tagging (MTE)](../../TOPICS.md#techniques-mte) |
+| **Keywords** | `arm`, `chrome`, `binder`, `mojo`, `mte-as-implemented` |
+| **Series** | [MTE As Implemented](../../README.md#series-mte-as-implemented) — part 2 of 5 · ← [previous part](../../posts/2023/211-2023-08-mte-as-implemented-part-1.md) · [next part](../../posts/2023/213-2023-08-mte-as-implemented-part-3-kernel.md) → |
+| **Original post** | https://projectzero.google/2023/08/mte-as-implemented-part-2-mitigation.html |
 
-## Resumo
+## Summary
 
-Avalia quanto o MTE atrapalharia atacantes em cenários reais: Chrome (JS→renderer, renderer→Mojo), Android (app→Binder, remoto→mensageiro), distinguindo mitigação "dura" vs. probabilística.
+Assesses how much MTE would hinder attackers in real scenarios: Chrome (JS to renderer, renderer to Mojo), Android (app to Binder, remote to messenger), distinguishing "hard" from probabilistic mitigation.
 
-## Tópicos para estudar
+## Study checklist
 
-- [ ] Modelos de ameaça por superfície
-- [ ] Mitigação determinística vs. probabilística
-- [ ] Impacto em cadeias reais
+- [ ] Threat models per attack surface
+- [ ] Deterministic vs. probabilistic mitigation
+- [ ] Impact on real chains
 
-<details><summary>Seções do post original</summary>
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Chrome Browser Exploitation series (Jack Halon)](https://jhalon.github.io/chrome-browser-exploitation-1/) — Three-part introduction to V8 internals, TurboFan and exploiting a real JIT bug. <sub>reading · intermediate</sub>
+- [Azeria Labs: ARM assembly & exploitation](https://azeria-labs.com/writing-arm-assembly-part-1/) — Beginner-friendly ARM/AArch64 assembly and exploitation basics — a prerequisite for iOS and Android posts. <sub>course · beginner</sub>
+- [awesome-browser-exploit](https://github.com/Escapingbug/awesome-browser-exploit) — Curated list of browser exploitation write-ups, CTF challenges and tools for V8, JSC and SpiderMonkey. <sub>reading · intermediate</sub>
+
+## Read first
+
+- [🔴 211 MTE As Implemented, Part 1: Implementation Testing](../../posts/2023/211-2023-08-mte-as-implemented-part-1.md "MTE As Implemented, Part 1: Implementation Testing")
+
+## Read next (later posts that cite this one)
+
+- [🔴 213 MTE As Implemented, Part 3: The Kernel](../../posts/2023/213-2023-08-mte-as-implemented-part-3-kernel.md "MTE As Implemented, Part 3: The Kernel")
+- [🟢 214 Summary: MTE As Implemented](../../posts/2023/214-2023-08-summary-mte-as-implemented.md "Summary: MTE As Implemented")
+- [🟢 217 First handset with MTE on the market](../../posts/2023/217-2023-11-first-handset-with-mte-on-market.md "First handset with MTE on the market")
+
+<details><summary>Sections of the original post</summary>
 
 - Background
 - How much would MTE hurt attackers?
@@ -34,18 +58,12 @@ Avalia quanto o MTE atrapalharia atacantes em cenários reais: Chrome (JS→rend
 
 </details>
 
-## Referências externas citadas (artigos, talks, write-ups)
+## External references cited
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Arm a profile architecture 2018 developments armv85a](https://community.arm.com/arm-community-blogs/b/architectures-and-processors-blog/posts/arm-a-profile-architecture-2018-developments-armv85a)
 - [Retrofitting temporal memory safety on c](https://security.googleblog.com/2022/05/retrofitting-temporal-memory-safety-on-c.html)
 
-
-## Posts do Project Zero citados neste post
-
-- [211 — MTE As Implemented, Part 1: Implementation Testing](211-2023-08-mte-as-implemented-part-1.md)
-- [213 — MTE As Implemented, Part 3: The Kernel](213-2023-08-mte-as-implemented-part-3-kernel.md)
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2023/211-2023-08-mte-as-implemented-part-1.md) · [Next post →](../../posts/2023/213-2023-08-mte-as-implemented-part-3-kernel.md)

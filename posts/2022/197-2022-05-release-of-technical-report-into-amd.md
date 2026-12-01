@@ -1,36 +1,44 @@
-# Release of Technical Report into the AMD Security Processor
+# 197 · Release of Technical Report into the AMD Security Processor
 
-> **Relatório técnico sobre AMD Security Processor**
+🇧🇷 [Leia em português](197-2022-05-release-of-technical-report-into-amd.pt-BR.md)
 
-| Campo | Valor |
+| | |
 |---|---|
-| Nº | 197 |
-| Data | 2022-05-10 |
-| Autor | James Forshaw |
-| Tamanho | ~328 palavras (~1 min de leitura) |
-| Tags | `AMD`, `PSP`, `firmware` |
-| Link | https://projectzero.google/2022/05/release-of-technical-report-into-amd.html |
+| **Date** | 2022-05-10 |
+| **Author** | James Forshaw |
+| **Reading time** | ~1 min (320 words) |
+| **Type** | Vulnerability research |
+| **Difficulty** | 🟡 Intermediate |
+| **Platforms** | [Hardware / CPU](../../TOPICS.md#platforms-hardware) |
+| **Components** | [Firmware, TEE & baseband](../../TOPICS.md#components-firmware), [CPU microarchitecture](../../TOPICS.md#components-cpu) |
+| **Keywords** | `amd`, `psp`, `asp`, `sev`, `technical-report` |
+| **Original post** | https://projectzero.google/2022/05/release-of-technical-report-into-amd.html |
 
-## Resumo
+## Summary
 
-Anúncio de relatório técnico conjunto com Google Cloud sobre o AMD Secure Processor e SEV.
+Announcement of a joint technical report with Google Cloud on the AMD Secure Processor and SEV.
 
-## Tópicos para estudar
+## Study checklist
 
 - [ ] AMD PSP / ASP
-- [ ] Segurança de firmware
+- [ ] Firmware security
 
-## Referências externas citadas (artigos, talks, write-ups)
+## Hands-on practice
+
+Resources picked from the [practice catalog](../../PRACTICE.md) by bug class, technique and platform.
+
+- [Nexmon (Broadcom Wi-Fi firmware patching)](https://github.com/seemoo-lab/nexmon) — C-based firmware patching framework for Broadcom Wi-Fi chips — hands-on with the firmware attacked in Over The Air. <sub>tool · advanced</sub>
+
+## External references cited
 
 **Paper / PDF**
 
 - [AMD GPZ Technical Report FINAL 05 2022](https://storage.googleapis.com/gweb-uniblog-publish-prod/documents/AMD_GPZ-Technical_Report_FINAL_05_2022.pdf)
 
-**Blog post / Write-up**
+**Blog post / write-up**
 
 - [Secure Encrypted Virtualization (SEV)](https://www.amd.com/en/processors/amd-secure-encrypted-virtualization)
 - [Google Cloud security blog](https://cloud.google.com/blog/products/identity-security/google-amd-partner-to-build-a-more-secure-future-with-confidential-computing)
 
-
 ---
-[⬅ Voltar ao índice](../../README.md)
+[⬅ Back to index](../../README.md) · [← Previous post](../../posts/2022/196-2022-04-the-more-you-know-more-you-know-you.md) · [Next post →](../../posts/2022/198-2022-06-an-autopsy-on-zombie-in-wild-0-day.md)
