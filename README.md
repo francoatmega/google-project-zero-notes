@@ -4,7 +4,7 @@
 
 **Home** · [Learning tracks](TRACKS.md) · [Topic index](TOPICS.md) · [Practice & tools](PRACTICE.md) · [References](REFERENCES.md) · [Glossary](GLOSSARY.md)
 
-An unofficial study guide to **all 259 posts** of the [Google Project Zero blog](https://projectzero.google/) (2014-07-15 → 2026-11-23). Every post has its own page with a summary, a study checklist, a structured classification (difficulty, platform, component, bug class, technique, CVEs), recommended hands-on practice and the references it cites.
+An unofficial study guide to **all 259 posts** of the [Google Project Zero blog](https://projectzero.google/) (2014-07-15 - 2026-11-23). Every post has its own page with a summary, a study checklist, a structured classification (difficulty, platform, component, bug class, technique, CVEs), recommended hands-on practice and the references it cites.
 
 > **Disclaimer.** Not affiliated with Google. Summaries and classifications were written with AI assistance from each post's title, headings and introduction, and may contain mistakes — always read the original post for technical details.
 
