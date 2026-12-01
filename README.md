@@ -2,6 +2,8 @@
 
 🇧🇷 [Leia em português](README.pt-BR.md)
 
+🌐 **Website:** [francoatmega.github.io/google-project-zero-notes](https://francoatmega.github.io/google-project-zero-notes/)
+
 **Home** · [Learning tracks](TRACKS.md) · [Topic index](TOPICS.md) · [Practice & tools](PRACTICE.md) · [References](REFERENCES.md) · [Glossary](GLOSSARY.md)
 
 An unofficial study guide to **all 259 posts** of the [Google Project Zero blog](https://projectzero.google/) (2014-07-15 - 2026-11-23). Every post has its own page with a summary, a study checklist, a structured classification (difficulty, platform, component, bug class, technique, CVEs), recommended hands-on practice and the references it cites.
