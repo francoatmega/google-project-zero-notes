@@ -1,0 +1,3 @@
+remote_theme: francoatmega/terminal-jekyll-theme
+plugins:
+  - jekyll-remote-theme
